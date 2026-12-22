@@ -25,7 +25,7 @@ const labels = lang === "sr" ? { menu: "Meni", close: "Zatvori meni" } : { menu:
 
 <header
     id="navbar"
-    class="group fixed inset-x-0 top-0 z-1000 px-5 py-3 lg:px-18 lg:py-4 bg-foreground/40 backdrop-blur-xs shadow-xl text-surface data-scrolled:bg-background/85 data-scrolled:text-foreground motion-safe:transition-colors duration-200"
+    class="group fixed inset-x-0 top-0 z-1000 px-5 py-3 lg:px-18 lg:py-4 bg-foreground/40 backdrop-blur-xs shadow-xl text-surface data-scrolled:bg-background/85 data-scrolled:text-foreground motion-safe:transition-colors"
 >
     <nav class="flex flex-wrap items-center justify-between">
         <a href={paths.home} class="relative w-28 shrink-0 group-has-aria-expanded:invisible">
@@ -35,7 +35,7 @@ const labels = lang === "sr" ? { menu: "Meni", close: "Zatvori meni" } : { menu:
                 width={560}
                 height={236}
                 loading="eager"
-                class="w-full group-data-scrolled:opacity-0 motion-safe:transition-opacity duration-200"
+                class="w-full group-data-scrolled:opacity-0 motion-safe:transition-opacity"
             />
             <Image
                 src="/logos/header-color.webp"
@@ -43,7 +43,7 @@ const labels = lang === "sr" ? { menu: "Meni", close: "Zatvori meni" } : { menu:
                 width={560}
                 height={240}
                 loading="eager"
-                class="absolute inset-0 size-full object-contain opacity-0 group-data-scrolled:opacity-100 motion-safe:transition-opacity duration-200"
+                class="absolute inset-0 size-full object-contain opacity-0 group-data-scrolled:opacity-100 motion-safe:transition-opacity"
             />
         </a>
 
@@ -64,7 +64,7 @@ const labels = lang === "sr" ? { menu: "Meni", close: "Zatvori meni" } : { menu:
                 {keys.map((key) => (
                     <li>
                         <a
-                            class="relative inline-block p-2 hover:opacity-80 transition duration-200 after:absolute after:inset-x-0 after:bottom-0 after:h-0.75 after:origin-center after:scale-x-0 after:bg-primary-hover after:transition-transform after:duration-200 after:ease-out aria-[current=page]:after:scale-x-100 hover:after:scale-x-100 focus-visible:after:scale-x-100 motion-reduce:after:transition-none"
+                            class="relative inline-block p-2 hover:opacity-80 transition after:absolute after:inset-x-0 after:bottom-0 after:h-0.75 after:origin-center after:scale-x-0 after:bg-primary-hover after:transition-transform after:ease-out aria-[current=page]:after:scale-x-100 hover:after:scale-x-100 focus-visible:after:scale-x-100 motion-reduce:after:transition-none"
                             href={paths[key]}
                             aria-current={currentPath === paths[key] ? "page" : undefined}
                         >
@@ -82,7 +82,7 @@ const labels = lang === "sr" ? { menu: "Meni", close: "Zatvori meni" } : { menu:
 <dialog
     id="sidebar"
     aria-label={labels.menu}
-    class="group fixed inset-y-0 right-auto left-0 h-dvh max-h-none w-80 max-w-[85vw] flex-col overflow-y-auto bg-foreground/40 text-surface shadow-2xl backdrop-blur-md data-scrolled:bg-background/85 data-scrolled:text-foreground open:flex backdrop:bg-black/40 motion-safe:-translate-x-full motion-safe:transition-[translate] motion-safe:duration-300 motion-safe:ease-out motion-safe:open:not-data-closing:translate-x-0 motion-safe:starting:open:not-data-closing:-translate-x-full motion-safe:backdrop:opacity-0 motion-safe:backdrop:transition-opacity motion-safe:backdrop:duration-300 motion-safe:backdrop:ease-out motion-safe:open:not-data-closing:backdrop:opacity-100 motion-safe:starting:open:not-data-closing:backdrop:opacity-0"
+    class="group fixed inset-y-0 right-auto left-0 h-dvh max-h-none w-80 max-w-[85vw] flex-col overflow-y-auto bg-foreground/40 text-surface shadow-2xl backdrop-blur-md data-scrolled:bg-background/85 data-scrolled:text-foreground open:flex backdrop:bg-black/40 motion-safe:-translate-x-full motion-safe:transition-[translate] motion-safe:ease-out motion-safe:open:not-data-closing:translate-x-0 motion-safe:starting:open:not-data-closing:-translate-x-full motion-safe:backdrop:opacity-0 motion-safe:backdrop:transition-opacity motion-safe:backdrop:ease-out motion-safe:open:not-data-closing:backdrop:opacity-100 motion-safe:starting:open:not-data-closing:backdrop:opacity-0"
 >
     <div class="flex shrink-0 items-center justify-between border-b border-current/20 py-4 pr-3 pl-6">
         <a href={paths.home} class="relative w-32">
@@ -107,7 +107,7 @@ const labels = lang === "sr" ? { menu: "Meni", close: "Zatvori meni" } : { menu:
                     <a
                         href={paths[key]}
                         aria-current={currentPath === paths[key] ? "page" : undefined}
-                        class="flex items-center gap-4 rounded-md px-3 py-3.5 transition-colors duration-200 hover:bg-current/10 active:bg-current/15 aria-[current=page]:bg-current/15"
+                        class="flex items-center gap-4 rounded-md px-3 py-3.5 transition-colors hover:bg-current/10 active:bg-current/15 aria-[current=page]:bg-current/15"
                     >
                         <svg
                             aria-hidden="true"
