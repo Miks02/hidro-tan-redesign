@@ -2,21 +2,85 @@
 import { Image } from "astro:assets";
 
 interface Props {
-    value: string;
+    value: number;
+    duration: number;
+    delay: number;
     suffix?: string;
     label: string;
     icon: "dam" | "tower" | "award";
 }
 
-const { value, suffix, label, icon } = Astro.props;
+const { value, suffix, label, icon, duration, delay } = Astro.props;
 ---
 
-<li class="flex items-center justify-between gap-2 rounded-xl bg-background/90 px-5 py-2 text-[#08273d] shadow-lg sm:py-4 lg:px-7 lg:py-5">
+<li class="group/card flex items-center justify-between gap-2 rounded-xl bg-background/90 px-5 py-2 text-[#08273d] shadow-lg hover:bg-primary hover:text-white motion-safe:transition-colors motion-safe:duration-300 sm:py-4 lg:px-7 lg:py-5">
     <div class="flex flex-col gap-1">
-        <strong class="text-3xl leading-none tracking-tight lg:text-5xl">
-            {value}{suffix && <span class="text-primary">{suffix}</span>}
+        <strong class="text-3xl leading-none tracking-tight tabular-nums lg:text-5xl">
+            <span class="sr-only">{value}{suffix}</span>
+            <span aria-hidden="true" class="inline-flex" data-hero-count={value} data-duration={duration} data-delay={delay}>
+                <span data-digits>{value}</span>
+                {suffix && <span data-suffix class="text-primary group-hover/card:text-white motion-safe:transition-colors motion-safe:duration-300">{suffix}</span>}
+            </span>
         </strong>
         <span class="text-xs font-semibold lg:text-caption">{label}</span>
     </div>
-    <Image src={`/icons/stats/${icon}.svg`} alt="" width={100} height={76} class="w-16 sm:w-2/5 lg:max-w-32" />
+    <Image
+        src={`/icons/stats/${icon}.svg`}
+        alt=""
+        width={100}
+        height={76}
+        class="w-16 group-hover/card:brightness-0 group-hover/card:invert motion-safe:transition-[filter] motion-safe:duration-300 sm:w-2/5 lg:max-w-32"
+    />
 </li>
+
+<script>
+    function animateCount(counter: HTMLElement) {
+        const value = Number(counter.dataset.heroCount);
+        const duration = Number(counter.dataset.duration);
+        const delay = Number(counter.dataset.delay);
+        const digits = counter.querySelector<HTMLElement>("[data-digits]")!;
+        const suffix = counter.querySelector<HTMLElement>("[data-suffix]");
+
+        counter.style.opacity = "1";
+        counter.animate(
+            [{ opacity: 0, transform: "translateY(8px)" }, { opacity: 1, transform: "translateY(0)" }],
+            { delay, duration: 300, easing: "ease-out", fill: "backwards" },
+        );
+
+        const start = performance.now() + delay;
+        function update(now: number) {
+            const progress = Math.min(1, Math.max(0, (now - start) / duration));
+            const count = Math.floor(value * (1 - (1 - progress) ** 3));
+            if (digits.textContent !== String(count)) digits.textContent = String(count);
+
+            if (progress < 1) {
+                requestAnimationFrame(update);
+            } else if (suffix) {
+                suffix.style.opacity = "1";
+                suffix.animate(
+                    [{ opacity: 0, transform: "scale(0.8)" }, { opacity: 1, transform: "scale(1)" }],
+                    { duration: 200, easing: "ease-out" },
+                );
+            }
+        }
+        requestAnimationFrame(update);
+    }
+
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const observer = new IntersectionObserver((entries) => {
+            for (const { target, isIntersecting } of entries) {
+                if (!isIntersecting || !(target instanceof HTMLElement)) continue;
+                observer.unobserve(target);
+                animateCount(target);
+            }
+        });
+
+        document.querySelectorAll<HTMLElement>("[data-hero-count]").forEach((counter) => {
+            counter.style.opacity = "0";
+            counter.querySelector("[data-digits]")!.textContent = "0";
+            const suffix = counter.querySelector<HTMLElement>("[data-suffix]");
+            if (suffix) suffix.style.opacity = "0";
+            observer.observe(counter);
+        });
+    }
+</script>

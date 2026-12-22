@@ -20,18 +20,18 @@ import HeroCard from "./hero-card.astro";
             Od reke <br /> do mreže
         </h1>
         <p class="max-w-prose text-lead text-pretty">
-            Gradimo male hidroelektrane, <br /> trafostanice i dalekovode u Srbiji i regionu
+            Izgradnja malih hidroelektrana, <br /> trafostanica i dalekovoda u Srbiji i regionu
         </p>
 
         <div class="flex flex-wrap gap-3 items-center">
             <Button type="anchor" href="" variant="primary" label="Kontakt" icon="phone" />
-            <Button type="anchor" href="" variant="ghost" label="Reference" icon="award" />
+            <Button type="anchor" href="" variant="ghost" label="Reference" icon="award" duration={800} delay={240} />
         </div>
     </div>
 
     <ul class="mx-auto grid w-full max-w-sm gap-3 sm:max-w-6xl sm:grid-cols-3 lg:gap-6">
-        <HeroCard value="15" suffix="+" label="godina iskustva" icon="dam" />
-        <HeroCard value="33" label="reference" icon="tower" />
-        <HeroCard value="4" label="ISO standarda" icon="award" />
+        <HeroCard value={17} suffix="+" label="godina iskustva" icon="dam" duration={1200} delay={0} />
+        <HeroCard value={50} label="reference" icon="tower" duration={1400} delay={120} />
+        <HeroCard value={4} label="ISO standarda" icon="award" duration={800} delay={240} />
     </ul>
 </section>
