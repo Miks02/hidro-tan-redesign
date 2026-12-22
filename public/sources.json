@@ -1,0 +1,1119 @@
+[
+  {
+    "file": "logos/header-white.webp",
+    "label": "Zaglavlje · beli",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/logo.png",
+    "bytes": 14242,
+    "category": "logos",
+    "sha256": "9664d70a7df14f0e518f988019f71eca82ec57fc052702475937393f9b2649e7",
+    "page": "https://www.hidrotan.rs/",
+    "note": "Za fotografiju i tamnu pozadinu",
+    "width": 560,
+    "height": 236
+  },
+  {
+    "file": "logos/header-color.webp",
+    "label": "Zaglavlje · u boji",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/logo-u-boji.png",
+    "bytes": 33088,
+    "category": "logos",
+    "sha256": "3b543b5bb349cbba207671343efd8e203a0bc4217cd28cd14eb55c0f80d3bce1",
+    "page": "https://www.hidrotan.rs/",
+    "note": "Za svetlu pozadinu i mobilni meni",
+    "width": 560,
+    "height": 240
+  },
+  {
+    "file": "logos/footer-white.webp",
+    "label": "Podnožje · beli",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/logo-type.png",
+    "bytes": 6264,
+    "category": "logos",
+    "sha256": "e68d498599fae8005a3502dd0ce968d79b6a76e35cb79717647a9b947cf4fda2",
+    "page": "https://www.hidrotan.rs/",
+    "note": "Natpis bez simbola, za tamnu pozadinu",
+    "width": 488,
+    "height": 68
+  },
+  {
+    "file": "icons/home/mini-hydro.webp",
+    "label": "Mini hidroelektrane",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2017/09/mini-hidro.png",
+    "bytes": 4766,
+    "category": "icons",
+    "sha256": "8b54a5150b9c82f23051dcf799e72244c43ba5fd1593c8b302fa1ed02206a4f3",
+    "page": "https://www.hidrotan.rs/",
+    "mirrors": [
+      "https://www.hidrotan.rs/wp-content/uploads/2017/09/mini-hidro-1.png"
+    ],
+    "width": 90,
+    "height": 99
+  },
+  {
+    "file": "icons/home/investment.webp",
+    "label": "Investiranje",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2017/09/investiranje-Copy.png",
+    "bytes": 3568,
+    "category": "icons",
+    "sha256": "6f1397b42af74ecb1477359162c1a5c6c8182c1abccdc63c3227ab60b049969e",
+    "page": "https://www.hidrotan.rs/",
+    "mirrors": [
+      "https://www.hidrotan.rs/wp-content/uploads/2017/09/investiranje-Copy-1.png"
+    ],
+    "width": 92,
+    "height": 92
+  },
+  {
+    "file": "icons/home/facilities.webp",
+    "label": "Objekti i tehnologija",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2017/09/objekti-Copy.png",
+    "bytes": 4026,
+    "category": "icons",
+    "sha256": "908f8816cff74658cdd5468519b2456969be44cbe373e851ffd6a75765ade5cc",
+    "page": "https://www.hidrotan.rs/",
+    "mirrors": [
+      "https://www.hidrotan.rs/wp-content/uploads/2017/09/objekti.png"
+    ],
+    "width": 101,
+    "height": 100
+  },
+  {
+    "file": "icons/home/renewable-energy.webp",
+    "label": "Obnovljivi izvori",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2017/09/obnovljivo-Copy.png",
+    "bytes": 2260,
+    "category": "icons",
+    "sha256": "3d601b61d49672fea12a1b44a54eb34f638d07d45ddfc6687aa7ae7c40ed2346",
+    "page": "https://www.hidrotan.rs/",
+    "mirrors": [
+      "https://www.hidrotan.rs/wp-content/uploads/2017/09/obnovljivo-Copy-1.png"
+    ],
+    "width": 96,
+    "height": 101
+  },
+  {
+    "file": "icons/contact/address.webp",
+    "label": "Adresa",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/-e-pin.png",
+    "bytes": 800,
+    "category": "icons",
+    "sha256": "4457a343cc037bbe9ba7d64bd66fcf14704bc4358d7e84f9d4a90663230550e9",
+    "page": "https://www.hidrotan.rs/kontakt/",
+    "width": 25,
+    "height": 25
+  },
+  {
+    "file": "icons/contact/email.webp",
+    "label": "Imejl",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/-e-.png",
+    "bytes": 724,
+    "category": "icons",
+    "sha256": "e2f04ee5b35f89267f2ccd5b33a8e990bb5a5b8985e481bbdee46f8d5e3bb0fb",
+    "page": "https://www.hidrotan.rs/kontakt/",
+    "width": 29,
+    "height": 27
+  },
+  {
+    "file": "icons/contact/phone.webp",
+    "label": "Telefon",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/-e-phone.png",
+    "bytes": 770,
+    "category": "icons",
+    "sha256": "2554a3fca3bfe2bb9d30e44cb5e7d0c3c1d6b04f8783d072ea9fd65850a8cd12",
+    "page": "https://www.hidrotan.rs/kontakt/",
+    "width": 28,
+    "height": 26
+  },
+  {
+    "file": "icons/contact/working-hours.webp",
+    "label": "Radno vreme",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/-e-clock.png",
+    "bytes": 732,
+    "category": "icons",
+    "sha256": "38c8fb78cbdbe8050d689b4a66c04668bd0b17c1a0a2f06a1424adab72dd729e",
+    "page": "https://www.hidrotan.rs/kontakt/",
+    "width": 29,
+    "height": 27
+  },
+  {
+    "file": "icons/contact/map-pin.webp",
+    "label": "Marker na mapi",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/ring.png",
+    "bytes": 392,
+    "category": "icons",
+    "sha256": "3fcec269a4ffe79723412999c705d91df822677821b14720b2640ef9ff1be80a",
+    "page": "https://www.hidrotan.rs/kontakt/",
+    "width": 30,
+    "height": 44
+  },
+  {
+    "file": "icons/navigation/menu.webp",
+    "label": "Otvori meni",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/burger.png",
+    "bytes": 262,
+    "category": "icons",
+    "sha256": "8cf29a3d6436a8d9d9db13193612478f90e13e98b621af24800a5d33eac899b9",
+    "width": 200,
+    "height": 200
+  },
+  {
+    "file": "icons/navigation/close.webp",
+    "label": "Zatvori meni",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/close.png",
+    "bytes": 1530,
+    "category": "icons",
+    "sha256": "fb41e5b1f61532c69d78a608ff8003282d3c85a58693aea77bdc405ad8bf1f1e",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "file": "icons/navigation/down.webp",
+    "label": "Strelica nadole",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/down.jpg",
+    "bytes": 370,
+    "category": "icons",
+    "sha256": "9e3795de0f656c6367bb55d5699068f26552321b4217ea1956a5673c19ca0bcf",
+    "width": 21,
+    "height": 14
+  },
+  {
+    "file": "icons/favicon.ico",
+    "label": "Favicon",
+    "source": "https://www.hidrotan.rs/favicon.ico",
+    "bytes": 1150,
+    "category": "icons",
+    "sha256": "0f94fba73b0c171f6e8f5be009cd75ffc3a94db8f43362f82a17612a5908216c",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "file": "icons/social-media/google-plus.svg",
+    "label": "Google+ · arhiva",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/gplus.svg",
+    "bytes": 532,
+    "category": "icons",
+    "sha256": "64c077fe2a10c32ede77321c07380661b55991253fc630202c19bb4270ac8cdd",
+    "page": "https://www.hidrotan.rs/kontakt/"
+  },
+  {
+    "file": "icons/badges/excellent-sme.webp",
+    "label": "Excellent SME",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/sme.png",
+    "bytes": 6054,
+    "category": "icons",
+    "sha256": "bc23abb4f6d20feec811e6548ed5ac4b53c53913640bb66201059699829f8e82",
+    "page": "https://www.hidrotan.rs/",
+    "width": 62,
+    "height": 60
+  },
+  {
+    "file": "icons/arrows/arrow-01.svg",
+    "label": "Levo",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/custom-font/fonts/TM_font.svg?webyfn",
+    "bytes": 255,
+    "category": "icons",
+    "sha256": "f90d7022b0825c732741fc8712d7df1215670274c6c225eb7abb43c73fe2f645",
+    "extracted": true,
+    "note": "SVG putanja iz fonta TM_font.svg"
+  },
+  {
+    "file": "icons/arrows/arrow-02.svg",
+    "label": "Desno",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/custom-font/fonts/TM_font.svg?webyfn",
+    "bytes": 255,
+    "category": "icons",
+    "sha256": "c34ccd823f5e91dad606aec3a04152949d4506e88bbcea6e155a545ea1d5b71f",
+    "extracted": true,
+    "note": "SVG putanja iz fonta TM_font.svg"
+  },
+  {
+    "file": "icons/arrows/arrow-03.svg",
+    "label": "Levo · šira",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/custom-font/fonts/TM_font.svg?webyfn",
+    "bytes": 264,
+    "category": "icons",
+    "sha256": "63515e9afcc1694e13c96882228e40ee128e55dde9ee3b75edc4c34dafd0e0ed",
+    "extracted": true,
+    "note": "SVG putanja iz fonta TM_font.svg"
+  },
+  {
+    "file": "icons/arrows/arrow-04.svg",
+    "label": "Desno · šira",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/custom-font/fonts/TM_font.svg?webyfn",
+    "bytes": 264,
+    "category": "icons",
+    "sha256": "65bdb5a3c2bf6c9cc01ad9c5ac544b0c4d5b00ae87e49359057f2da980faf43e",
+    "extracted": true,
+    "note": "SVG putanja iz fonta TM_font.svg"
+  },
+  {
+    "file": "icons/gallery/next.svg",
+    "label": "Sledeća",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/js/fonts/slick.svg",
+    "bytes": 584,
+    "category": "icons",
+    "sha256": "49eac116282f22b91e93285c1bebf3d3a7f01c40eb36a90b00ee207dbadd9ca0",
+    "extracted": true,
+    "note": "SVG putanja iz fonta slick.svg"
+  },
+  {
+    "file": "icons/gallery/previous.svg",
+    "label": "Prethodna",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/js/fonts/slick.svg",
+    "bytes": 585,
+    "category": "icons",
+    "sha256": "4a16ef20e4fe78b28571ac5b5df96a9ddbb6d3fa8aab7b64b8f2b0c565eaa80d",
+    "extracted": true,
+    "note": "SVG putanja iz fonta slick.svg"
+  },
+  {
+    "file": "icons/gallery/dot.svg",
+    "label": "Tačka",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/js/fonts/slick.svg",
+    "bytes": 395,
+    "category": "icons",
+    "sha256": "d74de9b6a458ae420aa0818f24a610a9c9e299deee14438cb0f8cfbe11422650",
+    "extracted": true,
+    "note": "SVG putanja iz fonta slick.svg"
+  },
+  {
+    "file": "icons/gallery/marker.svg",
+    "label": "Oznaka",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/js/fonts/slick.svg",
+    "bytes": 742,
+    "category": "icons",
+    "sha256": "6075cf2e57e3883f573e7b6558521f6e649033ada55196a18cad936536999a3a",
+    "extracted": true,
+    "note": "SVG putanja iz fonta slick.svg"
+  },
+  {
+    "file": "home/zupanj.webp",
+    "label": "Županj · naslovna fotografija",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2017/09/zupanj01400smanjena-1.jpg",
+    "bytes": 585784,
+    "category": "home",
+    "sha256": "383057ac100283c40db01bac9d1e84a1b1f825d84b27058d0ba6251f67f4a1e4",
+    "page": "https://www.hidrotan.rs/",
+    "mirrors": [
+      "https://www.hidrotan.rs/wp-content/uploads/2017/09/zupanj01400smanjena.jpg"
+    ],
+    "width": 2048,
+    "height": 1080
+  },
+  {
+    "file": "about-us/donje-gare.webp",
+    "label": "Donje Gare · naslovna fotografija",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2017/09/donje-gare-jesen-voda-smanjena.jpg",
+    "bytes": 589644,
+    "category": "about-us",
+    "sha256": "90915cfc65a90b9ae83755e8599c4ab13a98b26c224c2d3188dbb84d93e60027",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "mirrors": [
+      "https://www.hidrotan.rs/wp-content/uploads/2017/09/donje-gare-jesen-voda-smanjena-1.jpg"
+    ],
+    "width": 1920,
+    "height": 1280
+  },
+  {
+    "file": "about-us/jabukovik.webp",
+    "label": "Jabukovik",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2017/10/jabukovik-3-2.png",
+    "bytes": 32276,
+    "category": "about-us",
+    "sha256": "0916a991c6e195c795889444e8116003e79e0c309b643f47d2f213dd60bd48f2",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "mirrors": [
+      "https://www.hidrotan.rs/wp-content/uploads/2017/09/jabukovik-3.png"
+    ],
+    "width": 611,
+    "height": 306
+  },
+  {
+    "file": "about-us/group-37.webp",
+    "label": "O nama · SR",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2017/10/group-37.jpg",
+    "bytes": 72632,
+    "category": "about-us",
+    "sha256": "6c12381f715bf7989460dd973ee5a30b8502fc37fa33ff47e463bd85d2808e46",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "width": 947,
+    "height": 480
+  },
+  {
+    "file": "about-us/pic-21.webp",
+    "label": "O nama · EN",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2017/09/pic-21-1.jpg",
+    "bytes": 97768,
+    "category": "about-us",
+    "sha256": "d807716d1e8a21734fa4b36eab4c8beb786cb4ab05b8976fd33727d28fe1a2b5",
+    "page": "https://www.hidrotan.rs/en/about-us/",
+    "width": 1845,
+    "height": 921
+  },
+  {
+    "file": "about-us/about-us.webp",
+    "label": "O nama · druga fotografija",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2017/09/onama-1.jpg",
+    "bytes": 16576,
+    "category": "about-us",
+    "sha256": "66bd215fcb46353c2bb3fac0ffdaaa06b7135ac47b7f8c64819aefa83ea3c44f",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "mirrors": [
+      "https://www.hidrotan.rs/wp-content/uploads/2017/09/onama.jpg"
+    ],
+    "width": 615,
+    "height": 307
+  },
+  {
+    "file": "home/zupanj-og.webp",
+    "label": "Županj · deljenje linka",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2017/09/zupanj01400smanjena-1.jpg",
+    "bytes": 425548,
+    "category": "home",
+    "sha256": "3b1d4e926f3bcaa66f96ecbea2fffe73992f043099ef198c4782d5af583c39e5",
+    "page": "https://www.hidrotan.rs/",
+    "mirrors": [
+      "https://www.hidrotan.rs/wp-content/uploads/2017/09/zupanj01400smanjena.jpg"
+    ],
+    "width": 2048,
+    "height": 1080,
+    "note": "Izvedeno iz naslovne fotografije u punoj rezoluciji."
+  },
+  {
+    "file": "home/header-gradient.webp",
+    "label": "Gradijent zaglavlja",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/header_gradient.png",
+    "bytes": 41384,
+    "category": "home",
+    "sha256": "f28e10307926f91d1d4ddd62ea8dfc4728558a5d3ba1c388ac526d98a9f53862",
+    "page": "https://www.hidrotan.rs/",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "projects/kostolac-b-otpadne-vode/cover.webp",
+    "label": "Kostolac B · otpadne vode",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2020/03/Otpadne-vode-1.jpeg",
+    "bytes": 397604,
+    "category": "projects",
+    "sha256": "1cea0571c3185c185027ff6ee8101d0b093d0c417897646114cdb923d39c7816",
+    "page": "https://www.hidrotan.rs/otpadne-vode/",
+    "note": "Naslovna",
+    "width": 1600,
+    "height": 1200
+  },
+  {
+    "file": "projects/kolubara-homogenizacija/cover.webp",
+    "label": "Kolubara · homogenizacija",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2020/03/HOMOGENIZACIJA-01.jpeg",
+    "bytes": 972202,
+    "category": "projects",
+    "sha256": "5c60c83b82fcde0a9b3860558dfa0153c9dcfec95152b2a5c1eaf8ae7b6e5a49",
+    "page": "https://www.hidrotan.rs/homogenizacija/",
+    "note": "Naslovna",
+    "width": 4107,
+    "height": 2474
+  },
+  {
+    "file": "projects/ts-rudnik-5/cover.webp",
+    "label": "TS Rudnik 5",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2020/03/TS-RUDNIK-5.jpg",
+    "bytes": 160000,
+    "category": "projects",
+    "sha256": "3b31ca638ab3a02c74778ea8f3868f379e8d45af318e7804b6493f99c9994698",
+    "page": "https://www.hidrotan.rs/ts-rudnik-5/",
+    "note": "Naslovna",
+    "mirrors": [
+      "https://www.hidrotan.rs/wp-content/uploads/2020/03/TS-RUDNIK-5-1.jpg"
+    ],
+    "width": 1799,
+    "height": 1205
+  },
+  {
+    "file": "projects/mhe-pavlica/cover.webp",
+    "label": "MHE Pavlica",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2018/05/IMG-21da961d86e4edf39df5e58ab089e89f-V-01.jpeg",
+    "bytes": 288446,
+    "category": "projects",
+    "sha256": "5955cb3c06994816bf6c55be852aa91271574d101d7666c17c4c27a462d50751",
+    "page": "https://www.hidrotan.rs/mala-hidroelektrana-pavlica/",
+    "note": "Naslovna",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "file": "projects/mhe-pavlica/galerija-01.webp",
+    "label": "MHE Pavlica",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2018/05/IMG-50df761d630a4baba6ded656f6cf63d1-V.jpg",
+    "bytes": 475056,
+    "category": "projects",
+    "sha256": "b25a1efde60a85be1775258ba7f0ab8e98362c5d4de90475178400d7b9e5aa0a",
+    "page": "https://www.hidrotan.rs/mala-hidroelektrana-pavlica/",
+    "note": "Galerija 1",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "file": "projects/mhe-pavlica/galerija-02.webp",
+    "label": "MHE Pavlica",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2018/05/IMG-75b7b624b39ce6c88401a8d636651324-V.jpg",
+    "bytes": 314472,
+    "category": "projects",
+    "sha256": "1c6a2a22bf6cdc899c689cce70b01c47bc2cd428d762479ea645897b3ffb2709",
+    "page": "https://www.hidrotan.rs/mala-hidroelektrana-pavlica/",
+    "note": "Galerija 2",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "file": "projects/mhe-rekovici/cover.webp",
+    "label": "MHE Rekovići",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2018/04/IMG-2faed72d0ab96437a175007c56b3ca67-V-01.jpeg",
+    "bytes": 189624,
+    "category": "projects",
+    "sha256": "61232b9f22b9c286e559275f352253edbb3a4f3a5727a6695b506c1fb594bed5",
+    "page": "https://www.hidrotan.rs/mala-hidroelektrana-rekovici/",
+    "note": "Naslovna",
+    "width": 1280,
+    "height": 607
+  },
+  {
+    "file": "projects/mhe-rekovici/galerija-01.webp",
+    "label": "MHE Rekovići",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2018/04/rekovici1-2.jpeg",
+    "bytes": 2109740,
+    "category": "projects",
+    "sha256": "46faf35afe1db96890e5aeb298ef8d735af19b1fe5ede4a5697b4d2b6ad4b2a4",
+    "page": "https://www.hidrotan.rs/mala-hidroelektrana-rekovici/",
+    "note": "Galerija 1",
+    "width": 3840,
+    "height": 2160
+  },
+  {
+    "file": "projects/mhe-rekovici/galerija-02.webp",
+    "label": "MHE Rekovići",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2018/04/ch01_00000000050002600-01-1.jpeg",
+    "bytes": 1649844,
+    "category": "projects",
+    "sha256": "4a8bf43e86cfe4557ffc53ba00641a6245515d6bd64aae9ab441533bb4408bb9",
+    "page": "https://www.hidrotan.rs/mala-hidroelektrana-rekovici/",
+    "note": "Galerija 2",
+    "width": 3840,
+    "height": 2160
+  },
+  {
+    "file": "projects/lot-5/cover.webp",
+    "label": "LOT 5 · Rovni i Ćelije",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2017/06/lot3.png",
+    "bytes": 78834,
+    "category": "projects",
+    "sha256": "fca5e45850912f6aa4d8f4d185c18d891cad0955760c847a78f563ef62cfb06a",
+    "page": "https://www.hidrotan.rs/mala-hidroelektrana-lot-5/",
+    "note": "Naslovna",
+    "width": 1919,
+    "height": 1030
+  },
+  {
+    "file": "references/dalekovod-alibunar/cover.webp",
+    "label": "Dalekovod Alibunar",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2020/03/ALIBUNAR-2.jpg",
+    "bytes": 143920,
+    "category": "references",
+    "sha256": "74952b4fd006ae7f62f9769af1cbd82375da5dfc1bf02dda5c17205e55c3e609",
+    "page": "https://www.hidrotan.rs/dalekovod-alibunar/",
+    "note": "Naslovna",
+    "width": 1789,
+    "height": 1215
+  },
+  {
+    "file": "references/rudarski-bazen-kolubara/cover.webp",
+    "label": "Rudarski bazen Kolubara",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2020/03/RUDARSKI-BAZEN-KOLUBARA.jpg",
+    "bytes": 244038,
+    "category": "references",
+    "sha256": "db0797795c79c2addcf0ac9329cd07bd547ae2d2f67a2234d6b3319d9c304a72",
+    "page": "https://www.hidrotan.rs/rudarski-bazen-kolubara/",
+    "note": "Naslovna",
+    "width": 1600,
+    "height": 960
+  },
+  {
+    "file": "references/mhe-zupanj/cover.webp",
+    "label": "MHE Županj",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2013/12/2015-05-29-12.04.22.jpg",
+    "bytes": 259858,
+    "category": "references",
+    "sha256": "99d30cc22954529405525615e490491fe1c84ef8071262b854f27278010922b7",
+    "page": "https://www.hidrotan.rs/referenca-1/",
+    "note": "Naslovna",
+    "width": 3264,
+    "height": 1836
+  },
+  {
+    "file": "references/mhe-sastav-reka/cover.webp",
+    "label": "MHE Sastav Reka",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2018/06/DSC01302.jpg",
+    "bytes": 210618,
+    "category": "references",
+    "sha256": "08230acaba531459538f4d362603b451bd244a958ebe3438813fba893f21adb2",
+    "page": "https://www.hidrotan.rs/mala-hidroelektrana-sastav-reka-2/",
+    "note": "Naslovna",
+    "width": 1000,
+    "height": 680
+  },
+  {
+    "file": "references/mhe-sastav-reka/galerija-01.webp",
+    "label": "MHE Sastav Reka",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2018/06/DSC01336.jpg",
+    "bytes": 65512,
+    "category": "references",
+    "sha256": "b55f5d0894b0a7f554d233369b8d5e9cc0e289b2ca3d8040c6c6ac946d2f092d",
+    "page": "https://www.hidrotan.rs/mala-hidroelektrana-sastav-reka-2/",
+    "note": "Galerija 1",
+    "width": 1000,
+    "height": 667
+  },
+  {
+    "file": "references/mhe-sastav-reka/galerija-02.webp",
+    "label": "MHE Sastav Reka",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2018/06/DSC01342.jpg",
+    "bytes": 63050,
+    "category": "references",
+    "sha256": "e30babb68994096f369915798856a93b1a07193fb94ab1c541092a4e7274a0d6",
+    "page": "https://www.hidrotan.rs/mala-hidroelektrana-sastav-reka-2/",
+    "note": "Galerija 2",
+    "width": 1000,
+    "height": 667
+  },
+  {
+    "file": "references/mhe-sastav-reka/galerija-03.webp",
+    "label": "MHE Sastav Reka",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2018/06/DSC01348.jpg",
+    "bytes": 91514,
+    "category": "references",
+    "sha256": "cfcdee3fdff96f4c8885e433a1cc3b1a86cdc7a2b86a06c679a8e5acdf868ad8",
+    "page": "https://www.hidrotan.rs/mala-hidroelektrana-sastav-reka-2/",
+    "note": "Galerija 3",
+    "width": 1000,
+    "height": 667
+  },
+  {
+    "file": "references/mhe-sastav-reka/galerija-04.webp",
+    "label": "MHE Sastav Reka",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2018/06/DSC01326.jpg",
+    "bytes": 163038,
+    "category": "references",
+    "sha256": "38c0d1795175580467a46eaa2dc2a5886f74246bf25be184bb9b82e022c9b52e",
+    "page": "https://www.hidrotan.rs/mala-hidroelektrana-sastav-reka-2/",
+    "note": "Galerija 4",
+    "width": 1000,
+    "height": 667
+  },
+  {
+    "file": "references/mhe-donje-gare/cover.webp",
+    "label": "MHE Donje Gare",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2017/10/DSC01059.jpg",
+    "bytes": 154028,
+    "category": "references",
+    "sha256": "1359e9aee0de5b7e57302dd6e2727e90035ec92ef3d7aad6b12b56e41bd35d52",
+    "page": "https://www.hidrotan.rs/referenca-2/",
+    "note": "Naslovna",
+    "width": 1000,
+    "height": 667
+  },
+  {
+    "file": "references/mhe-donje-gare/galerija-01.webp",
+    "label": "MHE Donje Gare",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2017/10/DSC01087.jpg",
+    "bytes": 94888,
+    "category": "references",
+    "sha256": "efbc30420e749be56643fd40967886c909f35ed17869a11b08635a827e03eac5",
+    "page": "https://www.hidrotan.rs/referenca-2/",
+    "note": "Galerija 1",
+    "width": 1000,
+    "height": 667
+  },
+  {
+    "file": "references/mhe-donje-gare/galerija-02.webp",
+    "label": "MHE Donje Gare",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2017/10/DSC01045.jpg",
+    "bytes": 82190,
+    "category": "references",
+    "sha256": "7a15cf45de80258ae7975f60d02db29c50d7489906f6466dc70e0acd23b05c44",
+    "page": "https://www.hidrotan.rs/referenca-2/",
+    "note": "Galerija 2",
+    "width": 1000,
+    "height": 667
+  },
+  {
+    "file": "references/mhe-donje-gare/galerija-03.webp",
+    "label": "MHE Donje Gare",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2017/10/DSC01015.jpg",
+    "bytes": 56690,
+    "category": "references",
+    "sha256": "d6434a03bcc022197b61dcfbb8e402702ca3a75e2a7e259f2c8b2e42d02a4d97",
+    "page": "https://www.hidrotan.rs/referenca-2/",
+    "note": "Galerija 3",
+    "width": 1000,
+    "height": 667
+  },
+  {
+    "file": "references/ts-kovacica/cover.webp",
+    "label": "TS Kovačica",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/2020/02/kovacica-ovo.jpg",
+    "bytes": 130316,
+    "category": "references",
+    "sha256": "41335df31d2f333c75005417eafca648a736164f46aafbe894e2d8c59e1e2ed7",
+    "page": "https://www.hidrotan.rs/ts-kovacica/",
+    "note": "Naslovna",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "file": "certificates/pdf/hidrotan-iso-9001-sr.pdf",
+    "label": "ISO 9001 · SR",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/sertifikati-hidrotan-20261017/hidrotan-iso-9001-sr.pdf",
+    "bytes": 192494,
+    "category": "certificates",
+    "sha256": "27f7b0e10c9782c6a860ebeef1b518090a06804b6ed9df69ddea62348781eabf",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "pages": 1
+  },
+  {
+    "file": "certificates/previews/hidrotan-iso-9001-preview.webp",
+    "label": "ISO 9001",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/sertifikati-hidrotan-20261017/hidrotan-iso-9001-pregled.jpg",
+    "bytes": 74716,
+    "category": "certificates",
+    "sha256": "f8c038e3b8c439b6835dfd2aebd6baaf94eb6a574a52259838f606b2d6c65f37",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "width": 495,
+    "height": 700
+  },
+  {
+    "file": "certificates/pdf/hidrotan-iso-9001-en.pdf",
+    "label": "ISO 9001 · EN",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/sertifikati-hidrotan-20261017/hidrotan-iso-9001-en.pdf",
+    "bytes": 197937,
+    "category": "certificates",
+    "sha256": "ffe42f7b70a8c7c207ae60ea61029b5af8e27a08a1dcbcadd2d5f78a4d8dd896",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "pages": 1
+  },
+  {
+    "file": "certificates/pdf/hidrotan-iso-14001-sr.pdf",
+    "label": "ISO 14001 · SR",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/sertifikati-hidrotan-20261017/hidrotan-iso-14001-sr.pdf",
+    "bytes": 190808,
+    "category": "certificates",
+    "sha256": "e9a043b655fa672fe4de0deff46ebf2b1af5971ce78045810f1ff5b7bda7c797",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "pages": 1
+  },
+  {
+    "file": "certificates/previews/hidrotan-iso-14001-preview.webp",
+    "label": "ISO 14001",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/sertifikati-hidrotan-20261017/hidrotan-iso-14001-pregled.jpg",
+    "bytes": 72760,
+    "category": "certificates",
+    "sha256": "85b84389e6a551c45aa9e364b5961e6e71b66bfa5b42a0821811e02ac7c09e88",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "width": 495,
+    "height": 700
+  },
+  {
+    "file": "certificates/pdf/hidrotan-iso-14001-en.pdf",
+    "label": "ISO 14001 · EN",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/sertifikati-hidrotan-20261017/hidrotan-iso-14001-en.pdf",
+    "bytes": 184654,
+    "category": "certificates",
+    "sha256": "cdd28d52ab32d6d6c348d7492fabdd9a125301243050d89aad5e9c08fdef1904",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "pages": 1
+  },
+  {
+    "file": "certificates/pdf/hidrotan-iso-45001-sr.pdf",
+    "label": "ISO 45001 · SR",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/sertifikati-hidrotan-20261017/hidrotan-iso-45001-sr.pdf",
+    "bytes": 190617,
+    "category": "certificates",
+    "sha256": "a87746c4f1fbfa0685f0bd15abcf8146353ee2ba108d4581568738d00e87f9b3",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "pages": 1
+  },
+  {
+    "file": "certificates/previews/hidrotan-iso-45001-preview.webp",
+    "label": "ISO 45001",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/sertifikati-hidrotan-20261017/hidrotan-iso-45001-pregled.jpg",
+    "bytes": 75540,
+    "category": "certificates",
+    "sha256": "c5eeb839191de6e18e188600e5d2a0136080b10b361d9be19c1181576ef03b9e",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "width": 495,
+    "height": 700
+  },
+  {
+    "file": "certificates/pdf/hidrotan-iso-45001-en.pdf",
+    "label": "ISO 45001 · EN",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/sertifikati-hidrotan-20261017/hidrotan-iso-45001-en.pdf",
+    "bytes": 187988,
+    "category": "certificates",
+    "sha256": "94b23e465f989ffe941c5a1de7fdbb5c7915c11278a3848e008b930db52b67fe",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "pages": 1
+  },
+  {
+    "file": "certificates/pdf/hidrotan-iso-iec-27001-sr.pdf",
+    "label": "ISO/IEC 27001 · SR",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/sertifikati-hidrotan-20261017/hidrotan-iso-iec-27001-sr.pdf",
+    "bytes": 192488,
+    "category": "certificates",
+    "sha256": "226f5c058ef15d21ef8821472e75f162afed0a136eb69732b13fa4c4987ffdaf",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "pages": 1
+  },
+  {
+    "file": "certificates/previews/hidrotan-iso-iec-27001-preview.webp",
+    "label": "ISO/IEC 27001",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/sertifikati-hidrotan-20261017/hidrotan-iso-iec-27001-pregled.jpg",
+    "bytes": 73546,
+    "category": "certificates",
+    "sha256": "debaaf4e5c9fa53d7c5f1bdcfce17d180602b166cfc29fbfd724c3f919f30b4f",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "width": 495,
+    "height": 700
+  },
+  {
+    "file": "certificates/pdf/hidrotan-iso-iec-27001-en.pdf",
+    "label": "ISO/IEC 27001 · EN",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/sertifikati-hidrotan-20261017/hidrotan-iso-iec-27001-en.pdf",
+    "bytes": 173114,
+    "category": "certificates",
+    "sha256": "7dfbc62a84fbc964b9bdaa8a25ed58ad4664461d645db3192cc04e1c618649f9",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "pages": 1
+  },
+  {
+    "file": "certificates/previews/hidrotan-isms-mark-sr.webp",
+    "label": "ISMS · SR",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/sertifikati-hidrotan-20261017/hidrotan-isms-znak-sr.jpg",
+    "bytes": 60968,
+    "category": "certificates",
+    "sha256": "3336635d9dbdf4c4eaeda39a239e76861657b53179c0898039e39821c55ae581",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "width": 886,
+    "height": 1099
+  },
+  {
+    "file": "certificates/pdf/hidrotan-isms-mark-sr.pdf",
+    "label": "ISMS · SR",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/sertifikati-hidrotan-20261017/hidrotan-isms-znak-sr.pdf",
+    "bytes": 1190154,
+    "category": "certificates",
+    "sha256": "30ac2498c25b531f9a97b9af40fd73752e2dc9ef207d6e9b09d20a8502a0780c",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "pages": 1
+  },
+  {
+    "file": "certificates/pdf/hidrotan-isms-mark-en.pdf",
+    "label": "ISMS · EN",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/sertifikati-hidrotan-20261017/hidrotan-isms-znak-en.pdf",
+    "bytes": 2174549,
+    "category": "certificates",
+    "sha256": "39c28e746a2f62945df23e789c33b21442b543be464435ecff5838711fe31166",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "pages": 1
+  },
+  {
+    "file": "certificates/pdf/standcert-certification-usage-rules-2024.pdf",
+    "label": "StandCert · pravila",
+    "source": "https://www.hidrotan.rs/wp-content/uploads/sertifikati-hidrotan-20261017/standcert-pravila-koriscenja-sertifikacije-2024.pdf",
+    "bytes": 292264,
+    "category": "certificates",
+    "sha256": "23ccd74c870610bbfc1d00801857e2f4494d648199d44404e9450784d0750c27",
+    "page": "https://www.hidrotan.rs/o-nama/",
+    "pages": 7
+  },
+  {
+    "file": "loading/ajax-loader-lg.gif",
+    "label": "AJAX · ajax-loader-lg",
+    "source": "https://www.hidrotan.rs/wp-content/plugins/ajax-load-more/core/img/ajax-loader-lg.gif",
+    "bytes": 3208,
+    "category": "loading",
+    "sha256": "f0885f4c19a2d54e47ec62bf8c11fa8e0c30f638f7de668c03430184894e3280",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "file": "loading/ajax-loader.gif",
+    "label": "AJAX · ajax-loader",
+    "source": "https://www.hidrotan.rs/wp-content/plugins/ajax-load-more/core/img/ajax-loader.gif",
+    "bytes": 1849,
+    "category": "loading",
+    "sha256": "ed1c2c6b7b77b966dd42dbec5cda78e14595383a75aa465912cbd75c0e2dc569",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "file": "loading/loader-fading-blocks.gif",
+    "label": "AJAX · loader-fading-blocks",
+    "source": "https://www.hidrotan.rs/wp-content/plugins/ajax-load-more/core/img/loader-fading-blocks.gif",
+    "bytes": 2987,
+    "category": "loading",
+    "sha256": "614720662b401ebcc2e88a3b22d87311f4084e22881644ea7940d9841fb3dcf9",
+    "width": 32,
+    "height": 25
+  },
+  {
+    "file": "loading/loader-fading-circles.gif",
+    "label": "AJAX · loader-fading-circles",
+    "source": "https://www.hidrotan.rs/wp-content/plugins/ajax-load-more/core/img/loader-fading-circles.gif",
+    "bytes": 7021,
+    "category": "loading",
+    "sha256": "3d30dd118fabdbeeff437fc291480fb6f4a062a564a16339e3076837c1f23167",
+    "width": 40,
+    "height": 13
+  },
+  {
+    "file": "loading/spinner-chasing-arrows.gif",
+    "label": "AJAX · spinner-chasing-arrows",
+    "source": "https://www.hidrotan.rs/wp-content/plugins/ajax-load-more/core/img/spinner-chasing-arrows.gif",
+    "bytes": 3962,
+    "category": "loading",
+    "sha256": "6cf003361107ebc810fdc6251b6b74b91ce232a34c5988c74f2e430dea15ea39",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "file": "loading/spinner-ring.gif",
+    "label": "AJAX · spinner-ring",
+    "source": "https://www.hidrotan.rs/wp-content/plugins/ajax-load-more/core/img/spinner-ring.gif",
+    "bytes": 9937,
+    "category": "loading",
+    "sha256": "e250e104d40511445f3972a851a2d76eca3c7aa6d61900bfb2a24412b5186935",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "file": "loading/spinner-skype.gif",
+    "label": "AJAX · spinner-skype",
+    "source": "https://www.hidrotan.rs/wp-content/plugins/ajax-load-more/core/img/spinner-skype.gif",
+    "bytes": 9427,
+    "category": "loading",
+    "sha256": "483d0e7c3736573d17db6bcc524686141809cd4a4ffb3876e069108df4f8de63",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "file": "loading/spinner.gif",
+    "label": "AJAX · spinner",
+    "source": "https://www.hidrotan.rs/wp-content/plugins/ajax-load-more/core/img/spinner.gif",
+    "bytes": 3208,
+    "category": "loading",
+    "sha256": "f0885f4c19a2d54e47ec62bf8c11fa8e0c30f638f7de668c03430184894e3280",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "file": "loading/form.gif",
+    "label": "Učitavanje forme",
+    "source": "https://www.hidrotan.rs/wp-content/plugins/contact-forms-builder//assets/images/loader.gif",
+    "bytes": 7248,
+    "category": "loading",
+    "sha256": "4d12b9c40889e44f129b485fafc69105ac8683b753f6fa441bf2c8d2a4ffaca5",
+    "width": 22,
+    "height": 22
+  },
+  {
+    "file": "loading/gallery.gif",
+    "label": "Učitavanje galerije",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/js/ajax-loader.gif",
+    "bytes": 4178,
+    "category": "loading",
+    "sha256": "e7b44c86b050fca766a96ddac2d0932af0126da6f2305280342d909168dcce6b",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "file": "licences/slick.txt",
+    "label": "Slick",
+    "source": "https://raw.githubusercontent.com/kenwheeler/slick/master/LICENSE",
+    "bytes": 1071,
+    "category": "licences",
+    "sha256": "34bb8443ddacbea9ca25d28fdf385fa65062a3c8393db21937043a1f8df70b03"
+  },
+  {
+    "file": "licences/jquery.txt",
+    "label": "jQuery",
+    "source": "https://raw.githubusercontent.com/jquery/jquery/3.1.1/LICENSE.txt",
+    "bytes": 1606,
+    "category": "licences",
+    "sha256": "f980a306a01e5881cc8004115f7e6dde44e7f5296477237d37d169a86ce7c094"
+  },
+  {
+    "file": "original-theme/img/gplus.svg",
+    "label": "gplus.svg",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/gplus.svg",
+    "bytes": 532,
+    "category": "original-theme",
+    "sha256": "64c077fe2a10c32ede77321c07380661b55991253fc630202c19bb4270ac8cdd"
+  },
+  {
+    "file": "original-theme/img/down.webp",
+    "label": "down.webp",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/down.jpg",
+    "bytes": 370,
+    "category": "original-theme",
+    "sha256": "9e3795de0f656c6367bb55d5699068f26552321b4217ea1956a5673c19ca0bcf",
+    "width": 21,
+    "height": 14
+  },
+  {
+    "file": "original-theme/img/header_gradient.webp",
+    "label": "header_gradient.webp",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/img/header_gradient.png",
+    "bytes": 41384,
+    "category": "original-theme",
+    "sha256": "f28e10307926f91d1d4ddd62ea8dfc4728558a5d3ba1c388ac526d98a9f53862",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "original-theme/custom-font/fonts/TM_font.eot",
+    "label": "TM_font.eot",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/custom-font/fonts/TM_font.eot?webyfn",
+    "bytes": 1356,
+    "category": "original-theme",
+    "sha256": "8f084b657a2610856e41d20f1707cc95921eaf81a9f6a400348ba31a89e6dc45"
+  },
+  {
+    "file": "original-theme/custom-font/fonts/TM_font.ttf",
+    "label": "TM_font.ttf",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/custom-font/fonts/TM_font.ttf?webyfn",
+    "bytes": 1192,
+    "category": "original-theme",
+    "sha256": "5205bd1c41e6ae98d398ea431c80f217c39a842368fc41d2dc99ed97c1ee2b29"
+  },
+  {
+    "file": "original-theme/custom-font/fonts/TM_font.woff",
+    "label": "TM_font.woff",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/custom-font/fonts/TM_font.woff?webyfn",
+    "bytes": 1268,
+    "category": "original-theme",
+    "sha256": "8b8aad76c78e94dc160cfb250c3ea99d9248a8d5b4d69871b50ae735b6864b14"
+  },
+  {
+    "file": "original-theme/custom-font/fonts/TM_font.svg",
+    "label": "TM_font.svg",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/custom-font/fonts/TM_font.svg?webyfn",
+    "bytes": 1005,
+    "category": "original-theme",
+    "sha256": "13b185b2e50222db290219146ca2f60755ae88741c5041ae5f53bdfffcebf156"
+  },
+  {
+    "file": "original-theme/js/ajax-loader.gif",
+    "label": "ajax-loader.gif",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/js/ajax-loader.gif",
+    "bytes": 4178,
+    "category": "original-theme",
+    "sha256": "e7b44c86b050fca766a96ddac2d0932af0126da6f2305280342d909168dcce6b",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "file": "original-theme/js/fonts/slick.eot",
+    "label": "slick.eot",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/js/fonts/slick.eot",
+    "bytes": 2048,
+    "category": "original-theme",
+    "sha256": "06d80cf01250132fd1068701108453feee68854b750d22c344ffc0de395e1dcb"
+  },
+  {
+    "file": "original-theme/js/fonts/slick.woff",
+    "label": "slick.woff",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/js/fonts/slick.woff",
+    "bytes": 1380,
+    "category": "original-theme",
+    "sha256": "26726bac4060abb1226e6ceebc1336e84930fe7a7af1b3895a109d067f5b5dcc"
+  },
+  {
+    "file": "original-theme/js/fonts/slick.ttf",
+    "label": "slick.ttf",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/js/fonts/slick.ttf",
+    "bytes": 1892,
+    "category": "original-theme",
+    "sha256": "37bc99cfdbbc046193a26396787374d00e7b10d3a758a36045c07bd8886360d2"
+  },
+  {
+    "file": "original-theme/js/fonts/slick.svg",
+    "label": "slick.svg",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/js/fonts/slick.svg",
+    "bytes": 2152,
+    "category": "original-theme",
+    "sha256": "12459f221a0b787bf1eaebf2e4c48fca2bd9f8493f71256c3043e7a0c7e932f6"
+  },
+  {
+    "file": "original-theme/style.css",
+    "label": "style.css",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/style.css?ver=5.4.26",
+    "bytes": 32832,
+    "category": "original-theme",
+    "sha256": "bba8af2054387f898ed024d1881f5441ccfe33497cfaa4ec73cb1708209fdadd"
+  },
+  {
+    "file": "original-theme/js/slick.css",
+    "label": "slick.css",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/js/slick.css",
+    "bytes": 1776,
+    "category": "original-theme",
+    "sha256": "de1e399b07289f3b0a8d35142e363e128124a1185770e214e25e58030dad48e5"
+  },
+  {
+    "file": "original-theme/js/slick-theme.css",
+    "label": "slick-theme.css",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/js/slick-theme.css",
+    "bytes": 3145,
+    "category": "original-theme",
+    "sha256": "7adaf08052c6a6a0f8a0d0055b4f191fd07389fe41c972b69573472b2ecb406a"
+  },
+  {
+    "file": "original-theme/custom-font/style.css",
+    "label": "style.css",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/custom-font/style.css",
+    "bytes": 962,
+    "category": "original-theme",
+    "sha256": "3a7245cb9d5a32a1e203104b4bce3705af47302821bc533f2df2874a82f2b480"
+  },
+  {
+    "file": "original-theme/js/jquery-3.1.1.js",
+    "label": "jquery-3.1.1.js",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/js/jquery-3.1.1.js",
+    "bytes": 375580,
+    "category": "original-theme",
+    "sha256": "12106c25eed277dacbea65c79ec6fb2df769743b414b51be6314d42d5c6c7c92"
+  },
+  {
+    "file": "original-theme/js/slick.min.js",
+    "label": "slick.min.js",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/js/slick.min.js",
+    "bytes": 42863,
+    "category": "original-theme",
+    "sha256": "0c7178cc6ca34fb18e30f070a5e7a1c287b2d7ccfcba2cfdf06e0f46eda55740"
+  },
+  {
+    "file": "original-theme/js/navigation.js",
+    "label": "navigation.js",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/js/navigation.js?ver=20151215",
+    "bytes": 2967,
+    "category": "original-theme",
+    "sha256": "fbc199bf7f97061c41664b040e84616a0cb54441a2efc5801d5d401d3a049f3c"
+  },
+  {
+    "file": "original-theme/js/skip-link-focus-fix.js",
+    "label": "skip-link-focus-fix.js",
+    "source": "https://www.hidrotan.rs/wp-content/themes/hidrotan/js/skip-link-focus-fix.js?ver=20151215",
+    "bytes": 685,
+    "category": "original-theme",
+    "sha256": "14af47320898bd93f367026f7833c9956f14e24856976e4f9e10be31155cdcf2"
+  }
+]

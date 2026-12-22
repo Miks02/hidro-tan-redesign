@@ -1,0 +1,38 @@
+@font-face {
+  font-family: 'TM_font';
+  src:  url('fonts/TM_font.eot?webyfn');
+  src:  url('fonts/TM_font.eot?webyfn#iefix') format('embedded-opentype'),
+    url('fonts/TM_font.ttf?webyfn') format('truetype'),
+    url('fonts/TM_font.woff?webyfn') format('woff'),
+    url('fonts/TM_font.svg?webyfn#TM_font') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'TM_font' !important;
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-arrow-01:before {
+  content: "\e900";
+}
+.icon-arrow-02:before {
+  content: "\e901";
+}
+.icon-arrow-03:before {
+  content: "\e902";
+}
+.icon-arrow-04:before {
+  content: "\e903";
+}
