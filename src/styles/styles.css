@@ -24,6 +24,8 @@
         U+2215, U+FEFF, U+FFFD;
 }
 @theme {
+    --default-transition-duration: 200ms;
+
     /* Brand */
     --color-primary: #00aeef;
     --color-primary-hover: #009ad4;
