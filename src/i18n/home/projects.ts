@@ -16,7 +16,7 @@ export const projects = {
     card: {
       imageAlt: "Construction of a wastewater treatment plant",
       title: "Kostolac B Thermal Power Plant",
-      label: "Project details (in Serbian)",
+      label: "Project details",
     },
   },
 };

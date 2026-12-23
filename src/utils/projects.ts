@@ -32,5 +32,5 @@ export function getSpec(spec: string | Record<Locale, string> | undefined, local
 export function getYears({ construction }: Project["data"]) {
     if (!construction) return undefined;
     const { start, end } = construction;
-    return start === end ? String(start) : `${start}–${end ?? ""}`;
+    return end && end !== start ? `${start}–${end}` : String(start);
 }

@@ -1,5 +1,3 @@
-export const originalSite = "https://www.hidrotan.rs";
-
 export const routes = {
   sr: {
     home: "/",
@@ -20,17 +18,13 @@ export const routes = {
 export type Locale = keyof typeof routes;
 export type RouteKey = keyof typeof routes.sr;
 
-const kostolac = `${originalSite}/otpadne-vode/`;
-
 export const featuredLinks = {
   sr: {
     kolubara: `${routes.sr.references}rudarski-bazen-kolubara/`,
-    projects: `${originalSite}${routes.sr.projects}`,
-    kostolac,
+    kostolac: `${routes.sr.projects}kostolac-b-otpadne-vode/`,
   },
   en: {
     kolubara: `${routes.en.references}rudarski-bazen-kolubara/`,
-    projects: `${originalSite}${routes.en.projects}`,
-    kostolac,
+    kostolac: `${routes.en.projects}kostolac-b-otpadne-vode/`,
   },
 } as const;

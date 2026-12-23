@@ -2,6 +2,7 @@ export const projectDetails = {
   sr: {
     specsTitle: "Tehnički podaci",
     construction: "Izgradnja",
+    constructionStart: "Početak izgradnje",
     plant: "MHE",
     photo: "fotografija",
     previous: "Prethodna fotografija",
@@ -30,6 +31,7 @@ export const projectDetails = {
   en: {
     specsTitle: "Technical data",
     construction: "Construction",
+    constructionStart: "Construction start",
     plant: "SHPP",
     photo: "photo",
     previous: "Previous photo",
