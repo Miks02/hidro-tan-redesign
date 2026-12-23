@@ -1,0 +1,27 @@
+{
+  "title": {
+    "sr": "TS 220/35 kV Kovačica",
+    "en": "Kovačica 220/35 kV Substation"
+  },
+  "date": "2020-02-28",
+  "construction": {
+    "start": 2017,
+    "end": 2019
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Kovačica",
+    "transformer": "220/35 kV",
+    "line": {
+      "sr": "220 kV / 2,3 km",
+      "en": "220 kV / 2.3 km"
+    },
+    "investor": "ELEKTROMONTAŽA JUŽNA BAČKA"
+  },
+  "legacyUrls": {
+    "sr": "/ts-kovacica/",
+    "en": "/en/ps-220-35-kv-kovacica/"
+  }
+}

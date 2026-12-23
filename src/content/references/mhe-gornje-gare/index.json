@@ -1,0 +1,45 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Gornje Gare",
+    "en": "Gornje Gare Small Hydropower Plant"
+  },
+  "date": "2010-06-11",
+  "construction": {
+    "start": 2010,
+    "end": 2011
+  },
+  "coordinates": {
+    "lat": 42.919403,
+    "lng": 22.329913
+  },
+  "images": [
+    "./01.webp",
+    "./02.webp",
+    "./03.webp",
+    "./04.webp"
+  ],
+  "specs": {
+    "river": "Vlasina",
+    "municipality": "Crna Trava",
+    "netHead": {
+      "sr": "63,5 m",
+      "en": "63.5 m"
+    },
+    "penstockDiameter": "S235 DN1600 mm",
+    "penstockLength": "2800 m",
+    "flow": {
+      "sr": "2,05 m³/s; 2,05 m³/s",
+      "en": "2.05 m³/s; 2.05 m³/s"
+    },
+    "power": "2000 kW",
+    "turbines": {
+      "sr": "2 × Francis (horizontalna)",
+      "en": "2 × Francis (horizontal)"
+    },
+    "investor": "ECO ENERGO GROUP d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/referenca-3/",
+    "en": "/en/reference-3/"
+  }
+}

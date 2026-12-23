@@ -1,0 +1,44 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Kneževići",
+    "en": "Kneževići Small Hydropower Plant"
+  },
+  "date": "2013-10-14",
+  "construction": {
+    "start": 2013,
+    "end": 2016
+  },
+  "images": [
+    "./01.webp",
+    "./02.webp"
+  ],
+  "specs": {
+    "river": "Jošanica",
+    "municipality": "Raška",
+    "upperWaterLevel": {
+      "sr": "788,50 mnm",
+      "en": "788.50 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "756,50 mnm",
+      "en": "756.50 m a.s.l."
+    },
+    "netHead": {
+      "sr": "30,8 m",
+      "en": "30.8 m"
+    },
+    "penstockDiameter": "DN1200 mm",
+    "penstockLength": "505 m",
+    "flow": {
+      "sr": "2,35 m³/s",
+      "en": "2.35 m³/s"
+    },
+    "power": "577 kW",
+    "turbines": "1 × Banki",
+    "investor": "ENERGORAMA d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-knezevici/",
+    "en": "/en/small-hydropower-plant-knezevici/"
+  }
+}

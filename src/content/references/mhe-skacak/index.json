@@ -1,0 +1,44 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Skačak",
+    "en": "Skačak Small Hydropower Plant"
+  },
+  "date": "2014-05-06",
+  "construction": {
+    "start": 2014,
+    "end": 2015
+  },
+  "coordinates": {
+    "lat": 43.461904,
+    "lng": 20.94056
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "river": "Rasina",
+    "municipality": "Aleksandrovac",
+    "upperWaterLevel": {
+      "sr": "550,16 mnm",
+      "en": "550.16 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "528,16 mnm",
+      "en": "528.16 m a.s.l."
+    },
+    "netHead": "22 m",
+    "penstockDiameter": "S235 DN1200 mm",
+    "penstockLength": "860 m",
+    "flow": {
+      "sr": "1,80–2,40 m³/s",
+      "en": "1.80–2.40 m³/s"
+    },
+    "power": "375 kW",
+    "turbines": "1 × Cross-flow",
+    "investor": "Green Power d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-skacak-2/",
+    "en": "/en/small-hydropower-plant-skacak-2/"
+  }
+}

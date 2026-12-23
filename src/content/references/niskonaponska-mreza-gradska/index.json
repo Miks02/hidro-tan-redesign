@@ -1,0 +1,29 @@
+{
+  "title": {
+    "sr": "Rekonstrukcija niskonaponske mreže Gradska",
+    "en": "Reconstruction of the Gradska low-voltage network"
+  },
+  "date": "2012-09-14",
+  "construction": {
+    "start": 2012,
+    "end": 2013
+  },
+  "coordinates": {
+    "lat": 42.826669,
+    "lng": 22.331657
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Crna Trava",
+    "investor": {
+      "sr": "Opština Crna Trava",
+      "en": "Municipality of Crna Trava"
+    }
+  },
+  "legacyUrls": {
+    "sr": "/rekonstrukcija-nisko-naponske-mreze-gradska-crna-trava/",
+    "en": "/en/reconstruction-of-low-voltage-power-network-in-gradska-crna-trava/"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "title": {
+    "sr": "Raspodelna stanica B-1800, TE-KO Kostolac",
+    "en": "B-1800 Distribution Station, TE-KO Kostolac"
+  },
+  "description": {
+    "sr": "Termoelektrana Kostolac. Nabavka raspodelne stanice B-1800 za izmenu tehnologije izvoza uglja.",
+    "en": "Kostolac thermal power plant. Procurement of the B-1800 distribution station for a change in coal export technology."
+  },
+  "date": "2020-03-02",
+  "construction": {
+    "start": 2017
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Kostolac",
+    "investor": "JP EPS",
+    "contractors": "GOŠA FOM, HIDRO-TAN"
+  },
+  "legacyUrls": {
+    "sr": "/raspodelna-stanica-b-1800-te-ko-kostolac/",
+    "en": "/en/distribution-station-b-1800-te-ko-kostolac/"
+  }
+}

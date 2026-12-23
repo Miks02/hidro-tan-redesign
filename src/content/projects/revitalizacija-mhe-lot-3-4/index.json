@@ -1,0 +1,53 @@
+{
+  "title": {
+    "sr": "Revitalizacija i modernizacija MHE LOT 3 i LOT 4",
+    "en": "Revitalization and modernization of LOT 3 and LOT 4 SHPPs"
+  },
+  "description": {
+    "sr": "Postojeće mini hidroelektrane bile su obuhvaćene Programom ostvarivanja strategije razvoja energetike Republike Srbije do 2015. godine, kao objekti od istorijskog značaja za razvoj energetike u Srbiji. Modernizacija i revitalizacija bile su neophodne da bi se njihov rad i održavanje unapredili i postali efikasniji. Izabrane MHE podeljene su prema lokaciji u dve grupe: LOT 1 i 2 u zapadnoj Srbiji, sa 7 MHE, i LOT 3 i 4 u istočnoj Srbiji, sa 6 MHE.",
+    "en": "The existing small hydropower plants were included in the programme implementing the energy development strategy of the Republic of Serbia until 2015, as facilities of historical importance for the development of energy in Serbia. Their modernization and revitalization were necessary to improve their operation and maintenance and make them more efficient. The selected plants are divided by location into two groups: LOT 1 and 2 in western Serbia, with 7 plants, and LOT 3 and 4 in eastern Serbia, with 6 plants."
+  },
+  "date": "2016-09-07",
+  "images": [
+    "./01.webp",
+    "./02.webp",
+    "./03.webp",
+    "./04.webp"
+  ],
+  "facilities": [
+    {
+      "name": "Sveta Petka",
+      "municipality": "Niška Banja"
+    },
+    {
+      "name": "Sićevo",
+      "municipality": "Niška Banja"
+    },
+    {
+      "name": "Temac",
+      "municipality": "Pirot"
+    },
+    {
+      "name": "Sokolovica",
+      "municipality": "Zaječar"
+    },
+    {
+      "name": "Vučje",
+      "municipality": "Leskovac"
+    },
+    {
+      "name": "Jelašnica",
+      "municipality": "Vranje"
+    }
+  ],
+  "specs": {
+    "investor": {
+      "sr": "JP Elektroprivreda Srbije",
+      "en": "PE Electric Power Industry of Serbia"
+    }
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-lot-2/",
+    "en": "/en/small-hydropower-plant-lot-2/"
+  }
+}

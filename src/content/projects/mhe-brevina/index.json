@@ -1,0 +1,42 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Brevina",
+    "en": "Brevina Small Hydropower Plant"
+  },
+  "date": "2018-11-11",
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "river": "Brevina",
+    "municipality": "Kraljevo",
+    "upperWaterLevel": {
+      "sr": "531,50 mnm",
+      "en": "531.50 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "416,60 mnm",
+      "en": "416.60 m a.s.l."
+    },
+    "netHead": {
+      "sr": "105,80 m",
+      "en": "105.80 m"
+    },
+    "penstockDiameter": {
+      "sr": "čelik Ø 700 mm",
+      "en": "steel Ø 700 mm"
+    },
+    "penstockLength": "2374 m",
+    "flow": {
+      "sr": "0,60 m³/s",
+      "en": "0.60 m³/s"
+    },
+    "power": "500 kW",
+    "turbines": "1 × Pelton",
+    "investor": "BREVINA d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-brevina/",
+    "en": "/en/small-hydropower-plant-brevina/"
+  }
+}

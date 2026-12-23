@@ -1,0 +1,26 @@
+{
+  "title": {
+    "sr": "Homogenizacija, Rudarski bazen Kolubara",
+    "en": "Homogenisation, Kolubara Mining Basin"
+  },
+  "description": {
+    "sr": "Izgradnja infrastrukture na novoj deponiji uglja.",
+    "en": "Construction of infrastructure at the new coal depot."
+  },
+  "date": "2020-03-03",
+  "construction": {
+    "start": 2016
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Lazarevac",
+    "investor": "JP EPS",
+    "contractors": "ENERGOPROJEKT OPREMA, HIDRO-TAN"
+  },
+  "legacyUrls": {
+    "sr": "/homogenizacija/",
+    "en": "/en/homogenisation/"
+  }
+}

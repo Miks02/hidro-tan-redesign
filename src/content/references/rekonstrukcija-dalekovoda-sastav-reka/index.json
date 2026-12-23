@@ -1,0 +1,28 @@
+{
+  "title": {
+    "sr": "Rekonstrukcija dalekovoda 10 kV Sastav Reka",
+    "en": "Reconstruction of the Sastav Reka 10 kV transmission line"
+  },
+  "date": "2010-11-14",
+  "construction": {
+    "start": 2011,
+    "end": 2012
+  },
+  "coordinates": {
+    "lat": 42.90016,
+    "lng": 22.347163
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Crna Trava",
+    "length": "9 km",
+    "line": "10 kV",
+    "investor": "ECO ENERGO GROUP d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/rekonstrukcija-dalekovoda-sastav-reka-10kv/",
+    "en": "/en/reconstruction-of-ohtl-sastav-reka-10kv/"
+  }
+}

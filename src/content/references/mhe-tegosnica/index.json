@@ -1,0 +1,47 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Tegošnica",
+    "en": "Tegošnica Small Hydropower Plant"
+  },
+  "date": "2017-10-02",
+  "construction": {
+    "start": 2009,
+    "end": 2010
+  },
+  "images": [
+    "./01.webp",
+    "./02.webp",
+    "./03.webp"
+  ],
+  "specs": {
+    "river": "Gradska",
+    "municipality": "Crna Trava",
+    "upperWaterLevel": {
+      "sr": "667,50 mnm",
+      "en": "667.50 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "567,70 mnm",
+      "en": "567.70 m a.s.l."
+    },
+    "netHead": {
+      "sr": "91,97 m",
+      "en": "91.97 m"
+    },
+    "penstockLength": "3980 m",
+    "flow": {
+      "sr": "2,00 m³/s",
+      "en": "2.00 m³/s"
+    },
+    "power": "1520 kW",
+    "turbines": {
+      "sr": "2 × Francis i Turgo",
+      "en": "2 × Francis and Turgo"
+    },
+    "investor": "ECO ENERGO GROUP d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mhe-jabukovik/",
+    "en": "/en/mhe-jabukovik-2/"
+  }
+}

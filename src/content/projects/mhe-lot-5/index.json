@@ -1,0 +1,39 @@
+{
+  "title": {
+    "sr": "Male hidroelektrane LOT 5, Rovni i Ćelije",
+    "en": "LOT 5 Small Hydropower Plants, Rovni and Ćelije"
+  },
+  "date": "2018-12-07",
+  "construction": {
+    "start": 2017
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "facilities": [
+    {
+      "name": "Rovni",
+      "municipality": "Valjevo",
+      "power": "1217 kW"
+    },
+    {
+      "name": "Ćelije",
+      "municipality": "Kruševac",
+      "power": "3800 kW"
+    }
+  ],
+  "specs": {
+    "firstSync": {
+      "sr": "2019.",
+      "en": "2019"
+    },
+    "investor": {
+      "sr": "JP Elektroprivreda Srbije",
+      "en": "PE Electric Power Industry of Serbia"
+    }
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-lot-5/",
+    "en": "/en/small-hydropower-plant-lot-5/"
+  }
+}

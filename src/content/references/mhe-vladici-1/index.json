@@ -1,0 +1,39 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Vladići 1",
+    "en": "Vladići 1 Small Hydropower Plant"
+  },
+  "date": "2013-05-13",
+  "construction": {
+    "start": 2013,
+    "end": 2015
+  },
+  "coordinates": {
+    "lat": 43.397399,
+    "lng": 20.790061
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "river": "Jošanica",
+    "municipality": "Raška",
+    "netHead": {
+      "sr": "61,90 m",
+      "en": "61.90 m"
+    },
+    "penstockDiameter": "S235 DN1200 mm",
+    "penstockLength": "1270 m",
+    "flow": {
+      "sr": "1,85 m³/s",
+      "en": "1.85 m³/s"
+    },
+    "power": "946 kW",
+    "turbines": "Banki",
+    "investor": "VLADIĆI 1 NOVA d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-vladici-1/",
+    "en": "/en/small-hydropower-plant-vladici-1/"
+  }
+}

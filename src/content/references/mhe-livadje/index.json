@@ -1,0 +1,41 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Livađe",
+    "en": "Livađe Small Hydropower Plant"
+  },
+  "date": "2010-01-05",
+  "construction": {
+    "start": 2010,
+    "end": 2010
+  },
+  "coordinates": {
+    "lat": 42.897233,
+    "lng": 22.352373
+  },
+  "images": [
+    "./01.webp",
+    "./02.webp"
+  ],
+  "specs": {
+    "river": "Darkovačka",
+    "municipality": "Crna Trava",
+    "netHead": "257 m",
+    "penstockDiameter": "S235 DN500 mm",
+    "penstockLength": "2500 m",
+    "flow": {
+      "sr": "0,21 m³/s",
+      "en": "0.21 m³/s"
+    },
+    "power": "450 kW",
+    "turbines": "1 × Turgo",
+    "firstSync": {
+      "sr": "avgust 2010.",
+      "en": "August 2010"
+    },
+    "investor": "ECO ENERGO GROUP d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mhe-livadje/",
+    "en": "/en/small-hydropower-plant-livadje-2/"
+  }
+}

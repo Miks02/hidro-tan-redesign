@@ -1,0 +1,39 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Rekovići",
+    "en": "Rekovići Small Hydropower Plant"
+  },
+  "date": "2018-04-11",
+  "images": [
+    "./01.webp",
+    "./02.webp",
+    "./03.webp"
+  ],
+  "specs": {
+    "river": "Lim",
+    "municipality": "Priboj",
+    "upperWaterLevel": {
+      "sr": "395,50 mnm",
+      "en": "395.50 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "390,00 mnm",
+      "en": "390.00 m a.s.l."
+    },
+    "netHead": {
+      "sr": "5,05 m",
+      "en": "5.05 m"
+    },
+    "flow": "165 m³/s",
+    "power": {
+      "sr": "7,9 MW",
+      "en": "7.9 MW"
+    },
+    "turbines": "3 × Kaplan",
+    "investor": "Mini Hydro investments d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-rekovici/",
+    "en": "/en/small-hydropower-plant-rekovici/"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "title": {
+    "sr": "Rekonstrukcija dalekovoda 10 kV Tegošnica – Sastav Reka",
+    "en": "Reconstruction of the Tegošnica – Sastav Reka 10 kV transmission line"
+  },
+  "date": "2010-11-04",
+  "coordinates": {
+    "lat": 42.903218,
+    "lng": 22.34339
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Crna Trava",
+    "length": "11 km",
+    "line": "10 kV",
+    "firstSync": "2010",
+    "investor": "ECO ENERGO GROUP d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mhe-tegosnica/",
+    "en": "/en/mhe-tegosnica-2/"
+  }
+}

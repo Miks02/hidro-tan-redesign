@@ -1,0 +1,26 @@
+{
+  "title": {
+    "sr": "TS Bistrica",
+    "en": "Bistrica Substation"
+  },
+  "description": {
+    "sr": "Građevinski i elektromontažni radovi na izgradnji TS.",
+    "en": "Construction and electrical installation works on the substation."
+  },
+  "date": "2020-03-02",
+  "construction": {
+    "start": 2017
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Nova Varoš",
+    "investor": "AD ELEKTROMREŽA SRBIJE",
+    "contractors": "ELEKTROMONTAŽA, HIDRO-TAN"
+  },
+  "legacyUrls": {
+    "sr": "/ts-bistrica/",
+    "en": "/en/ps-bistrica/"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Virovci",
+    "en": "Virovci Small Hydropower Plant"
+  },
+  "date": "2015-03-06",
+  "construction": {
+    "start": 2015,
+    "end": 2016
+  },
+  "coordinates": {
+    "lat": 42.389887,
+    "lng": 22.408225
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "river": "Nazarička",
+    "municipality": "Bosilegrad",
+    "upperWaterLevel": {
+      "sr": "1050,5 mnm",
+      "en": "1050.5 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "964,0 mnm",
+      "en": "964.0 m a.s.l."
+    },
+    "netHead": {
+      "sr": "80,55 m",
+      "en": "80.55 m"
+    },
+    "penstockDiameter": {
+      "sr": "čelik 650 mm",
+      "en": "steel 650 mm"
+    },
+    "penstockLength": "1750 m",
+    "flow": {
+      "sr": "0,5 m³/s",
+      "en": "0.5 m³/s"
+    },
+    "power": "305 kW",
+    "turbines": "1 × Turgo",
+    "investor": "MHE VIROVCI d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-virovci/",
+    "en": "/en/small-hydropower-plant-virovci-2/"
+  }
+}

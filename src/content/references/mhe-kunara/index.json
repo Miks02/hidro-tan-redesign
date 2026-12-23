@@ -1,0 +1,52 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Kunara",
+    "en": "Kunara Small Hydropower Plant"
+  },
+  "date": "2013-11-04",
+  "construction": {
+    "start": 2013,
+    "end": 2016
+  },
+  "coordinates": {
+    "lat": 43.54946,
+    "lng": 20.618981
+  },
+  "images": [
+    "./01.webp",
+    "./02.webp",
+    "./03.webp"
+  ],
+  "specs": {
+    "river": "Brezanska",
+    "municipality": "Kraljevo",
+    "upperWaterLevel": {
+      "sr": "448,85 mnm",
+      "en": "448.85 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "292,45 mnm",
+      "en": "292.45 m a.s.l."
+    },
+    "netHead": {
+      "sr": "145,76 m",
+      "en": "145.76 m"
+    },
+    "penstockDiameter": {
+      "sr": "čelik DN1000, GRP DN900 mm",
+      "en": "steel DN1000, GRP DN900 mm"
+    },
+    "penstockLength": "3000; 608 m",
+    "flow": {
+      "sr": "1,55 m³/s",
+      "en": "1.55 m³/s"
+    },
+    "power": "1600 kW",
+    "turbines": "1 × Pelton",
+    "investor": "KUNARA2016 d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-kunara-2/",
+    "en": "/en/small-hydropower-plant-kunara-2/"
+  }
+}

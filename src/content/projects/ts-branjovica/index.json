@@ -1,0 +1,21 @@
+{
+  "title": {
+    "sr": "TS 35/10 kV Branjovica",
+    "en": "Branjovica 35/10 kV Substation"
+  },
+  "date": "2018-09-14",
+  "construction": {
+    "start": 2018
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Bosilegrad",
+    "investor": "MHE BRANJEVICA d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/ps-35-10-kv-branjovica/",
+    "en": "/en/ps-35-10-kv-branjovica-2/"
+  }
+}

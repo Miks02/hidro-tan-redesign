@@ -1,0 +1,39 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Branjovica",
+    "en": "Branjovica Small Hydropower Plant"
+  },
+  "date": "2018-06-13",
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "river": "Bistarska",
+    "municipality": "Bosilegrad",
+    "upperWaterLevel": {
+      "sr": "823,00 mnm",
+      "en": "823.00 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "772,50 mnm",
+      "en": "772.50 m a.s.l."
+    },
+    "netHead": {
+      "sr": "42,5 m",
+      "en": "42.5 m"
+    },
+    "penstockDiameter": "GRP DN1100 mm",
+    "penstockLength": "2855 m",
+    "flow": {
+      "sr": "1,90 m³/s",
+      "en": "1.90 m³/s"
+    },
+    "power": "628 kW",
+    "turbines": "2 × Francis",
+    "investor": "BRANJEVICA d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-branjovica/",
+    "en": "/en/small-hydropower-plant-branjovica/"
+  }
+}

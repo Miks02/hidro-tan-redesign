@@ -1,0 +1,46 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Darkovce",
+    "en": "Darkovce Small Hydropower Plant"
+  },
+  "date": "2013-01-12",
+  "construction": {
+    "start": 2013,
+    "end": 2014
+  },
+  "coordinates": {
+    "lat": 42.871289,
+    "lng": 22.338366
+  },
+  "images": [
+    "./01.webp",
+    "./02.webp",
+    "./03.webp"
+  ],
+  "specs": {
+    "river": "Darkovačka",
+    "municipality": "Crna Trava",
+    "upperWaterLevel": {
+      "sr": "1000,00 mnm",
+      "en": "1000.00 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "894,30 mnm",
+      "en": "894.30 m a.s.l."
+    },
+    "netHead": "100 m",
+    "penstockDiameter": "PE DN315; PE DN355; PE DN400 mm",
+    "penstockLength": "1339 m; 1580 m; 250 m",
+    "flow": {
+      "sr": "0,23 m³/s",
+      "en": "0.23 m³/s"
+    },
+    "power": "186 kW",
+    "turbines": "Turgo",
+    "investor": "PD GRAĐEVINA-VISOKOGRADNJA I PROIZVODNJA ELEKTRIČNE ENERGIJE d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-darkovac-2/",
+    "en": "/en/small-hydropower-plant-darkovac-2/"
+  }
+}

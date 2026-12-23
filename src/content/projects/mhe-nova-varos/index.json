@@ -1,0 +1,34 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Nova Varoš",
+    "en": "Nova Varoš Small Hydropower Plant"
+  },
+  "date": "2017-01-11",
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "river": "Poblaćnica",
+    "municipality": "Priboj",
+    "upperWaterLevel": {
+      "sr": "633,11 mnm",
+      "en": "633.11 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "591,62 mnm",
+      "en": "591.62 m a.s.l."
+    },
+    "netHead": {
+      "sr": "41,49 m",
+      "en": "41.49 m"
+    },
+    "penstockDiameter": "Ø 900 mm",
+    "penstockLength": "3280 m",
+    "turbines": "1 × Pelton",
+    "investor": "POLIESTER GRUPA d.o.o. PRIBOJ"
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-mezdreja/",
+    "en": "/en/small-hydropower-plant-mezdreja/"
+  }
+}

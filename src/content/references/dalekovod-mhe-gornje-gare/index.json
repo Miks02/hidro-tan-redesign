@@ -1,0 +1,25 @@
+{
+  "title": {
+    "sr": "Dalekovod 10 kV za MHE Gornje Gare",
+    "en": "10 kV Transmission Line for Gornje Gare SHPP"
+  },
+  "date": "2011-08-14",
+  "construction": {
+    "start": 2011,
+    "end": 2011
+  },
+  "coordinates": {
+    "lat": 42.919403,
+    "lng": 22.329913
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "investor": "ECO ENERGO GROUP d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/dalekovod-10kv-za-malu-hidroelektranu-gornje-gare/",
+    "en": "/en/ohtl-10kv-for-shpp-gornje-gare/"
+  }
+}
