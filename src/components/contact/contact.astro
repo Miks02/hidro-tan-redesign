@@ -1,0 +1,57 @@
+---
+import { Image } from "astro:assets";
+import ContactDetail from "./contact-detail.astro";
+import ContactForm from "./contact-form.astro";
+import { contact } from "../../i18n/contact";
+import { footer } from "../../i18n/footer";
+import { about } from "../../i18n/home/about";
+import { navigation } from "../../i18n/navigation";
+import type { Locale } from "../../i18n/routes";
+
+interface Props {
+    locale: Locale;
+}
+
+const { locale } = Astro.props;
+const content = contact[locale];
+const details = footer[locale];
+const linkClass = "transition-colors hover:text-link";
+---
+
+<section class="grid grow lg:min-h-[calc(100svh-var(--spacing-navbar))] lg:grid-cols-2">
+    <div class="relative isolate flex flex-col justify-end px-5 pt-64 pb-5 sm:px-12 sm:pt-80 sm:pb-12 lg:px-10 lg:pb-10 xl:pl-18">
+        <Image
+            src="/about-us/about-us-cropped-upscaled.webp"
+            alt={about[locale].imageAlt}
+            width={1760}
+            height={1228}
+            loading="eager"
+            fetchpriority="high"
+            class="absolute inset-0 -z-10 size-full object-cover object-[88%_0%]"
+        />
+        <div class="pointer-events-none absolute inset-0 -z-10 bg-linear-to-t from-secondary/70 to-transparent to-70%"></div>
+
+        <dl class="grid gap-3 sm:grid-cols-2 lg:gap-4">
+            <ContactDetail icon="phone" label={details.phone}>
+                <a href="tel:+381113110233" class={linkClass}>{details.phoneNumber}</a>
+                <span class="block text-caption font-medium text-muted">{details.fax} {details.faxNumber}</span>
+            </ContactDetail>
+            <ContactDetail icon="mail" label={details.email}>
+                <a href="mailto:office@hidrotan.rs" class={linkClass}>office@hidrotan.rs</a>
+            </ContactDetail>
+            <ContactDetail icon="map-pin" label={details.address}>
+                Jurija Gagarina 13
+                <span class="block text-caption font-medium text-muted">{details.city}</span>
+            </ContactDetail>
+            <ContactDetail icon="clock" label={details.hours}>{details.schedule}</ContactDetail>
+        </dl>
+    </div>
+
+    <div class="flex flex-col justify-center gap-8 bg-sky-75 px-5 py-12 sm:px-12 lg:px-14 xl:px-18">
+        <div>
+            <h1 class="text-4xl font-bold text-secondary sm:text-5xl">{navigation[locale].contact}</h1>
+            <p class="mt-4 text-lead text-pretty text-muted">{content.lead}</p>
+        </div>
+        <ContactForm locale={locale} />
+    </div>
+</section>
