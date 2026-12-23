@@ -8,6 +8,10 @@
     "start": 2016,
     "end": 2017
   },
+  "coordinates": {
+    "lat": 42.4164,
+    "lng": 22.498
+  },
   "images": [
     "./01.webp"
   ],

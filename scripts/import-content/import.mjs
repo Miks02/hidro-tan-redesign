@@ -182,7 +182,7 @@ async function importEntry(collection, entry, posts, markers) {
     else specs[key] = localize(key, value);
   }
 
-  const marker = markers.get(entry.marker);
+  const marker = entry.coordinates ?? markers.get(entry.marker);
   if (entry.marker && !marker) throw new Error(`Nema markera "${entry.marker}"`);
 
   const folder = path.join(root, "src/content", collection, entry.slug);
