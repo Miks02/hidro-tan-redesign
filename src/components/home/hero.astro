@@ -16,7 +16,8 @@ const navProps = navigation[locale];
 const heroProps = hero[locale];
 ---
 
-<section id="hero" class="relative isolate flex min-h-svh flex-col gap-8 px-5 pt-24 pb-[5svh] text-surface lg:px-18">
+<section id="hero" class="relative isolate flex min-h-[calc(100svh-var(--spacing-navbar))] flex-col gap-8 px-5 pt-4 pb-[5svh] text-surface lg:px-18">
+    <!-- The background extends behind the translucent navbar -->
     <Image
         src="/home/zupanj.webp"
         alt={heroProps.imageAlt}
@@ -24,9 +25,9 @@ const heroProps = hero[locale];
         height={1080}
         loading="eager"
         fetchpriority="high"
-        class="absolute inset-0 -z-10 size-full object-cover"
+        class="absolute inset-x-0 -top-navbar -z-10 h-[calc(100%+var(--spacing-navbar))] w-full object-cover"
     />
-    <div class="pointer-events-none absolute inset-0 -z-10 bg-linear-to-l from-black/50 md:from-black/20 to-black/65"></div>
+    <div class="pointer-events-none absolute inset-x-0 -top-navbar bottom-0 -z-10 bg-linear-to-l from-black/50 md:from-black/20 to-black/65"></div>
     <div class="my-auto flex w-full max-w-3xl flex-col items-center gap-6 text-center md:items-start md:text-left">
         <div class="space-y-4">
             <h1 class="text-5xl leading-[1.05] font-bold tracking-tight text-balance sm:text-7xl lg:text-8xl">{heroProps.title}</h1>

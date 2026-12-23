@@ -34,10 +34,14 @@
 
     --shadow-all: 0 0 5px #333;
 
+    /* Layout */
+    --spacing-navbar: 5rem;
+
     /* Backgrounds */
     --color-background: #ffffff;
     --color-surface: #f5f8fa;
     --color-surface-alt: #eaf1f5;
+    --color-gray-150: color-mix(in oklab, var(--color-gray-200) 60%, white);
     --color-sky-75: color-mix(in oklab, var(--color-sky-50), var(--color-sky-100));
 
     /* Typography */

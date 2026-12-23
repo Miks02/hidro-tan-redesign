@@ -1,0 +1,40 @@
+---
+import { icons } from "@iconify-json/lucide";
+import type { HTMLAttributes } from "astro/types";
+
+interface Props {
+    label: string;
+    name: string;
+    icon?: keyof typeof icons.icons;
+    type?: "text" | "email" | "tel" | "textarea";
+    placeholder?: string;
+    autocomplete?: HTMLAttributes<"input">["autocomplete"];
+    required?: boolean;
+    rows?: number;
+}
+
+const { label, name, icon, type = "text", placeholder, autocomplete, required, rows = 6 } = Astro.props;
+
+const fieldClass = "min-w-0 flex-1 bg-transparent py-3.5 text-base font-normal text-foreground outline-hidden placeholder:text-muted";
+---
+
+<label class="group flex cursor-pointer flex-col gap-2 text-caption font-semibold">
+    {label}
+    <div
+        class="flex cursor-text items-start gap-3 rounded-md border border-transparent bg-background px-4 shadow-md transition hover:border-secondary/40 focus-within:border-secondary focus-within:ring-3 focus-within:ring-secondary/15 hover:focus-within:border-secondary"
+    >
+        {icon && (
+            <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                class="mt-4 size-5 shrink-0 text-link transition-colors group-focus-within:text-secondary"
+                set:html={icons.icons[icon].body}
+            />
+        )}
+        {type === "textarea" ? (
+            <textarea name={name} rows={rows} placeholder={placeholder} required={required} class:list={[fieldClass, "min-h-32 resize-none"]} />
+        ) : (
+            <input type={type} name={name} placeholder={placeholder} autocomplete={autocomplete} required={required} class={fieldClass} />
+        )}
+    </div>
+</label>

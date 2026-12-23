@@ -16,9 +16,11 @@ const locale: Locale = Astro.currentLocale === "en" ? "en" : "sr";
         <meta name="generator" content={Astro.generator} />
         <title>HIDRO-TAN</title>
     </head>
-    <body>
+    <body class="min-h-screen flex flex-col">
         <Navbar />
-        <slot />
+        <main class="flex-1 grow flex-col flex">
+            <slot />
+        </main>
         <Footer locale={locale} />
     </body>
 </html>
