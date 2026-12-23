@@ -4,7 +4,7 @@ import { navigation } from "../../i18n/navigation";
 import { featuredLinks, type Locale } from "../../i18n/routes";
 import Button from "../shared/button.astro";
 import FeaturedCard from "./featured-card.astro";
-import FeaturedSection from "./featured-section.astro";
+import FeaturedSection from "../shared/featured-section.astro";
 
 interface Props {
     locale: Locale;
@@ -19,7 +19,7 @@ const links = featuredLinks[locale];
     titleId="projects-title"
     title={navigation[locale].projects}
     lead={content.lead}
-    description={content.description}
+    paragraphs={[content.description]}
     imagePosition="left"
 >
     <Button slot="action" type="anchor" href={links.projects} variant="secondary" label={content.button} icon="hard-hat" />

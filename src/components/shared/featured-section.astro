@@ -3,11 +3,11 @@ interface Props {
     titleId: string;
     title: string;
     lead: string;
-    description: string;
+    paragraphs: string[];
     imagePosition: "left" | "right";
 }
 
-const { titleId, title, lead, description, imagePosition } = Astro.props;
+const { titleId, title, lead, paragraphs, imagePosition } = Astro.props;
 ---
 
 <section
@@ -19,8 +19,12 @@ const { titleId, title, lead, description, imagePosition } = Astro.props;
             {title}
         </h2>
         <p class="mt-5 w-full text-lead text-pretty text-foreground">{lead}</p>
-        <p class="mt-4 mb-6 text-body text-pretty text-muted">{description}</p>
-        <slot name="action" />
+        {paragraphs.map((paragraph) => <p class="mt-4 text-body text-pretty text-muted">{paragraph}</p>)}
+        {Astro.slots.has("action") && (
+            <div class="mt-6">
+                <slot name="action" />
+            </div>
+        )}
     </div>
     <slot />
 </section>
