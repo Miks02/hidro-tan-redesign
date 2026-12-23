@@ -1,0 +1,52 @@
+---
+import { icons } from "@iconify-json/lucide";
+import { Image } from "astro:assets";
+import type { Locale } from "../../i18n/routes";
+import { getProjectUrl, getSpec, getYears, type Project } from "../../utils/projects";
+
+interface Props {
+    locale: Locale;
+    project: Project;
+}
+
+const { locale, project } = Astro.props;
+const { title, images, specs } = project.data;
+
+const details = [
+    { icon: icons.icons["map-pin"].body, value: getSpec(specs.municipality, locale) },
+    { icon: icons.icons.zap.body, value: getSpec(specs.power ?? specs.transformer, locale) },
+    { icon: icons.icons.ruler.body, value: getSpec(specs.length, locale) },
+    { icon: icons.icons.calendar.body, value: getYears(project.data) },
+].filter(({ value }) => value);
+---
+
+<a
+    href={getProjectUrl(project, locale)}
+    class="group relative isolate flex aspect-4/3 items-end justify-between gap-4 overflow-hidden rounded-lg bg-foreground p-4 text-white shadow-xl hover:shadow-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-secondary active:shadow-md motion-safe:transition motion-safe:active:scale-98 sm:aspect-[1.93] sm:p-5 md:aspect-3/2 lg:aspect-[1.93]"
+>
+    <Image
+        src={images[0]}
+        alt=""
+        widths={[480, 800, 1280]}
+        sizes="(min-width: 80rem) 628px, (min-width: 48rem) 50vw, 100vw"
+        class="absolute inset-0 -z-20 size-full object-cover motion-safe:transition-transform motion-safe:group-hover:scale-105"
+    />
+    <span class="absolute inset-x-0 bottom-0 -z-10 h-full bg-linear-to-t from-foreground/95 via-foreground/55 to-transparent lg:h-2/3"></span>
+    <div>
+        <h3 class="text-xl leading-tight font-bold tracking-tight text-balance sm:text-2xl">{title[locale]}</h3>
+        <ul class="mt-2.5 flex flex-wrap gap-x-5 gap-y-1.5 text-caption font-medium">
+            {details.map(({ icon, value }) => (
+                <li class="flex items-center gap-2">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" class="size-4.5 shrink-0" set:html={icon} />
+                    {value}
+                </li>
+            ))}
+        </ul>
+    </div>
+    <svg
+        aria-hidden="true"
+        viewBox="0 0 24 24"
+        class="size-6 shrink-0 motion-safe:transition-transform motion-safe:group-hover:translate-x-1 motion-safe:group-hover:-translate-y-1"
+        set:html={icons.icons["arrow-up-right"].body}
+    />
+</a>

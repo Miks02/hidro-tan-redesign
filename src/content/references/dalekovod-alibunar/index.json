@@ -1,0 +1,26 @@
+{
+  "title": {
+    "sr": "Dalekovod Alibunar",
+    "en": "Alibunar Transmission Line"
+  },
+  "description": {
+    "sr": "2×110 kV Košava–Alibunar. Podstanica za vetropark Košava.",
+    "en": "2×110 kV Košava–Alibunar. Substation for the Košava wind farm."
+  },
+  "date": "2020-03-03",
+  "construction": {
+    "start": 2018,
+    "end": 2019
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Alibunar",
+    "investor": "ELEKTROMONTAŽA"
+  },
+  "legacyUrls": {
+    "sr": "/dalekovod-alibunar/",
+    "en": "/en/ohtl-alibunar/"
+  }
+}

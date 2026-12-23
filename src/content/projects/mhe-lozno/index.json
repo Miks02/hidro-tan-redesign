@@ -1,0 +1,39 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Lozno",
+    "en": "Lozno Small Hydropower Plant"
+  },
+  "date": "2018-08-13",
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "river": "Deževska",
+    "municipality": "Novi Pazar",
+    "upperWaterLevel": {
+      "sr": "893,92 mnm",
+      "en": "893.92 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "806,50 mnm",
+      "en": "806.50 m a.s.l."
+    },
+    "netHead": "80 m",
+    "penstockDiameter": "DN700 / DN600",
+    "penstockLength": {
+      "sr": "1782,65 m",
+      "en": "1782.65 m"
+    },
+    "flow": {
+      "sr": "0,5 m³/s",
+      "en": "0.5 m³/s"
+    },
+    "power": "320 kW",
+    "turbines": "Turgo",
+    "investor": "CLEAN ENERGY SOLUTIONS d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-lozno/",
+    "en": "/en/small-hydropower-plant-lozno/"
+  }
+}

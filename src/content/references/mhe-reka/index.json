@@ -1,0 +1,43 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Reka",
+    "en": "Reka Small Hydropower Plant"
+  },
+  "date": "2016-06-11",
+  "construction": {
+    "start": 2016,
+    "end": 2017
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "river": "Bistarska",
+    "municipality": "Bosilegrad",
+    "upperWaterLevel": {
+      "sr": "769,70 mnm",
+      "en": "769.70 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "714,00 mnm",
+      "en": "714.00 m a.s.l."
+    },
+    "netHead": {
+      "sr": "48,20 m",
+      "en": "48.20 m"
+    },
+    "penstockDiameter": "GRP 1200/1100 mm",
+    "penstockLength": "3780 m",
+    "flow": {
+      "sr": "1,90 m³/s",
+      "en": "1.90 m³/s"
+    },
+    "power": "800 kW",
+    "turbines": "2 × Francis",
+    "investor": "SPRING ENERGY DVA MHE REKA d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-reka/",
+    "en": "/en/small-hydropower-plant-reka/"
+  }
+}

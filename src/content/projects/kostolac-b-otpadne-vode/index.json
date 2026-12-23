@@ -1,0 +1,25 @@
+{
+  "title": {
+    "sr": "Postrojenje za otpadne vode, TE Kostolac B",
+    "en": "Wastewater treatment plant, Kostolac B Thermal Power Plant"
+  },
+  "description": {
+    "sr": "Izgradnja i puštanje u rad postrojenja za prečišćavanje otpadne vode iz termoelektrane Kostolac B.",
+    "en": "Construction and commissioning of a wastewater treatment plant at the Kostolac B thermal power plant."
+  },
+  "date": "2020-03-04",
+  "construction": {
+    "start": 2017
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Kostolac",
+    "investor": "JP EPS",
+    "contractors": "VEOLIA, ENERGOTEHNIKA JUŽNA BAČKA, HIDRO-TAN"
+  },
+  "legacyUrls": {
+    "sr": "/otpadne-vode/"
+  }
+}

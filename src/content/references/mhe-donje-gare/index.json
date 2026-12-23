@@ -1,0 +1,42 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Donje Gare",
+    "en": "Donje Gare Small Hydropower Plant"
+  },
+  "date": "2012-01-11",
+  "construction": {
+    "start": 2012,
+    "end": 2013
+  },
+  "coordinates": {
+    "lat": 42.934824,
+    "lng": 22.307901
+  },
+  "images": [
+    "./01.webp",
+    "./02.webp",
+    "./03.webp",
+    "./04.webp"
+  ],
+  "specs": {
+    "river": "Vlasina",
+    "municipality": "Crna Trava",
+    "netHead": "75 m",
+    "penstockDiameter": "S235 DN1600 mm",
+    "penstockLength": "2500 m",
+    "flow": {
+      "sr": "4,80 m³/s",
+      "en": "4.80 m³/s"
+    },
+    "power": "2600 kW",
+    "turbines": {
+      "sr": "3 × Francis (horizontalna)",
+      "en": "3 × Francis (horizontal)"
+    },
+    "investor": "ECO ENERGO GROUP d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/referenca-2/",
+    "en": "/en/reference-2/"
+  }
+}

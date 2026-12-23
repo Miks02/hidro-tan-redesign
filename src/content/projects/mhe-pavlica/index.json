@@ -1,0 +1,33 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Pavlica",
+    "en": "Pavlica Small Hydropower Plant"
+  },
+  "date": "2018-05-13",
+  "images": [
+    "./01.webp",
+    "./02.webp",
+    "./03.webp"
+  ],
+  "specs": {
+    "river": "Ibar",
+    "municipality": "Raška",
+    "upperWaterLevel": {
+      "sr": "389,00 mnm",
+      "en": "389.00 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "384,00 mnm",
+      "en": "384.00 m a.s.l."
+    },
+    "netHead": "5 m",
+    "flow": "60 m³/s",
+    "power": "2700 kW",
+    "turbines": "2 × Kaplan",
+    "investor": "PAVLICA d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-pavlica/",
+    "en": "/en/small-hydropower-plant-pavlica/"
+  }
+}

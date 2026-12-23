@@ -1,0 +1,26 @@
+{
+  "title": {
+    "sr": "Regulacija reke Peštan, I faza",
+    "en": "Peštan River regulation, phase I"
+  },
+  "description": {
+    "sr": "Izvođenje radova na regulaciji reke Peštan, I faza. Izgradnja puta Baroševac–Medoševac–Vreoci.",
+    "en": "Works on the regulation of the Peštan River, phase I. Construction of the Baroševac–Medoševac–Vreoci road."
+  },
+  "date": "2020-02-28",
+  "construction": {
+    "start": 2018
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Lazarevac",
+    "investor": "JP EPS",
+    "contractors": "HIDRO-TAN, HIDROTEHNIKA-HIDROENERGETIKA, ENERGOPROJEKT-NISKOGRADNJA"
+  },
+  "legacyUrls": {
+    "sr": "/regulacija-reke-pestan-i-faza/",
+    "en": "/en/regulation-of-pestan-river-phase-i/"
+  }
+}

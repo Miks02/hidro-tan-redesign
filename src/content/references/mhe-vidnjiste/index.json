@@ -1,0 +1,46 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Vidnjište",
+    "en": "Vidnjište Small Hydropower Plant"
+  },
+  "date": "2018-01-10",
+  "construction": {
+    "start": 2018,
+    "end": 2018
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "river": "Vidnjište",
+    "municipality": "Crna Trava",
+    "upperWaterLevel": {
+      "sr": "886,30 mnm",
+      "en": "886.30 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "723,70 mnm",
+      "en": "723.70 m a.s.l."
+    },
+    "netHead": {
+      "sr": "155,05 m",
+      "en": "155.05 m"
+    },
+    "penstockDiameter": {
+      "sr": "čelik 500 mm",
+      "en": "steel 500 mm"
+    },
+    "penstockLength": "2594 m",
+    "flow": {
+      "sr": "0,23 m³/s",
+      "en": "0.23 m³/s"
+    },
+    "power": "299 kW",
+    "turbines": "1 × Pelton",
+    "investor": "MINI HYDRO INVESTMENTS-PROJECTS d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-vidnjiste/",
+    "en": "/en/small-hydropower-plant-vidnjiste/"
+  }
+}

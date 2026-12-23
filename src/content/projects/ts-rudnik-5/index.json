@@ -1,0 +1,26 @@
+{
+  "title": {
+    "sr": "TS Rudnik 5",
+    "en": "Rudnik 5 Substation"
+  },
+  "description": {
+    "sr": "TS Rudnik 3 – TS Rudnik 5. Izvođenje radova na TS 110/6 kV 2×16 MVA i izgradnja DV 110 kV.",
+    "en": "Rudnik 3 – Rudnik 5. Works on the 110/6 kV 2×16 MVA substation and construction of a 110 kV transmission line."
+  },
+  "date": "2020-03-03",
+  "construction": {
+    "start": 2018
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Kostolac",
+    "investor": "JP EPS",
+    "contractors": "ENERGOTEHNIKA JUŽNA BAČKA, HIDRO-TAN"
+  },
+  "legacyUrls": {
+    "sr": "/ts-rudnik-5/",
+    "en": "/en/ps-rudnik-5/"
+  }
+}

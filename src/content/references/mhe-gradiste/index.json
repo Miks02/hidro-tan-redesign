@@ -1,0 +1,42 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Gradište",
+    "en": "Gradište Small Hydropower Plant"
+  },
+  "date": "2013-03-13",
+  "construction": {
+    "start": 2013,
+    "end": 2014
+  },
+  "coordinates": {
+    "lat": 42.41615,
+    "lng": 22.522631
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "river": "Brankovačka",
+    "municipality": "Bosilegrad",
+    "netHead": "37 m",
+    "penstockDiameter": "GRP DN1200 mm; GRP DN1100 mm",
+    "penstockLength": {
+      "sr": "1374,5 m; 1409 m",
+      "en": "1374.5 m; 1409 m"
+    },
+    "flow": {
+      "sr": "1,60 m³/s; 0,65 m³/s",
+      "en": "1.60 m³/s; 0.65 m³/s"
+    },
+    "power": "700 kW",
+    "turbines": {
+      "sr": "2 × Francis (horizontalna)",
+      "en": "2 × Francis (horizontal)"
+    },
+    "investor": "PURE ENERGY 2012 d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-gradiste/",
+    "en": "/en/small-hydropower-plant-gradiste/"
+  }
+}

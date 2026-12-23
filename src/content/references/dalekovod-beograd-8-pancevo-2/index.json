@@ -1,0 +1,25 @@
+{
+  "title": {
+    "sr": "Dalekovod Beograd 8 – Pančevo 2",
+    "en": "Beograd 8 – Pančevo 2 Transmission Line"
+  },
+  "date": "2020-02-28",
+  "construction": {
+    "start": 2014,
+    "end": 2015
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "length": {
+      "sr": "25 km, 59 stubova",
+      "en": "25 km, 59 towers"
+    },
+    "investor": "ENERGOPROJEKT OPREMA"
+  },
+  "legacyUrls": {
+    "sr": "/dalekovod-beograd-8-pancevo-2/",
+    "en": "/en/ohtl-beograd-8-pancevo-2/"
+  }
+}

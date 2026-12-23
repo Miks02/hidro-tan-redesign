@@ -1,0 +1,27 @@
+{
+  "title": {
+    "sr": "Dalekovod 10 kV za MHE Donje Gare",
+    "en": "10 kV Transmission Line for Donje Gare SHPP"
+  },
+  "date": "2011-11-14",
+  "construction": {
+    "start": 2011,
+    "end": 2011
+  },
+  "coordinates": {
+    "lat": 42.936919,
+    "lng": 22.310693
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Crna Trava",
+    "length": "1 km",
+    "investor": "ECO ENERGO GROUP d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/dalekovod-10kv-za-malu-hidroelektranu-donje-gare/",
+    "en": "/en/ohtl-10kv-for-shpp-donje-gare/"
+  }
+}

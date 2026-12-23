@@ -1,0 +1,51 @@
+---
+import Button from "./button.astro";
+import ProjectCard from "./project-card.astro";
+import { projectGrid } from "../../i18n/project-grid";
+import type { Locale } from "../../i18n/routes";
+import type { Project } from "../../utils/projects";
+
+interface Props {
+    locale: Locale;
+    projects: Project[];
+}
+
+const { locale, projects } = Astro.props;
+const content = projectGrid[locale];
+const pageSize = 8;
+---
+
+<div data-project-grid data-page-size={pageSize}>
+    <ul class="mt-10 grid gap-5 sm:gap-6 md:grid-cols-2">
+        {projects.map((project, index) => (
+            <li class:list={index >= pageSize && "hidden noscript:block"}>
+                <ProjectCard locale={locale} project={project} />
+            </li>
+        ))}
+    </ul>
+
+    {projects.length > pageSize && (
+        <div class="mt-10 flex flex-col items-center gap-4 noscript:hidden">
+            <p aria-live="polite" class="text-caption text-muted">
+                {content.shown} <span data-shown class="font-semibold text-foreground">{pageSize}</span> {content.of} {projects.length}
+            </p>
+            <Button label={content.more} icon="chevron-down" variant="secondary" />
+        </div>
+    )}
+</div>
+
+<script>
+    document.querySelector("[data-project-grid]")?.addEventListener("click", ({ currentTarget, target }) => {
+        const button = (target as Element).closest("button");
+        if (!button) return;
+
+        const grid = currentTarget as HTMLElement;
+        const hidden = [...grid.querySelectorAll("li.hidden")];
+        const next = hidden.slice(0, Number(grid.dataset.pageSize));
+
+        next.forEach((item) => item.classList.remove("hidden"));
+        next[0].querySelector("a")!.focus({ preventScroll: true });
+        grid.querySelector("[data-shown]")!.textContent = String(grid.querySelectorAll("a").length - hidden.length + next.length);
+        button.hidden = hidden.length === next.length;
+    });
+</script>

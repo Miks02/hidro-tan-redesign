@@ -1,0 +1,26 @@
+{
+  "title": {
+    "sr": "TS 35/10 kV Vladići",
+    "en": "Vladići 35/10 kV Substation"
+  },
+  "date": "2015-01-14",
+  "construction": {
+    "start": 2015,
+    "end": 2015
+  },
+  "coordinates": {
+    "lat": 43.388628,
+    "lng": 20.772126
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Raška",
+    "investor": "VLADIĆI 1 NOVA d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/ps-35-10-kv-vladici/",
+    "en": "/en/ps-35-10-kv-vladici-2/"
+  }
+}

@@ -1,0 +1,25 @@
+---
+import ProjectGrid from "../shared/project-grid.astro";
+import { projectsList } from "../../i18n/projects/list";
+import type { Locale } from "../../i18n/routes";
+import { getProjects } from "../../utils/projects";
+
+interface Props {
+    locale: Locale;
+}
+
+const { locale } = Astro.props;
+const content = projectsList[locale];
+const projects = await getProjects("projects");
+---
+
+<section aria-labelledby="projects-title" class="bg-surface px-5 py-12 sm:px-12 lg:py-16">
+    <div class="mx-auto max-w-7xl">
+        <h2 id="projects-title" class="text-4xl font-bold tracking-tight after:mt-4 after:block after:h-0.75 after:w-14 after:bg-secondary sm:text-5xl">
+            {content.title}
+        </h2>
+        <p class="mt-5 max-w-175 text-lead text-pretty">{content.lead}</p>
+
+        <ProjectGrid locale={locale} projects={projects} />
+    </div>
+</section>

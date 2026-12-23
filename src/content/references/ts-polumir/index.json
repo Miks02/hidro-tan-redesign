@@ -1,0 +1,31 @@
+{
+  "title": {
+    "sr": "TS 35/10 kV Polumir–Ušće",
+    "en": "Polumir–Ušće 35/10 kV Substation"
+  },
+  "date": "2016-01-14",
+  "construction": {
+    "start": 2016,
+    "end": 2016
+  },
+  "coordinates": {
+    "lat": 43.525919,
+    "lng": 20.60762
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Kraljevo",
+    "transformer": "35/10 kV",
+    "line": {
+      "sr": "Polumir–Ušće, 7,8 km / 35 kV",
+      "en": "Polumir–Ušće, 7.8 km / 35 kV"
+    },
+    "investor": "KUNARA d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/ps-35-10-kv-polumir/",
+    "en": "/en/ps-35-10-kv-polumir-2/"
+  }
+}

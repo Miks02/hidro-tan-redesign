@@ -1,0 +1,46 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Šljivovica",
+    "en": "Šljivovica Small Hydropower Plant"
+  },
+  "date": "2018-02-10",
+  "construction": {
+    "start": 2017,
+    "end": 2019
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "river": "Ljutina",
+    "municipality": "Priboj",
+    "upperWaterLevel": {
+      "sr": "468,00 mnm",
+      "en": "468.00 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "408,00 mnm",
+      "en": "408.00 m a.s.l."
+    },
+    "netHead": {
+      "sr": "60,00 m",
+      "en": "60.00 m"
+    },
+    "penstockDiameter": {
+      "sr": "GRP1500/GRP1400/čelik 1400 mm",
+      "en": "GRP1500/GRP1400/steel 1400 mm"
+    },
+    "penstockLength": "4162 m",
+    "flow": {
+      "sr": "2,9 m³/s",
+      "en": "2.9 m³/s"
+    },
+    "power": "1300 kW",
+    "turbines": "2 × Francis",
+    "investor": "HYDRO GOLEŠA d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-sljivovica/",
+    "en": "/en/small-hydropower-plant-sljivovica/"
+  }
+}

@@ -11,6 +11,8 @@ const links = navigation[lang];
 const paths = routes[lang];
 const currentPath = Astro.url.pathname.replace(/\/?$/, "/");
 
+const isActive = (key: RouteKey) => (key === "home" ? currentPath === paths.home : currentPath.startsWith(paths[key]));
+
 const keys = (Object.keys(links) as RouteKey[]).filter((key) => key !== "contact");
 
 const linkIcons: Partial<Record<RouteKey, string>> = {
@@ -66,7 +68,7 @@ const labels = lang === "sr" ? { menu: "Meni", close: "Zatvori meni" } : { menu:
                         <a
                             class="relative inline-block p-2 hover:opacity-80 transition after:absolute after:inset-x-0 after:bottom-0 after:h-0.75 after:origin-center after:scale-x-0 after:bg-primary-hover after:transition-transform after:ease-out aria-[current=page]:after:scale-x-100 hover:after:scale-x-100 focus-visible:after:scale-x-100 motion-reduce:after:transition-none"
                             href={paths[key]}
-                            aria-current={currentPath === paths[key] ? "page" : undefined}
+                            aria-current={isActive(key) ? "page" : undefined}
                         >
                             {links[key]}
                         </a>
@@ -106,7 +108,7 @@ const labels = lang === "sr" ? { menu: "Meni", close: "Zatvori meni" } : { menu:
                 <li>
                     <a
                         href={paths[key]}
-                        aria-current={currentPath === paths[key] ? "page" : undefined}
+                        aria-current={isActive(key) ? "page" : undefined}
                         class="flex items-center gap-4 rounded-md px-3 py-3.5 transition-colors hover:bg-current/10 active:bg-current/15 aria-[current=page]:bg-current/15"
                     >
                         <svg

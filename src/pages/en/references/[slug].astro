@@ -1,0 +1,8 @@
+---
+import Reference from "../../reference/[slug].astro";
+import { getProjectPaths } from "../../../utils/projects";
+
+export const getStaticPaths = () => getProjectPaths("references");
+---
+
+<Reference {...Astro.props} />

@@ -1,7 +1,7 @@
 ---
 import { references } from "../../i18n/home/references";
 import { navigation } from "../../i18n/navigation";
-import { featuredLinks, type Locale } from "../../i18n/routes";
+import { featuredLinks, routes, type Locale } from "../../i18n/routes";
 import Button from "../shared/button.astro";
 import FeaturedCard from "./featured-card.astro";
 import FeaturedSection from "../shared/featured-section.astro";
@@ -22,7 +22,7 @@ const links = featuredLinks[locale];
     paragraphs={[content.description]}
     imagePosition="right"
 >
-    <Button slot="action" type="anchor" href={links.references} variant="secondary" label={content.button} icon="award" />
+    <Button slot="action" type="anchor" href={routes[locale].references} variant="secondary" label={content.button} icon="award" />
 
     <FeaturedCard
         href={links.kolubara}

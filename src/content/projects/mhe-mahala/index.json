@@ -1,0 +1,27 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Mahala",
+    "en": "Mahala Small Hydropower Plant"
+  },
+  "date": "2018-07-13",
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "netHead": "108 m",
+    "penstockDiameter": "S235 DN500 mm",
+    "penstockLength": "2000 m",
+    "flow": {
+      "sr": "0,35 m³/s",
+      "en": "0.35 m³/s"
+    },
+    "power": "299 kW",
+    "turbines": "Turgo",
+    "firstSync": "2018",
+    "investor": "PD GRAĐEVINA I VISOKOGRADNJA d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-mahala/",
+    "en": "/en/small-hydropower-plant-mahala/"
+  }
+}

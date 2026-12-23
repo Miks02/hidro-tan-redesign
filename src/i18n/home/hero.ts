@@ -10,7 +10,7 @@ export const hero = {
       },
       references: {
         value: 50,
-        label: "referenci",
+        label: "Projekata i referenci",
       },
       standards: {
         value: 4,
@@ -29,7 +29,7 @@ export const hero = {
       },
       references: {
         value: 50,
-        label: "project references",
+        label: "Projects and references",
       },
       standards: {
         value: 4,

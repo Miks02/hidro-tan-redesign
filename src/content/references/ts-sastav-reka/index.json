@@ -1,0 +1,26 @@
+{
+  "title": {
+    "sr": "TS 35/10 kV Sastav Reka",
+    "en": "Sastav Reka 35/10 kV Substation"
+  },
+  "date": "2011-03-14",
+  "construction": {
+    "start": 2011,
+    "end": 2011
+  },
+  "coordinates": {
+    "lat": 42.897741,
+    "lng": 22.353221
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Crna Trava",
+    "investor": "ECO ENERGO GROUP d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/ps-35-10-kv-sastav-reka/",
+    "en": "/en/ps-35-10-kv-sastav-reka-2/"
+  }
+}

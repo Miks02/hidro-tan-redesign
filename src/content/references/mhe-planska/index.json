@@ -1,0 +1,49 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Planska",
+    "en": "Planska Small Hydropower Plant"
+  },
+  "date": "2016-03-11",
+  "construction": {
+    "start": 2016,
+    "end": 2017
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "river": "Jošanica",
+    "municipality": "Raška",
+    "upperWaterLevel": {
+      "sr": "488,40 mnm",
+      "en": "488.40 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "450,40 mnm",
+      "en": "450.40 m a.s.l."
+    },
+    "netHead": {
+      "sr": "38,50 m",
+      "en": "38.50 m"
+    },
+    "penstockDiameter": {
+      "sr": "čelik 1800 mm",
+      "en": "steel 1800 mm"
+    },
+    "penstockLength": {
+      "sr": "185,50 m",
+      "en": "185.50 m"
+    },
+    "flow": {
+      "sr": "5,3 m³/s",
+      "en": "5.3 m³/s"
+    },
+    "power": "1568 kW",
+    "turbines": "2 × Francis",
+    "investor": "ZP-DREN d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-planska/",
+    "en": "/en/small-hydropower-plant-planska/"
+  }
+}

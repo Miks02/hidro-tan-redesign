@@ -17,7 +17,6 @@ const heroProps = hero[locale];
 ---
 
 <section id="hero" class="relative isolate flex min-h-[calc(100svh-var(--spacing-navbar))] flex-col gap-8 px-5 pt-4 pb-[5svh] text-surface lg:px-18">
-    <!-- The background extends behind the translucent navbar -->
     <Image
         src="/home/zupanj.webp"
         alt={heroProps.imageAlt}
@@ -42,7 +41,7 @@ const heroProps = hero[locale];
 
     <ul class="mx-auto grid w-full max-w-sm gap-3 sm:max-w-6xl sm:grid-cols-3 lg:gap-6">
         <HeroCard value={heroProps.stats.experience.value} suffix="+" label={heroProps.stats.experience.label} icon="dam" duration={1200} delay={0} />
-        <HeroCard value={heroProps.stats.references.value} label={heroProps.stats.references.label} icon="tower" duration={1400} delay={120} />
+        <HeroCard value={heroProps.stats.references.value} suffix="+" label={heroProps.stats.references.label} icon="tower" duration={1400} delay={120} />
         <HeroCard value={heroProps.stats.standards.value} label={heroProps.stats.standards.label} icon="award" duration={800} delay={240} />
     </ul>
 </section>

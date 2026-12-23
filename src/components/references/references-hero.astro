@@ -1,0 +1,14 @@
+---
+import PageHero from "../shared/page-hero.astro";
+import { navigation } from "../../i18n/navigation";
+import { referencesHero } from "../../i18n/references/hero";
+import type { Locale } from "../../i18n/routes";
+
+interface Props {
+    locale: Locale;
+}
+
+const { locale } = Astro.props;
+---
+
+<PageHero title={navigation[locale].references} imagePath="/references/hero.webp" imageWidth={2560} imageHeight={1732} {...referencesHero[locale]} />

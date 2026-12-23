@@ -1,0 +1,52 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Jabukovik",
+    "en": "Jabukovik Small Hydropower Plant"
+  },
+  "date": "2012-03-05",
+  "construction": {
+    "start": 2012,
+    "end": 2013
+  },
+  "coordinates": {
+    "lat": 42.897319,
+    "lng": 22.352161
+  },
+  "images": [
+    "./01.webp",
+    "./02.webp",
+    "./03.webp"
+  ],
+  "specs": {
+    "river": "Gradska",
+    "municipality": "Crna Trava",
+    "lowerWaterLevel": {
+      "sr": "567,70 mnm",
+      "en": "567.70 m a.s.l."
+    },
+    "netHead": {
+      "sr": "91,97 m",
+      "en": "91.97 m"
+    },
+    "penstockDiameter": "DN1100 mm",
+    "penstockLength": "3980 m",
+    "flow": {
+      "sr": "2,00 m³/s",
+      "en": "2.00 m³/s"
+    },
+    "power": "1520 kW",
+    "turbines": {
+      "sr": "2 × Francis i Turgo",
+      "en": "2 × Francis and Turgo"
+    },
+    "firstSync": {
+      "sr": "oktobar 2013.",
+      "en": "October 2013"
+    },
+    "investor": "MHE Jabukovik d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mhe-jabukovik-5/",
+    "en": "/en/mhe-jabukovik-4/"
+  }
+}

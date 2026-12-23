@@ -1,0 +1,15 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import ProjectDetails from "../../components/shared/project-details.astro";
+import type { Locale } from "../../i18n/routes";
+import { getProjectPaths } from "../../utils/projects";
+
+export const getStaticPaths = () => getProjectPaths("references");
+
+const locale: Locale = Astro.currentLocale === "en" ? "en" : "sr";
+const { project, related } = Astro.props;
+---
+
+<Layout title={project.data.title[locale]} description={project.data.description?.[locale]}>
+    <ProjectDetails locale={locale} project={project} related={related} />
+</Layout>

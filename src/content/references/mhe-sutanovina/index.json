@@ -1,0 +1,37 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Šutanovina",
+    "en": "Šutanovina Small Hydropower Plant"
+  },
+  "date": "2013-07-13",
+  "construction": {
+    "start": 2013,
+    "end": 2014
+  },
+  "coordinates": {
+    "lat": 43.389147,
+    "lng": 20.78408
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "netHead": {
+      "sr": "108,70 m",
+      "en": "108.70 m"
+    },
+    "penstockDiameter": "S235 DN450 mm; S235 DN650 mm",
+    "penstockLength": "500 m; 500 m",
+    "flow": {
+      "sr": "0,61 m³/s",
+      "en": "0.61 m³/s"
+    },
+    "power": "520 kW",
+    "turbines": "Cross-flow",
+    "investor": "KAMILJA GRADNJA d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-sutanovina/",
+    "en": "/en/small-hydropower-plant-sutanovina/"
+  }
+}

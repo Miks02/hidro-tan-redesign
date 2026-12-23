@@ -1,0 +1,52 @@
+{
+  "title": {
+    "sr": "Mala hidroelektrana Sastav Reka",
+    "en": "Sastav Reka Small Hydropower Plant"
+  },
+  "date": "2015-06-14",
+  "construction": {
+    "start": 2015,
+    "end": 2016
+  },
+  "coordinates": {
+    "lat": 42.90219,
+    "lng": 22.344401
+  },
+  "images": [
+    "./01.webp",
+    "./02.webp",
+    "./03.webp",
+    "./04.webp",
+    "./05.webp",
+    "./06.webp"
+  ],
+  "specs": {
+    "river": "Vlasina",
+    "municipality": "Crna Trava",
+    "upperWaterLevel": {
+      "sr": "595,50 mnm",
+      "en": "595.50 m a.s.l."
+    },
+    "lowerWaterLevel": {
+      "sr": "535,81 mnm",
+      "en": "535.81 m a.s.l."
+    },
+    "netHead": {
+      "sr": "57,9 m",
+      "en": "57.9 m"
+    },
+    "penstockDiameter": "GRP 1200 mm",
+    "penstockLength": "1200 m",
+    "flow": {
+      "sr": "2,20 m³/s",
+      "en": "2.20 m³/s"
+    },
+    "power": "937 kW",
+    "turbines": "2 × Banki",
+    "investor": "KONTAKT REKA d.o.o."
+  },
+  "legacyUrls": {
+    "sr": "/mala-hidroelektrana-sastav-reka-2/",
+    "en": "/en/small-hydropower-plant-sastav-reka-2/"
+  }
+}

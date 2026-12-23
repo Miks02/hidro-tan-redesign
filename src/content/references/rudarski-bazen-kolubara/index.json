@@ -1,0 +1,27 @@
+{
+  "title": {
+    "sr": "Rudarski bazen Kolubara",
+    "en": "Kolubara Mining Basin"
+  },
+  "description": {
+    "sr": "Tamnava, zapadno polje. Izrada cevovoda i ispumpavanje prljave vode.",
+    "en": "Tamnava West Field. Construction of pipelines and pumping of dirty water."
+  },
+  "date": "2020-03-02",
+  "construction": {
+    "start": 2014,
+    "end": 2015
+  },
+  "images": [
+    "./01.webp"
+  ],
+  "specs": {
+    "municipality": "Lazarevac",
+    "investor": "JP EPS",
+    "contractors": "ENERGOTEHNIKA JUŽNA BAČKA, HIDRO-TAN"
+  },
+  "legacyUrls": {
+    "sr": "/rudarski-bazen-kolubara/",
+    "en": "/en/mining-pool-kolubara/"
+  }
+}
