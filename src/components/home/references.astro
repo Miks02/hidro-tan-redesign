@@ -1,26 +1,34 @@
 ---
-import { originalSite, routes } from "../../i18n/routes";
+import { references } from "../../i18n/home/references";
+import { navigation } from "../../i18n/navigation";
+import { featuredLinks, type Locale } from "../../i18n/routes";
 import Button from "../shared/button.astro";
 import FeaturedCard from "./featured-card.astro";
 import FeaturedSection from "./featured-section.astro";
+
+interface Props {
+    locale: Locale;
+}
+
+const { locale } = Astro.props;
+const content = references[locale];
+const links = featuredLinks[locale];
 ---
 
 <FeaturedSection
     titleId="references-title"
-    title="Reference"
-    lead="Hidro-Tan je, tokom svog dugogodišnjeg rada, stekao brojne zadovoljne klijente. Oni prepoznaju stručnost i posvećenost zaposlenih u Hidro-Tanu."
-    description="Od prvog razgovora do primopredaje objekta, posebnu pažnju posvećujemo otvorenoj komunikaciji, kvalitetu radova i poštovanju dogovorenih rokova."
+    title={navigation[locale].references}
+    lead={content.lead}
+    description={content.description}
     imagePosition="right"
 >
-    <Button slot="action" type="anchor" href={`${originalSite}${routes.sr.references}`} variant="secondary" label="Sve reference" icon="award" />
+    <Button slot="action" type="anchor" href={links.references} variant="secondary" label={content.button} icon="award" />
 
     <FeaturedCard
-        href={`${originalSite}/rudarski-bazen-kolubara/`}
+        href={links.kolubara}
         imagePath="/references/rudarski-bazen-kolubara/cover.webp"
         imageWidth={1600}
         imageHeight={960}
-        imageAlt="Ispumpavanje vode iz površinskog kopa"
-        title="Rudarski bazen Kolubara"
-        label="Detalji reference"
+        {...content.card}
     />
 </FeaturedSection>
