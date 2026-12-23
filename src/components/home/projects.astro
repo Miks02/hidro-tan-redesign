@@ -1,0 +1,26 @@
+---
+import { originalSite, routes } from "../../i18n/routes";
+import Button from "../shared/button.astro";
+import FeaturedCard from "./featured-card.astro";
+import FeaturedSection from "./featured-section.astro";
+---
+
+<FeaturedSection
+    titleId="projects-title"
+    title="Projekti"
+    lead="Gradimo sportske i industrijske objekte, kanalizacione mreže i postrojenja za prečišćavanje otpadnih voda."
+    description="Naši inženjeri vode projekte visokogradnje i niskogradnje, a ekipe na terenu izvode građevinske, mašinske i elektroinstalaterske radove."
+    imagePosition="left"
+>
+    <Button slot="action" type="anchor" href={`${originalSite}${routes.sr.projects}`} variant="secondary" label="Svi projekti" icon="hard-hat" />
+
+    <FeaturedCard
+        href={`${originalSite}/otpadne-vode/`}
+        imagePath="/projects/kostolac-b-otpadne-vode/cover.webp"
+        imageWidth={1600}
+        imageHeight={1200}
+        imageAlt="Izgradnja postrojenja za prečišćavanje otpadnih voda"
+        title="Termoelektrana Kostolac B"
+        label="Detalji projekta"
+    />
+</FeaturedSection>
