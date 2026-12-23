@@ -12,14 +12,100 @@ const { locale } = Astro.props;
 const content = contact[locale];
 ---
 
-<!-- Prototype: the button does not submit until a form backend is chosen -->
-<form aria-label={content.formTitle} class="flex flex-col gap-6">
+<form id="contact-form" method="post" aria-label={content.formTitle} data-unavailable={content.unavailable} class="relative flex flex-col gap-6">
     <div class="grid gap-6 sm:grid-cols-2">
-        <Input label={content.name} name="name" icon="user" placeholder={content.namePlaceholder} autocomplete="name" required />
-        <Input label={content.email} name="email" type="email" icon="mail" placeholder={content.emailPlaceholder} autocomplete="email" required />
+        <Input
+            label={content.name}
+            name="name"
+            icon="user"
+            placeholder={content.namePlaceholder}
+            autocomplete="name"
+            maxlength={100}
+            requiredMessage={content.errors.name}
+            required
+        />
+        <Input
+            label={content.email}
+            name="email"
+            type="email"
+            icon="mail"
+            placeholder={content.emailPlaceholder}
+            autocomplete="email"
+            pattern=".+@.+[.].+"
+            maxlength={254}
+            requiredMessage={content.errors.email}
+            invalidMessage={content.errors.emailInvalid}
+            required
+        />
     </div>
-    <Input label={content.message} name="message" type="textarea" icon="message-square" placeholder={content.messagePlaceholder} rows={7} required />
-    <div class="grid sm:justify-start">
-        <Button label={content.submit} icon="send" variant="secondary" />
+    <Input
+        label={content.message}
+        name="message"
+        type="textarea"
+        icon="message-square"
+        placeholder={content.messagePlaceholder}
+        rows={7}
+        minlength={10}
+        maxlength={3000}
+        requiredMessage={content.errors.message}
+        invalidMessage={content.errors.messageShort}
+        required
+    />
+    <div aria-hidden="true" class="absolute -left-[9999px]">
+        <label>
+            Website
+            <input type="text" name="website" tabindex="-1" autocomplete="off" />
+        </label>
+    </div>
+    <div class="grid items-center gap-4 sm:grid-cols-[auto_1fr]">
+        <Button type="submit" label={content.submit} icon="send" variant="secondary" />
+        <p id="contact-status" role="status" class="text-caption font-medium text-muted"></p>
     </div>
 </form>
+
+<script>
+    type Field = HTMLInputElement | HTMLTextAreaElement;
+
+    const form = document.getElementById("contact-form") as HTMLFormElement;
+    const status = document.getElementById("contact-status")!;
+    const honeypot = form.elements.namedItem("website") as HTMLInputElement;
+    const fields = [...form.querySelectorAll<Field>("[required]")];
+
+    form.noValidate = true;
+
+    function validate(field: Field) {
+        const error = document.getElementById(`${field.name}-error`)!;
+        let message = "";
+
+        if (!field.value.trim()) message = field.dataset.required!;
+        else if (!field.validity.valid) message = field.dataset.invalid!;
+
+        error.textContent = message;
+        error.hidden = !message;
+
+        if (message) field.setAttribute("aria-invalid", "true");
+        else field.removeAttribute("aria-invalid");
+
+        return !message;
+    }
+
+    form.addEventListener("input", (event) => {
+        const field = event.target as Field;
+        status.textContent = "";
+        if (field.hasAttribute("aria-invalid")) validate(field);
+    });
+
+    form.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        const invalid = fields.filter((field) => !validate(field));
+        if (invalid.length > 0) {
+            invalid[0].focus();
+            return;
+        }
+
+        if (honeypot.value) return;
+
+        status.textContent = form.dataset.unavailable!;
+    });
+</script>
