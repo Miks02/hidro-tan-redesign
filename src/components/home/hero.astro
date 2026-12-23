@@ -1,5 +1,5 @@
 ---
-import zupanj from "../../assets/home/zupanj.webp";
+import rudnik from "../../assets/about-us/hero/ts-rudnik-5.webp";
 import HeroImage from "../shared/hero-image.astro";
 import Button from "../shared/button.astro";
 import HeroCard from "./hero-card.astro";
@@ -19,9 +19,9 @@ const heroProps = hero[locale];
 
 <section id="hero" class="relative isolate flex min-h-[calc(100svh-var(--spacing-navbar))] flex-col gap-8 px-5 pt-4 pb-[5svh] text-surface lg:px-18">
     <HeroImage
-        src={zupanj}
+        src={rudnik}
         alt={heroProps.imageAlt}
-        sizes="max(100vw, 190vh)"
+        sizes="max(100vw, 150vh)"
         loading="eager"
         fetchpriority="high"
         class="absolute inset-x-0 -top-navbar -z-10 h-[calc(100%+var(--spacing-navbar))] w-full object-cover"
