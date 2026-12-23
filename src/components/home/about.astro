@@ -41,7 +41,7 @@ const aboutProps = about[locale];
         <article class="flex flex-col w-full max-w-175 xl:w-[40%] gap-4 self-end">
             <div class="flex gap-4 items-center">
                 <div class="h-1 bg-secondary w-12"></div>
-                <h4 class="text-secondary text-xl font-bold">{aboutProps.heading}</h4>
+                <p class="text-secondary text-xl font-bold">{aboutProps.heading}</p>
             </div>
 
             <h2 class=`text-foreground text-4xl sm:text-5xl font-bold max-w-105 ${locale === "sr" ? "max-w-105" : "max-w-115"}`>{aboutProps.title}</h2>
@@ -62,7 +62,7 @@ const aboutProps = about[locale];
 
     <div class="mx-auto grid w-full max-w-7xl grid-cols-2 gap-x-4 gap-y-9 text-center sm:gap-x-8 lg:grid-cols-4">
         <AboutCard imagePath="/icons/home/power-grid.svg" {...aboutProps.highlights.powerGrid} />
-        <AboutCard imagePath="/icons/home/investment.webp" {...aboutProps.highlights.investment} />
+        <AboutCard imagePath="/icons/home/project-management.svg" {...aboutProps.highlights.projectManagement} />
         <AboutCard imagePath="/icons/home/facilities.webp" {...aboutProps.highlights.facilities} />
         <AboutCard imagePath="/icons/home/renewable-energy.webp" {...aboutProps.highlights.environment} />
     </div>

@@ -12,6 +12,10 @@
     "start": 2014,
     "end": 2015
   },
+  "coordinates": {
+    "lat": 44.478479,
+    "lng": 20.213878
+  },
   "images": [
     "./01.webp"
   ],

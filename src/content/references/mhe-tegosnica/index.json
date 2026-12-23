@@ -8,6 +8,10 @@
     "start": 2009,
     "end": 2010
   },
+  "coordinates": {
+    "lat": 42.9493,
+    "lng": 22.3047
+  },
   "images": [
     "./01.webp",
     "./02.webp",

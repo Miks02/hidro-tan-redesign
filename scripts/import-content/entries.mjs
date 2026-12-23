@@ -103,6 +103,7 @@ export const projects = [
 export const references = [
   {
     slug: "dalekovod-alibunar",
+    coordinates: { lat: 44.98475, lng: 21.17035 },
     legacy: "dalekovod-alibunar",
     legacyEn: "ohtl-alibunar",
     title: { sr: "Dalekovod Alibunar", en: "Alibunar Transmission Line" },
@@ -113,6 +114,7 @@ export const references = [
   },
   {
     slug: "rudarski-bazen-kolubara",
+    coordinates: { lat: 44.478479, lng: 20.213878 },
     legacy: "rudarski-bazen-kolubara",
     legacyEn: "mining-pool-kolubara",
     title: { sr: "Rudarski bazen Kolubara", en: "Kolubara Mining Basin" },
@@ -123,24 +125,27 @@ export const references = [
   },
   {
     slug: "dalekovod-beograd-8-pancevo-2",
+    coordinates: { lat: 44.808153, lng: 20.671964 },
     legacy: "dalekovod-beograd-8-pancevo-2",
     legacyEn: "ohtl-beograd-8-pancevo-2",
     title: { sr: "Dalekovod Beograd 8 – Pančevo 2", en: "Beograd 8 – Pančevo 2 Transmission Line" },
   },
   {
     slug: "ts-kovacica",
+    coordinates: { lat: 45.0789, lng: 20.69763 },
     legacy: "ts-kovacica",
     legacyEn: "ps-220-35-kv-kovacica",
     title: { sr: "TS 220/35 kV Kovačica", en: "Kovačica 220/35 kV Substation" },
   },
-  plant("Šljivovica", "mhe-sljivovica", "mala-hidroelektrana-sljivovica", { specs: { power: "1300 kW" } }),
-  plant("Vidnjište", "mhe-vidnjiste", "mala-hidroelektrana-vidnjiste"),
+  plant("Šljivovica", "mhe-sljivovica", "mala-hidroelektrana-sljivovica", { coordinates: { lat: 43.5463, lng: 19.4322 }, specs: { power: "1300 kW" } }),
+  plant("Vidnjište", "mhe-vidnjiste", "mala-hidroelektrana-vidnjiste", { coordinates: { lat: 42.874, lng: 22.4 } }),
   plant("Tegošnica", "mhe-tegosnica", "mhe-jabukovik", {
+    coordinates: { lat: 42.9493, lng: 22.3047 },
     cover: 3,
     specs: { penstockDiameter: null, investor: "ECO ENERGO GROUP d.o.o." },
   }),
-  plant("Reka", "mhe-reka", "mala-hidroelektrana-reka"),
-  plant("Planska", "mhe-planska", "mala-hidroelektrana-planska", { specs: { power: "1568 kW" } }),
+  plant("Reka", "mhe-reka", "mala-hidroelektrana-reka", { coordinates: { lat: 42.4164, lng: 22.498 } }),
+  plant("Planska", "mhe-planska", "mala-hidroelektrana-planska", { coordinates: { lat: 43.40626, lng: 20.71251 }, specs: { power: "1568 kW" } }),
   {
     slug: "ts-polumir",
     legacy: "ps-35-10-kv-polumir",
@@ -157,7 +162,7 @@ export const references = [
   plant("Skačak", "mhe-skacak", "mala-hidroelektrana-skacak-2", { marker: "MALA HIDROELEKTRANA SKAČAK" }),
   plant("Županj", "mhe-zupanj", "referenca-1", { marker: "MHE ?UPANJ" }),
   plant("Kunara", "mhe-kunara", "mala-hidroelektrana-kunara-2", { marker: "MHE KUNARA" }),
-  plant("Kneževići", "mhe-knezevici", "mala-hidroelektrana-knezevici"),
+  plant("Kneževići", "mhe-knezevici", "mala-hidroelektrana-knezevici", { coordinates: { lat: 43.4111, lng: 20.7994 } }),
   plant("Vladići", "mhe-vladici", "mala-hidroelektrana-vladici-2", { marker: "MHE VLADICI" }),
   plant("Šutanovina", "mhe-sutanovina", "mala-hidroelektrana-sutanovina", { marker: "MALA HIDROELEKTRANA ?UTANOVINA" }),
   plant("Vladići 1", "mhe-vladici-1", "mala-hidroelektrana-vladici-1", { marker: "MALA HIDROELEKTRANA VLADIĆI 1" }),
