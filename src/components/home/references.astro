@@ -1,0 +1,34 @@
+---
+import { references } from "../../i18n/home/references";
+import { navigation } from "../../i18n/navigation";
+import { featuredLinks, type Locale } from "../../i18n/routes";
+import Button from "../shared/button.astro";
+import FeaturedCard from "./featured-card.astro";
+import FeaturedSection from "./featured-section.astro";
+
+interface Props {
+    locale: Locale;
+}
+
+const { locale } = Astro.props;
+const content = references[locale];
+const links = featuredLinks[locale];
+---
+
+<FeaturedSection
+    titleId="references-title"
+    title={navigation[locale].references}
+    lead={content.lead}
+    description={content.description}
+    imagePosition="right"
+>
+    <Button slot="action" type="anchor" href={links.references} variant="secondary" label={content.button} icon="award" />
+
+    <FeaturedCard
+        href={links.kolubara}
+        imagePath="/references/rudarski-bazen-kolubara/cover.webp"
+        imageWidth={1600}
+        imageHeight={960}
+        {...content.card}
+    />
+</FeaturedSection>

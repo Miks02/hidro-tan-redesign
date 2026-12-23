@@ -3,7 +3,7 @@ import Navbar from "../components/layout/navbar.astro";
 import "../styles/styles.css";
 ---
 
-<html lang="en" class="has-[#sidebar[open]]:overflow-hidden">
+<html lang={Astro.currentLocale === "en" ? "en" : "sr-Latn"} class="has-[#sidebar[open]]:overflow-hidden">
     <head>
         <meta charset="utf-8" />
         <link rel="icon" type="image/svg+xml" href="/icons/favicon.ico" />

@@ -1,0 +1,43 @@
+---
+import { icons } from "@iconify-json/lucide";
+import { Image } from "astro:assets";
+
+interface Props {
+    href: string;
+    imagePath: string;
+    imageWidth: number;
+    imageHeight: number;
+    imageAlt: string;
+    title: string;
+    label: string;
+}
+
+const { href, imagePath, imageWidth, imageHeight, imageAlt, title, label } = Astro.props;
+---
+
+<a
+    href={href}
+    class="group relative isolate flex aspect-3/2 w-full max-w-175 flex-wrap content-end items-end justify-between gap-x-4 gap-y-2 overflow-hidden rounded-lg bg-foreground p-4 text-caption text-white shadow-xl hover:shadow-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-secondary active:shadow-md motion-safe:transition motion-safe:active:scale-98 sm:aspect-[1.93] sm:p-5"
+>
+    <Image
+        src={imagePath}
+        alt={imageAlt}
+        width={imageWidth}
+        height={imageHeight}
+        class="absolute inset-0 -z-20 size-full object-cover motion-safe:transition-transform motion-safe:group-hover:scale-105"
+    />
+    <span class="absolute inset-x-0 bottom-0 -z-10 h-3/5 bg-linear-to-t from-foreground/95 to-transparent max-sm:via-foreground/65 sm:h-1/2"></span>
+    <span class="flex items-center gap-2 font-medium">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5 shrink-0" set:html={icons.icons["map-pin"].body} />
+        {title}
+    </span>
+    <span class="flex items-center gap-1.5 font-semibold max-sm:pl-7">
+        {label}
+        <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            class="size-5 shrink-0 motion-safe:transition-transform motion-safe:group-hover:translate-x-1 motion-safe:group-hover:-translate-y-1"
+            set:html={icons.icons["arrow-up-right"].body}
+        />
+    </span>
+</a>

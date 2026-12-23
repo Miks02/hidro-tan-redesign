@@ -1,0 +1,34 @@
+---
+import { projects } from "../../i18n/home/projects";
+import { navigation } from "../../i18n/navigation";
+import { featuredLinks, type Locale } from "../../i18n/routes";
+import Button from "../shared/button.astro";
+import FeaturedCard from "./featured-card.astro";
+import FeaturedSection from "./featured-section.astro";
+
+interface Props {
+    locale: Locale;
+}
+
+const { locale } = Astro.props;
+const content = projects[locale];
+const links = featuredLinks[locale];
+---
+
+<FeaturedSection
+    titleId="projects-title"
+    title={navigation[locale].projects}
+    lead={content.lead}
+    description={content.description}
+    imagePosition="left"
+>
+    <Button slot="action" type="anchor" href={links.projects} variant="secondary" label={content.button} icon="hard-hat" />
+
+    <FeaturedCard
+        href={links.kostolac}
+        imagePath="/projects/kostolac-b-otpadne-vode/cover.webp"
+        imageWidth={1600}
+        imageHeight={1200}
+        {...content.card}
+    />
+</FeaturedSection>
