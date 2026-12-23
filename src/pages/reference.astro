@@ -1,6 +1,7 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import ReferencesHero from "../components/references/references-hero.astro";
+import ReferencesMap from "../components/references/references-map.astro";
 import ReferencesList from "../components/references/references-list.astro";
 import { navigation } from "../i18n/navigation";
 import { referencesHero } from "../i18n/references/hero";
@@ -11,5 +12,6 @@ const locale: Locale = Astro.currentLocale === "en" ? "en" : "sr";
 
 <Layout title={navigation[locale].references} description={referencesHero[locale].subtitle}>
     <ReferencesHero locale={locale} />
+    <ReferencesMap locale={locale} />
     <ReferencesList locale={locale} />
 </Layout>

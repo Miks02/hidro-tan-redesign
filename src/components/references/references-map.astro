@@ -1,0 +1,166 @@
+---
+import "leaflet/dist/leaflet.css";
+import { icons } from "@iconify-json/lucide";
+import { Image } from "astro:assets";
+import { referencesMap } from "../../i18n/references/map";
+import type { Locale } from "../../i18n/routes";
+import { getProjects, getProjectUrl, getSpec } from "../../utils/projects";
+
+interface Props {
+    locale: Locale;
+}
+
+const { locale } = Astro.props;
+const content = referencesMap[locale];
+const references = await getProjects("references");
+---
+
+<section aria-labelledby="map-title" class="bg-gray-150 p-5 sm:p-6 lg:p-8 noscript:hidden">
+    <div class="relative overflow-hidden rounded-md bg-background shadow-2xl">
+        <div class="p-5 lg:absolute lg:top-6 lg:left-6 lg:z-10 lg:w-80 lg:rounded-md lg:bg-background/95 lg:shadow-lg">
+            <h2 id="map-title" class="text-2xl font-bold text-secondary">{content.title}</h2>
+            <p class="mt-3 text-caption font-medium text-pretty text-muted">{content.description}</p>
+        </div>
+        <div
+            id="references-map"
+            role="region"
+            aria-label={content.mapLabel}
+            data-zoom-in={content.zoomIn}
+            data-zoom-out={content.zoomOut}
+            data-close={content.close}
+            data-cluster={content.cluster}
+            class="isolate h-100 w-full bg-surface-alt lg:h-140"
+        ></div>
+    </div>
+
+    <template id="map-locations">
+        {references.map((reference) => {
+            const { title, images, specs, coordinates } = reference.data;
+            const details = [getSpec(specs.municipality, locale), getSpec(specs.power ?? specs.transformer ?? specs.length, locale)].filter(Boolean);
+
+            return coordinates && (
+                <a href={getProjectUrl(reference, locale)} data-lat={coordinates.lat} data-lng={coordinates.lng} data-title={title[locale]} class="group block w-60">
+                    <Image src={images[0]} alt="" width={480} class="aspect-video w-full object-cover" />
+                    <span class="flex items-end justify-between gap-3 p-4">
+                        <span>
+                            <strong class="block text-base leading-tight font-bold text-balance text-foreground">{title[locale]}</strong>
+                            {details.length > 0 && <span class="mt-1 block text-caption text-muted">{details.join(", ")}</span>}
+                        </span>
+                        <svg
+                            aria-hidden="true"
+                            viewBox="0 0 24 24"
+                            class="size-5 shrink-0 text-secondary motion-safe:transition-transform motion-safe:group-hover:translate-x-1 motion-safe:group-hover:-translate-y-1"
+                            set:html={icons.icons["arrow-up-right"].body}
+                        />
+                    </span>
+                </a>
+            );
+        })}
+    </template>
+    <template id="map-pin">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="size-10 text-white drop-shadow-md [&_circle]:fill-white [&_path]:fill-secondary" set:html={icons.icons["map-pin"].body} />
+    </template>
+</section>
+
+<style is:global>
+    #references-map {
+        font: inherit;
+
+        .leaflet-tile-pane {
+            filter: saturate(0.4) brightness(1.04);
+        }
+
+        .leaflet-popup-content-wrapper {
+            overflow: hidden;
+            padding: 0;
+            border-radius: var(--radius-lg);
+        }
+
+        .leaflet-popup-content {
+            width: auto !important;
+            margin: 0;
+        }
+
+        .leaflet-popup-close-button {
+            top: 0.5rem;
+            right: 0.5rem;
+            width: 1.75rem;
+            height: 1.75rem;
+            border-radius: var(--radius-md);
+            background: var(--color-background);
+            color: var(--color-foreground);
+            line-height: 1.75rem;
+        }
+
+        .leaflet-marker-icon {
+            transition-property: filter;
+        }
+
+        .leaflet-marker-icon:hover {
+            filter: brightness(1.25);
+        }
+
+        .leaflet-marker-icon:focus-visible {
+            border-radius: var(--radius-md);
+            outline: 2px solid var(--color-foreground);
+            outline-offset: 2px;
+        }
+    }
+</style>
+
+<script>
+    import * as L from "leaflet";
+    import { MarkerClusterGroup } from "leaflet.markercluster";
+
+    const container = document.getElementById("references-map")!;
+    const locations = document.querySelector<HTMLTemplateElement>("#map-locations")!.content;
+    const pin = document.querySelector<HTMLTemplateElement>("#map-pin")!;
+    const labels = container.dataset;
+    const animate = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const isDesktop = window.matchMedia("(min-width: 64rem)").matches;
+
+    const map = L.map(container, {
+        zoomControl: false,
+        scrollWheelZoom: false,
+        minZoom: 6,
+        zoomAnimation: animate,
+        fadeAnimation: animate,
+        markerZoomAnimation: animate,
+    });
+    map.attributionControl.setPrefix(false);
+    L.control.zoom({ position: "topright", zoomInTitle: labels.zoomIn, zoomOutTitle: labels.zoomOut }).addTo(map);
+
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 19,
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+    }).addTo(map);
+
+    const pinIcon = L.divIcon({ className: "", html: pin.innerHTML, iconSize: [40, 40], iconAnchor: [20, 37], popupAnchor: [0, -34] });
+
+    const markers = new MarkerClusterGroup({
+        animate,
+        maxClusterRadius: 50,
+        showCoverageOnHover: false,
+        clusterLabel: (cluster) => `${labels.cluster} ${cluster.getChildCount()}`,
+        iconCreateFunction: (cluster) =>
+            L.divIcon({
+                className: "",
+                html: `<span class="grid size-full place-items-center rounded-full border-3 border-white bg-secondary text-base font-bold text-white shadow-lg">${cluster.getChildCount()}</span>`,
+                iconSize: [48, 48],
+            }),
+    });
+
+    locations.querySelectorAll("a").forEach((location) => {
+        const { lat, lng, title } = location.dataset;
+        const marker = L.marker([Number(lat), Number(lng)], { icon: pinIcon, title });
+        marker.bindPopup(location, { minWidth: 240, maxWidth: 240, autoPanPaddingTopLeft: [isDesktop ? 360 : 20, 20], autoPanPaddingBottomRight: [60, 20] });
+        markers.addLayer(marker);
+    });
+
+    map.on("popupopen", ({ popup }) => {
+        popup.getElement()!.querySelector(".leaflet-popup-close-button")!.ariaLabel = labels.close!;
+    });
+
+    map.fitBounds(markers.getBounds(), { paddingTopLeft: [isDesktop ? 200 : 40, 50], paddingBottomRight: [40, 30] });
+    map.addLayer(markers);
+</script>
