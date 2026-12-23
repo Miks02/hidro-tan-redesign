@@ -129,7 +129,7 @@ async function fingerprint(data) {
 }
 const distance = (a, b) => [...a].filter((bit, i) => bit !== b[i]).length;
 
-async function saveImages(urls, folder) {
+async function saveImages(urls, folder, cover = 1) {
   const unique = [];
   for (const url of urls) {
     const name = createHash("sha1").update(url).digest("hex").slice(0, 12) + path.extname(new URL(url).pathname);
@@ -137,6 +137,7 @@ async function saveImages(urls, folder) {
     const print = await fingerprint(data);
     if (!unique.some((image) => distance(image.print, print) <= 4)) unique.push({ data, print });
   }
+  unique.unshift(...unique.splice(cover - 1, 1));
   const files = [];
   for (const [index, { data }] of unique.entries()) {
     const file = `${String(index + 1).padStart(2, "0")}.webp`;
@@ -194,7 +195,7 @@ async function importEntry(collection, entry, posts, markers) {
     date: post.date.slice(0, 10),
     ...(construction && { construction }),
     ...(marker && { coordinates: marker }),
-    images: await saveImages([...page.images, ...(enPage?.images ?? [])], folder),
+    images: await saveImages([...page.images, ...(enPage?.images ?? [])], folder, entry.cover),
     ...(facilities.length && { facilities }),
     specs: Object.fromEntries(order.filter((key) => key in specs).map((key) => [key, specs[key]])),
     legacyUrls: { sr: new URL(post.link).pathname, ...(enPost && { en: new URL(enPost.link).pathname }) },
