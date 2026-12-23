@@ -1,0 +1,101 @@
+---
+import { icons } from "@iconify-json/lucide";
+import { Image } from "astro:assets";
+import { aboutHero } from "../../i18n/about/hero";
+import { navigation } from "../../i18n/navigation";
+import type { Locale } from "../../i18n/routes";
+
+interface Props {
+    locale: Locale;
+}
+
+const { locale } = Astro.props;
+const content = aboutHero[locale];
+
+const slides = [
+    { imagePath: "/about-us/hero/donje-gare.webp", height: 1707, ...content.slides.donjeGare },
+    { imagePath: "/about-us/hero/mhe-rekovici.webp", height: 1440, ...content.slides.rekovici },
+    { imagePath: "/about-us/hero/ts-rudnik-5.webp", height: 1715, ...content.slides.rudnik },
+    { imagePath: "/about-us/hero/lot-5.webp", height: 1374, ...content.slides.lot5 },
+];
+
+const arrowClass =
+    "grid size-11 cursor-pointer place-items-center rounded-md outline-2 -outline-offset-2 outline-surface transition hover:bg-surface hover:text-foreground focus-visible:outline-offset-4 active:scale-95";
+---
+
+<section id="hero" class="relative isolate flex min-h-[calc(82svh-var(--spacing-navbar))] flex-col justify-end gap-14 px-5 pt-24 pb-8 text-surface lg:gap-10 lg:px-18">
+    <div class="absolute inset-x-0 -top-navbar bottom-0 -z-10 bg-foreground">
+        {slides.map(({ imagePath, height, imageAlt }, index) => (
+            <Image
+                src={imagePath}
+                alt={imageAlt}
+                width={2560}
+                height={height}
+                loading={index === 0 ? "eager" : "lazy"}
+                fetchpriority={index === 0 ? "high" : "low"}
+                data-slide
+                data-active={index === 0 ? "" : undefined}
+                class="invisible absolute inset-0 size-full object-cover opacity-0 data-active:visible data-active:opacity-100 motion-safe:transition-[opacity,visibility]"
+            />
+        ))}
+        <div class="pointer-events-none absolute inset-0 bg-linear-to-t from-black/80 via-black/35 to-black/20"></div>
+    </div>
+
+    <div class="space-y-4">
+        <h1 class="text-5xl leading-[1.05] font-bold tracking-tight sm:text-7xl lg:text-8xl">{navigation[locale].about}</h1>
+        <p class="max-w-lg text-lead text-pretty">{content.subtitle}</p>
+    </div>
+
+    <div class="flex items-end gap-6">
+        <ul class="relative grid flex-1 grid-cols-4 gap-2 sm:gap-4">
+            {slides.map(({ title }, index) => (
+                <li>
+                    <button
+                        type="button"
+                        aria-label={title}
+                        aria-current={index === 0 ? "true" : undefined}
+                        data-slide-button={index}
+                        class="group/slide w-full cursor-pointer pt-3 text-left text-caption font-semibold text-surface/75 transition-colors hover:text-surface aria-[current=true]:text-surface"
+                    >
+                        <span class="max-lg:absolute max-lg:bottom-full max-lg:left-0 max-lg:hidden max-lg:whitespace-nowrap max-lg:group-aria-[current=true]/slide:block">
+                            {title}
+                        </span>
+                        <span class="mt-3 block h-1 rounded-full bg-surface/35 transition-colors group-hover/slide:bg-surface/60 group-aria-[current=true]/slide:bg-primary"></span>
+                    </button>
+                </li>
+            ))}
+        </ul>
+
+        <div class="flex gap-2">
+            <button data-step="-1" type="button" aria-label={content.previous} class={arrowClass}>
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5" set:html={icons.icons["chevron-left"].body} />
+            </button>
+            <button data-step="1" type="button" aria-label={content.next} class={arrowClass}>
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5" set:html={icons.icons["chevron-right"].body} />
+            </button>
+        </div>
+    </div>
+</section>
+
+<script>
+    const slides = document.querySelectorAll("[data-slide]");
+    const buttons = document.querySelectorAll("[data-slide-button]");
+    let current = 0;
+
+    function setActive(index: number, active: boolean) {
+        slides[index].toggleAttribute("data-active", active);
+        buttons[index].ariaCurrent = String(active);
+    }
+
+    document.getElementById("hero")!.addEventListener("click", ({ target }) => {
+        const button = (target as Element).closest("button");
+        if (!button) return;
+
+        const { step, slideButton } = button.dataset;
+        const next = step ? (current + Number(step) + slides.length) % slides.length : Number(slideButton);
+
+        setActive(current, false);
+        setActive(next, true);
+        current = next;
+    });
+</script>

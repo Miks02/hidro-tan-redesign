@@ -1,0 +1,11 @@
+---
+import Layout from "../layouts/Layout.astro";
+import AboutHero from "../components/about/about-hero.astro";
+import type { Locale } from "../i18n/routes";
+
+const locale: Locale = Astro.currentLocale === "en" ? "en" : "sr";
+---
+
+<Layout>
+    <AboutHero locale={locale} />
+</Layout>
