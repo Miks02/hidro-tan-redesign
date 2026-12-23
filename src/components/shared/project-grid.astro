@@ -1,51 +1,33 @@
 ---
-import type { CollectionEntry } from "astro:content";
 import Button from "./button.astro";
 import ProjectCard from "./project-card.astro";
 import { projectGrid } from "../../i18n/project-grid";
-import { originalSite, type Locale } from "../../i18n/routes";
+import type { Locale } from "../../i18n/routes";
+import type { Project } from "../../utils/projects";
 
 interface Props {
     locale: Locale;
-    projects: CollectionEntry<"references" | "projects">[];
+    projects: Project[];
 }
 
 const { locale, projects } = Astro.props;
 const content = projectGrid[locale];
 const pageSize = 8;
-
-const cards = projects
-    .toSorted((a, b) => b.data.date.getTime() - a.data.date.getTime())
-    .map(({ data }) => {
-        const { municipality, power, transformer, length } = data.specs;
-        const [place, capacity, distance] = [municipality, power ?? transformer, length].map((spec) => (typeof spec === "object" ? spec[locale] : spec));
-        const { start, end } = data.construction ?? {};
-
-        return {
-            href: originalSite + (data.legacyUrls[locale] ?? data.legacyUrls.sr),
-            image: data.images[0],
-            title: data.title[locale],
-            place,
-            capacity,
-            length: distance,
-            years: start === end ? start?.toString() : `${start}–${end ?? ""}`,
-        };
-    });
 ---
 
 <div data-project-grid data-page-size={pageSize}>
     <ul class="mt-10 grid gap-5 sm:gap-6 md:grid-cols-2">
-        {cards.map((card, index) => (
+        {projects.map((project, index) => (
             <li class:list={index >= pageSize && "hidden noscript:block"}>
-                <ProjectCard {...card} />
+                <ProjectCard locale={locale} project={project} />
             </li>
         ))}
     </ul>
 
-    {cards.length > pageSize && (
+    {projects.length > pageSize && (
         <div class="mt-10 flex flex-col items-center gap-4 noscript:hidden">
             <p aria-live="polite" class="text-caption text-muted">
-                {content.shown} <span data-shown class="font-semibold text-foreground">{pageSize}</span> {content.of} {cards.length}
+                {content.shown} <span data-shown class="font-semibold text-foreground">{pageSize}</span> {content.of} {projects.length}
             </p>
             <Button label={content.more} icon="chevron-down" variant="secondary" />
         </div>

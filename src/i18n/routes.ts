@@ -24,12 +24,12 @@ const kostolac = `${originalSite}/otpadne-vode/`;
 
 export const featuredLinks = {
   sr: {
-    kolubara: `${originalSite}/rudarski-bazen-kolubara/`,
+    kolubara: `${routes.sr.references}rudarski-bazen-kolubara/`,
     projects: `${originalSite}${routes.sr.projects}`,
     kostolac,
   },
   en: {
-    kolubara: `${originalSite}/en/mining-pool-kolubara/`,
+    kolubara: `${routes.en.references}rudarski-bazen-kolubara/`,
     projects: `${originalSite}${routes.en.projects}`,
     kostolac,
   },

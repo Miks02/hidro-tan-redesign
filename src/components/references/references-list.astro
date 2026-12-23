@@ -1,8 +1,8 @@
 ---
-import { getCollection } from "astro:content";
 import ProjectGrid from "../shared/project-grid.astro";
 import { referencesList } from "../../i18n/references/list";
 import type { Locale } from "../../i18n/routes";
+import { getProjects } from "../../utils/projects";
 
 interface Props {
     locale: Locale;
@@ -10,7 +10,7 @@ interface Props {
 
 const { locale } = Astro.props;
 const content = referencesList[locale];
-const references = await getCollection("references");
+const references = await getProjects("references");
 ---
 
 <section aria-labelledby="references-title" class="bg-surface px-5 py-12 sm:px-12 lg:py-16">
