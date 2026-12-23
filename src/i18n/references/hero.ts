@@ -1,10 +1,10 @@
 export const referencesHero = {
   sr: {
     subtitle: "Hidroelektrane, trafostanice i dalekovodi koje smo gradili i obnavljali širom Srbije.",
-    imageAlt: "Mašinska zgrada hidroelektrane Jabukovik sa zastavama Srbije i Hidro-Tana",
+    imageAlt: "Radnik na stubu dalekovoda kod Gornjih Gara, okružen šumom",
   },
   en: {
     subtitle: "Hydropower plants, substations and transmission lines we have built and renovated across Serbia.",
-    imageAlt: "Jabukovik hydropower plant with the flags of Serbia and Hidro-Tan",
+    imageAlt: "Worker on a transmission tower near Gornje Gare, surrounded by forest",
   },
 };
