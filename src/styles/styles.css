@@ -38,6 +38,7 @@
     --color-background: #ffffff;
     --color-surface: #f5f8fa;
     --color-surface-alt: #eaf1f5;
+    --color-sky-75: color-mix(in oklab, var(--color-sky-50), var(--color-sky-100));
 
     /* Typography */
     --color-foreground: #17212b;
