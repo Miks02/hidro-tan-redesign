@@ -1,0 +1,184 @@
+---
+import { icons } from "@iconify-json/lucide";
+import { Image } from "astro:assets";
+import { navigation } from "../../i18n/navigation";
+import { routes, type Locale, type RouteKey } from "../../i18n/routes";
+import Button from "../shared/button.astro";
+
+const lang: Locale = Astro.currentLocale === "en" ? "en" : "sr";
+
+const links = navigation[lang];
+const paths = routes[lang];
+const currentPath = Astro.url.pathname.replace(/\/?$/, "/");
+
+const keys = (Object.keys(links) as RouteKey[]).filter((key) => key !== "contact");
+
+const linkIcons: Partial<Record<RouteKey, string>> = {
+    home: icons.icons.house.body,
+    about: icons.icons.users.body,
+    projects: icons.icons["hard-hat"].body,
+    references: icons.icons.award.body,
+};
+
+const labels = lang === "sr" ? { menu: "Meni", close: "Zatvori meni" } : { menu: "Menu", close: "Close menu" };
+---
+
+<header
+    id="navbar"
+    class="group fixed inset-x-0 top-0 z-1000 px-5 py-3 lg:px-18 lg:py-4 bg-foreground/40 backdrop-blur-xs shadow-xl text-surface data-scrolled:bg-background/85 data-scrolled:text-foreground motion-safe:transition-colors"
+>
+    <nav class="flex flex-wrap items-center justify-between">
+        <a href={paths.home} class="relative w-28 shrink-0 group-has-aria-expanded:invisible">
+            <Image
+                src="/logos/header-white.webp"
+                alt={`Hidro-Tan – ${links.home}`}
+                width={560}
+                height={236}
+                loading="eager"
+                class="w-full group-data-scrolled:opacity-0 motion-safe:transition-opacity"
+            />
+            <Image
+                src="/logos/header-color.webp"
+                alt=""
+                width={560}
+                height={240}
+                loading="eager"
+                class="absolute inset-0 size-full object-contain opacity-0 group-data-scrolled:opacity-100 motion-safe:transition-opacity"
+            />
+        </a>
+
+        <button
+            id="menu-toggle"
+            type="button"
+            aria-label={labels.menu}
+            aria-haspopup="dialog"
+            aria-controls="sidebar"
+            aria-expanded="false"
+            class="grid size-11 cursor-pointer place-items-center lg:hidden"
+        >
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="size-7" set:html={icons.icons.menu.body} />
+        </button>
+
+        <div class="hidden lg:contents">
+            <ul class="flex gap-8 text-lg font-semibold">
+                {keys.map((key) => (
+                    <li>
+                        <a
+                            class="relative inline-block p-2 hover:opacity-80 transition after:absolute after:inset-x-0 after:bottom-0 after:h-0.75 after:origin-center after:scale-x-0 after:bg-primary-hover after:transition-transform after:ease-out aria-[current=page]:after:scale-x-100 hover:after:scale-x-100 focus-visible:after:scale-x-100 motion-reduce:after:transition-none"
+                            href={paths[key]}
+                            aria-current={currentPath === paths[key] ? "page" : undefined}
+                        >
+                            {links[key]}
+                        </a>
+                    </li>
+                ))}
+            </ul>
+
+            <Button label={links.contact} icon="phone" variant="ghost" scrolledVariant="ghostDark" type="anchor" href={paths.contact} />
+        </div>
+    </nav>
+</header>
+
+<dialog
+    id="sidebar"
+    aria-label={labels.menu}
+    class="group fixed inset-y-0 right-auto left-0 h-dvh max-h-none w-80 max-w-[85vw] flex-col overflow-y-auto bg-foreground/40 text-surface shadow-2xl backdrop-blur-md data-scrolled:bg-background/85 data-scrolled:text-foreground open:flex backdrop:bg-black/40 motion-safe:-translate-x-full motion-safe:transition-[translate] motion-safe:ease-out motion-safe:open:not-data-closing:translate-x-0 motion-safe:starting:open:not-data-closing:-translate-x-full motion-safe:backdrop:opacity-0 motion-safe:backdrop:transition-opacity motion-safe:backdrop:ease-out motion-safe:open:not-data-closing:backdrop:opacity-100 motion-safe:starting:open:not-data-closing:backdrop:opacity-0"
+>
+    <div class="flex shrink-0 items-center justify-between border-b border-current/20 py-4 pr-3 pl-6">
+        <a href={paths.home} class="relative w-32">
+            <Image src="/logos/header-white.webp" alt={`Hidro-Tan – ${links.home}`} width={560} height={236} class="w-full group-data-scrolled:opacity-0" />
+            <Image
+                src="/logos/header-color.webp"
+                alt=""
+                width={560}
+                height={240}
+                class="absolute inset-0 size-full object-contain opacity-0 group-data-scrolled:opacity-100"
+            />
+        </a>
+        <button id="sidebar-close" type="button" autofocus aria-label={labels.close} class="grid size-11 cursor-pointer place-items-center">
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="size-7" set:html={icons.icons.x.body} />
+        </button>
+    </div>
+
+    <nav class="flex grow flex-col justify-between gap-6 px-3 pt-4 pb-6">
+        <ul class="flex flex-col gap-1 text-lg font-semibold">
+            {keys.map((key) => (
+                <li>
+                    <a
+                        href={paths[key]}
+                        aria-current={currentPath === paths[key] ? "page" : undefined}
+                        class="flex items-center gap-4 rounded-md px-3 py-3.5 transition-colors hover:bg-current/10 active:bg-current/15 aria-[current=page]:bg-current/15"
+                    >
+                        <svg
+                            aria-hidden="true"
+                            viewBox="0 0 24 24"
+                            class="size-6 shrink-0 text-primary group-data-scrolled:text-link"
+                            set:html={linkIcons[key]}
+                        />
+                        {links[key]}
+                    </a>
+                </li>
+            ))}
+        </ul>
+
+        <div class="grid px-3 text-center">
+            <Button label={links.contact} icon="phone" variant="ghost" scrolledVariant="ghostDark" type="anchor" href={paths.contact} />
+        </div>
+    </nav>
+</dialog>
+
+<script>
+    const navbar = document.getElementById("navbar")!;
+    const sidebar = document.getElementById("sidebar") as HTMLDialogElement;
+    const toggle = document.getElementById("menu-toggle")!;
+    const hero = document.getElementById("hero");
+
+    // Sidebar
+    toggle.addEventListener("click", () => {
+        sidebar.showModal();
+        toggle.ariaExpanded = "true";
+    });
+
+    async function closeSidebar() {
+        sidebar.dataset.closing = "";
+        await Promise.allSettled(sidebar.getAnimations().map((animation) => animation.finished));
+        sidebar.close();
+    }
+
+    sidebar.addEventListener("click", ({ target }) => {
+        // A click on the backdrop targets the dialog itself
+        if (target === sidebar || (target as Element).closest("a, #sidebar-close")) closeSidebar();
+    });
+
+    // Escape
+    sidebar.addEventListener("cancel", (event) => {
+        event.preventDefault();
+        closeSidebar();
+    });
+
+    sidebar.addEventListener("close", () => {
+        delete sidebar.dataset.closing;
+        toggle.ariaExpanded = "false";
+    });
+
+    window.matchMedia("(min-width: 64rem)").addEventListener("change", () => sidebar.close());
+
+    // Scrolled style, shared by the navbar and the sidebar
+    const buttons = document.querySelectorAll<HTMLElement>("#navbar [data-scrolled-class], #sidebar [data-scrolled-class]");
+    const defaultClass = buttons[0].className; // both buttons use the same variants
+
+    function updateScrolled(scrolled: boolean) {
+        navbar.toggleAttribute("data-scrolled", scrolled);
+        sidebar.toggleAttribute("data-scrolled", scrolled);
+        buttons.forEach((button) => (button.className = scrolled ? button.dataset.scrolledClass! : defaultClass));
+    }
+
+    if (hero) {
+        const marker = document.createElement("span");
+        marker.className = "pointer-events-none absolute top-0 left-0 h-[8px] w-px";
+        hero.prepend(marker);
+        new IntersectionObserver(([entry]) => updateScrolled(!entry.isIntersecting)).observe(marker);
+    } else {
+        updateScrolled(true);
+    }
+</script>
