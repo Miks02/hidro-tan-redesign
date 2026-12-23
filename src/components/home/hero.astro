@@ -2,36 +2,46 @@
 import { Image } from "astro:assets";
 import Button from "../shared/button.astro";
 import HeroCard from "./hero-card.astro";
+import { routes, type Locale } from "../../i18n/routes";
+import { hero } from "../../i18n/home/hero";
+import { navigation } from "../../i18n/navigation";
+
+interface Props {
+    locale: Locale;
+}
+
+const { locale } = Astro.props;
+const routeProps = routes[locale];
+const navProps = navigation[locale];
+const heroProps = hero[locale];
 ---
 
 <section id="hero" class="relative isolate flex min-h-svh flex-col gap-8 px-5 pt-24 pb-[5svh] text-surface lg:px-18">
     <Image
         src="/home/zupanj.webp"
-        alt=""
+        alt={heroProps.imageAlt}
         width={2048}
         height={1080}
         loading="eager"
         fetchpriority="high"
         class="absolute inset-0 -z-10 size-full object-cover"
     />
-    <div class="pointer-events-none absolute inset-0 -z-10 bg-linear-to-l from-black/40 to-black/55"></div>
-    <div class="max-w-3xl flex flex-col gap-6 w-full my-auto">
-        <h1 class="text-surface font-bold text-6xl sm:text-7xl lg:text-8xl">
-            Od reke <br /> do mreže
-        </h1>
-        <p class="max-w-prose text-lead text-pretty">
-            Izgradnja malih hidroelektrana, <br /> trafostanica i dalekovoda u Srbiji i regionu
-        </p>
+    <div class="pointer-events-none absolute inset-0 -z-10 bg-linear-to-l from-black/50 md:from-black/20 to-black/65"></div>
+    <div class="my-auto flex w-full max-w-3xl flex-col items-center gap-6 text-center md:items-start md:text-left">
+        <div class="space-y-4">
+            <h1 class="text-5xl leading-[1.05] font-bold tracking-tight text-balance sm:text-7xl lg:text-8xl">{heroProps.title}</h1>
+            <p class="mx-auto max-w-lg text-lead text-pretty md:mx-0">{heroProps.subtitle}</p>
+        </div>
 
-        <div class="flex flex-wrap gap-3 items-center">
-            <Button type="anchor" href="" variant="primary" label="Kontakt" icon="phone" />
-            <Button type="anchor" href="" variant="ghost" label="Reference" icon="award" />
+        <div class="flex flex-wrap items-center justify-center gap-3 md:justify-start">
+            <Button type="anchor" href={routeProps.contact} variant="primary" label={navProps.contact} icon="phone" />
+            <Button type="anchor" href={routeProps.references} variant="ghost" label={navProps.references} icon="award" />
         </div>
     </div>
 
     <ul class="mx-auto grid w-full max-w-sm gap-3 sm:max-w-6xl sm:grid-cols-3 lg:gap-6">
-        <HeroCard value={17} suffix="+" label="godina iskustva" icon="dam" duration={1200} delay={0} />
-        <HeroCard value={50} label="reference" icon="tower" duration={1400} delay={120} />
-        <HeroCard value={4} label="ISO standarda" icon="award" duration={800} delay={240} />
+        <HeroCard value={heroProps.stats.experience.value} suffix="+" label={heroProps.stats.experience.label} icon="dam" duration={1200} delay={0} />
+        <HeroCard value={heroProps.stats.references.value} label={heroProps.stats.references.label} icon="tower" duration={1400} delay={120} />
+        <HeroCard value={heroProps.stats.standards.value} label={heroProps.stats.standards.label} icon="award" duration={800} delay={240} />
     </ul>
 </section>
