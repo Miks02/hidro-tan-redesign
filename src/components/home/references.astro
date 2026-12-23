@@ -1,0 +1,32 @@
+---
+import { routes } from "../../i18n/routes";
+import Button from "../shared/button.astro";
+import FeaturedCard from "./featured-card.astro";
+
+const site = "https://www.hidrotan.rs";
+---
+
+<section lang="sr-Latn" aria-labelledby="references-title" class="bg-surface px-5 py-12 sm:px-12 lg:py-16">
+    <div class="flex flex-wrap items-center justify-evenly gap-10">
+        <div class="flex w-full max-w-175 flex-col items-start xl:w-[40%]">
+            <h2 id="references-title" class="text-4xl font-bold tracking-tight after:mt-4 after:block after:h-0.75 after:w-14 after:bg-secondary sm:text-5xl">
+                Reference
+            </h2>
+            <p class="mt-5 w-full text-lead text-pretty text-foreground">
+                Hidro-Tan je, tokom svog dugogodišnjeg rada, stekao brojne zadovoljne klijente. Oni prepoznaju stručnost i posvećenost zaposlenih u Hidro-Tanu.
+            </p>
+            <p class="mt-4 mb-6 text-body text-pretty text-muted">
+                Od prvog razgovora do primopredaje objekta, posebnu pažnju posvećujemo otvorenoj komunikaciji, kvalitetu radova i poštovanju dogovorenih rokova.
+            </p>
+            <Button type="anchor" href={`${site}${routes.sr.references}`} variant="secondary" label="Sve reference" icon="award" />
+        </div>
+
+        <FeaturedCard
+            href={`${site}/rudarski-bazen-kolubara/`}
+            imagePath="/references/rudarski-bazen-kolubara/cover.webp"
+            imageAlt="Ispumpavanje vode iz površinskog kopa"
+            title="Rudarski bazen Kolubara"
+            label="Detalji reference"
+        />
+    </div>
+</section>
