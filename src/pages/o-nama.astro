@@ -6,14 +6,14 @@ import AboutVision from "../components/about/about-vision.astro";
 import AboutGoal from "../components/about/about-goal.astro";
 import AboutCertificates from "../components/about/about-certificates.astro";
 import AboutOffice from "../components/about/about-office.astro";
-import { about } from "../i18n/home/about";
+import { meta } from "../i18n/meta";
 import { navigation } from "../i18n/navigation";
 import type { Locale } from "../i18n/routes";
 
 const locale: Locale = Astro.currentLocale === "en" ? "en" : "sr";
 ---
 
-<Layout title={navigation[locale].about} description={about[locale].lead}>
+<Layout title={navigation[locale].about} description={meta[locale].about}>
     <AboutHero locale={locale} />
     <AboutMission locale={locale} />
     <AboutVision locale={locale} />

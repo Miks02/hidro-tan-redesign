@@ -2,14 +2,14 @@
 import Layout from "../layouts/Layout.astro";
 import ProjectsHero from "../components/projects/projects-hero.astro";
 import ProjectsList from "../components/projects/projects-list.astro";
+import { meta } from "../i18n/meta";
 import { navigation } from "../i18n/navigation";
-import { projectsHero } from "../i18n/projects/hero";
 import type { Locale } from "../i18n/routes";
 
 const locale: Locale = Astro.currentLocale === "en" ? "en" : "sr";
 ---
 
-<Layout title={navigation[locale].projects} description={projectsHero[locale].subtitle}>
+<Layout title={navigation[locale].projects} description={meta[locale].projects}>
     <ProjectsHero locale={locale} />
     <ProjectsList locale={locale} />
 </Layout>
