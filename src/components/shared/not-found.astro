@@ -1,6 +1,7 @@
 ---
-import { Image } from "astro:assets";
+import rudnik from "../../assets/about-us/hero/ts-rudnik-5.webp";
 import Button from "./button.astro";
+import HeroImage from "./hero-image.astro";
 import { navigation } from "../../i18n/navigation";
 import { notFound } from "../../i18n/not-found";
 import { routes, type Locale } from "../../i18n/routes";
@@ -15,11 +16,10 @@ const content = notFound[locale];
 
 <section id="hero" class="relative isolate flex min-h-[calc(100svh-var(--spacing-navbar))] flex-col justify-center px-5 py-12 text-surface lg:px-18">
     <div class="absolute inset-x-0 -top-navbar bottom-0 -z-10 bg-foreground">
-        <Image
-            src="/about-us/hero/ts-rudnik-5.webp"
+        <HeroImage
+            src={rudnik}
             alt=""
-            width={2560}
-            height={1715}
+            sizes="max(100vw, 150vh)"
             loading="eager"
             fetchpriority="high"
             class="size-full object-cover"

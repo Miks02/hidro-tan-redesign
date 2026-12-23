@@ -1,5 +1,6 @@
 ---
 import { Image } from "astro:assets";
+import turbine from "../../assets/about-us/turbine.webp";
 import { aboutVision } from "../../i18n/about/vision";
 import type { Locale } from "../../i18n/routes";
 
@@ -19,5 +20,5 @@ const content = aboutVision[locale];
             {content.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
         </div>
     </div>
-    <Image src="/about-us/turbine.webp" alt={content.imageAlt} width={1920} height={1281} class="size-full object-cover max-lg:order-first max-lg:aspect-3/2" />
+    <Image src={turbine} alt={content.imageAlt} widths={[640, 960, 1440, 1920]} sizes="(min-width: 64rem) 66vw, 100vw" class="size-full object-cover max-lg:order-first max-lg:aspect-3/2" />
 </section>

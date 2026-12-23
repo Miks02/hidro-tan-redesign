@@ -1,5 +1,6 @@
 ---
 import { icons } from "@iconify-json/lucide";
+import type { ImageMetadata } from "astro";
 import { Image } from "astro:assets";
 
 interface Props {
@@ -9,7 +10,7 @@ interface Props {
     certificate: string;
     periodLabel: string;
     period: string;
-    imagePath: string;
+    image: ImageMetadata;
     href: string;
     label: string;
     otherHref: string;
@@ -17,7 +18,7 @@ interface Props {
     otherLang: string;
 }
 
-const { standard, area, certificateLabel, certificate, periodLabel, period, imagePath, href, label, otherHref, otherLabel, otherLang } = Astro.props;
+const { standard, area, certificateLabel, certificate, periodLabel, period, image, href, label, otherHref, otherLabel, otherLang } = Astro.props;
 ---
 
 <li
@@ -25,10 +26,10 @@ const { standard, area, certificateLabel, certificate, periodLabel, period, imag
 >
     <div class="relative overflow-hidden bg-sky-75 sm:h-60">
         <Image
-            src={imagePath}
+            src={image}
             alt=""
-            width={495}
-            height={700}
+            widths={[200, 400]}
+            sizes="(min-width: 40rem) 192px, 88px"
             class="absolute inset-x-0 top-5 mx-auto w-22 rounded-xs shadow-lg motion-safe:transition-transform motion-safe:group-hover:-translate-y-2 sm:top-7 sm:w-3/5 sm:max-w-48"
         />
     </div>

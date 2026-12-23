@@ -1,6 +1,10 @@
 ---
 import { icons } from "@iconify-json/lucide";
-import { Image } from "astro:assets";
+import donjeGare from "../../assets/about-us/hero/donje-gare.webp";
+import lot5 from "../../assets/about-us/hero/lot-5.webp";
+import rekovici from "../../assets/about-us/hero/mhe-rekovici.webp";
+import rudnik from "../../assets/about-us/hero/ts-rudnik-5.webp";
+import HeroImage from "../shared/hero-image.astro";
 import { aboutHero } from "../../i18n/about/hero";
 import { navigation } from "../../i18n/navigation";
 import type { Locale } from "../../i18n/routes";
@@ -13,10 +17,10 @@ const { locale } = Astro.props;
 const content = aboutHero[locale];
 
 const slides = [
-    { imagePath: "/about-us/hero/donje-gare.webp", height: 1707, ...content.slides.donjeGare },
-    { imagePath: "/about-us/hero/mhe-rekovici.webp", height: 1440, ...content.slides.rekovici },
-    { imagePath: "/about-us/hero/ts-rudnik-5.webp", height: 1715, ...content.slides.rudnik },
-    { imagePath: "/about-us/hero/lot-5.webp", height: 1374, ...content.slides.lot5 },
+    { image: donjeGare, ...content.slides.donjeGare },
+    { image: rekovici, ...content.slides.rekovici },
+    { image: rudnik, ...content.slides.rudnik },
+    { image: lot5, ...content.slides.lot5 },
 ];
 
 const arrowClass =
@@ -25,12 +29,11 @@ const arrowClass =
 
 <section id="hero" class="relative isolate flex min-h-[calc(82svh-var(--spacing-navbar))] flex-col justify-end gap-14 px-5 pt-24 pb-8 text-surface lg:gap-10 lg:px-18">
     <div class="absolute inset-x-0 -top-navbar bottom-0 -z-10 bg-foreground">
-        {slides.map(({ imagePath, height, imageAlt }, index) => (
-            <Image
-                src={imagePath}
+        {slides.map(({ image, imageAlt }, index) => (
+            <HeroImage
+                src={image}
                 alt={imageAlt}
-                width={2560}
-                height={height}
+                sizes="max(100vw, 150vh)"
                 loading={index === 0 ? "eager" : "lazy"}
                 fetchpriority={index === 0 ? "high" : "low"}
                 data-slide

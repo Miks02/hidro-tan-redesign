@@ -1,4 +1,5 @@
 ---
+import cover from "../../assets/projects/kostolac-b-otpadne-vode/cover.webp";
 import { projects } from "../../i18n/home/projects";
 import { navigation } from "../../i18n/navigation";
 import { featuredLinks, routes, type Locale } from "../../i18n/routes";
@@ -26,9 +27,7 @@ const links = featuredLinks[locale];
 
     <FeaturedCard
         href={links.kostolac}
-        imagePath="/projects/kostolac-b-otpadne-vode/cover.webp"
-        imageWidth={1600}
-        imageHeight={1200}
+        image={cover}
         {...content.card}
     />
 </FeaturedSection>

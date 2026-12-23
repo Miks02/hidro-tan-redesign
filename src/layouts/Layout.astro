@@ -1,4 +1,6 @@
 ---
+import latinFont from "@fontsource-variable/montserrat/files/montserrat-latin-wght-normal.woff2?url";
+import latinExtFont from "@fontsource-variable/montserrat/files/montserrat-latin-ext-wght-normal.woff2?url";
 import Navbar from "../components/layout/navbar.astro";
 import Footer from "../components/layout/footer.astro";
 import type { Locale } from "../i18n/routes";
@@ -12,12 +14,18 @@ interface Props {
 
 const { title, description } = Astro.props;
 
+const speculationRules = {
+    prerender: [{ where: { and: [{ href_matches: "/*" }, { not: { href_matches: "/*.pdf" } }] }, eagerness: "moderate" }],
+};
+
 const locale: Locale = Astro.currentLocale === "en" ? "en" : "sr";
 ---
 
 <html lang={locale === "en" ? "en" : "sr-Latn"} class="has-[#sidebar[open]]:overflow-hidden">
     <head>
         <meta charset="utf-8" />
+        <link rel="preload" href={latinFont} as="font" type="font/woff2" crossorigin />
+        {locale === "sr" && <link rel="preload" href={latinExtFont} as="font" type="font/woff2" crossorigin />}
         <link rel="icon" type="image/svg+xml" href="/icons/favicon.ico" />
         <link rel="icon" href="/favicon.ico" />
         <meta name="viewport" content="width=device-width" />
@@ -25,6 +33,7 @@ const locale: Locale = Astro.currentLocale === "en" ? "en" : "sr";
         <meta name="generator" content={Astro.generator} />
         <title>{`${title} · HIDRO-TAN`}</title>
         {description && <meta name="description" content={description} />}
+        <script is:inline type="speculationrules" set:html={JSON.stringify(speculationRules)} />
     </head>
     <body class="min-h-screen flex flex-col">
         <Navbar />

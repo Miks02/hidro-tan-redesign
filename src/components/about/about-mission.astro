@@ -1,6 +1,7 @@
 ---
 import { icons } from "@iconify-json/lucide";
 import { Image } from "astro:assets";
+import cover from "../../assets/projects/mhe-pavlica/galerija-02.webp";
 import FeaturedSection from "../shared/featured-section.astro";
 import { aboutMission } from "../../i18n/about/mission";
 import type { Locale } from "../../i18n/routes";
@@ -18,10 +19,10 @@ const content = aboutMission[locale];
         <div class="aspect-video w-full max-w-175 overflow-hidden rounded-md bg-foreground shadow-2xl has-focus-visible:outline-2 has-focus-visible:outline-offset-4 has-focus-visible:outline-secondary">
             <button id="video-play" type="button" class="group relative isolate block size-full cursor-pointer text-left text-white outline-hidden">
                 <Image
-                    src="/projects/mhe-pavlica/galerija-02.webp"
+                    src={cover}
                     alt=""
-                    width={1280}
-                    height={960}
+                    widths={[480, 800, 1280]}
+                    sizes="(min-width: 48rem) 700px, 100vw"
                     class="absolute inset-0 -z-20 size-full object-cover motion-safe:transition-transform motion-safe:group-hover:scale-105"
                 />
                 <span class="absolute inset-0 -z-10 bg-linear-to-t from-foreground/90 via-foreground/20 to-transparent"></span>

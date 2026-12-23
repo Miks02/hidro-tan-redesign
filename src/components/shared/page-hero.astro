@@ -1,25 +1,22 @@
 ---
-import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import HeroImage from "./hero-image.astro";
 
 interface Props {
     title: string;
     subtitle: string;
-    imagePath: string;
-    imageWidth: number;
-    imageHeight: number;
+    image: ImageMetadata;
     imageAlt: string;
 }
 
-const { title, subtitle, imagePath, imageWidth, imageHeight, imageAlt } = Astro.props;
+const { title, subtitle, image, imageAlt } = Astro.props;
 ---
 
 <section id="hero" class="relative isolate flex min-h-[calc(64svh-var(--spacing-navbar))] flex-col justify-end px-5 pt-24 pb-10 text-surface lg:px-18 lg:pb-14">
     <div class="absolute inset-x-0 -top-navbar bottom-0 -z-10 bg-foreground">
-        <Image
-            src={imagePath}
+        <HeroImage
+            src={image}
             alt={imageAlt}
-            width={imageWidth}
-            height={imageHeight}
             loading="eager"
             fetchpriority="high"
             class="size-full object-cover object-[50%_35%]"

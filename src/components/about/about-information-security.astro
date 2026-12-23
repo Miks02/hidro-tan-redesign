@@ -1,6 +1,8 @@
 ---
 import { icons } from "@iconify-json/lucide";
 import { Image } from "astro:assets";
+import markEn from "../../assets/certificates/previews/hidrotan-isms-mark-en.webp";
+import markSr from "../../assets/certificates/previews/hidrotan-isms-mark-sr.webp";
 import { aboutCertificates } from "../../i18n/about/certificates";
 import type { Locale } from "../../i18n/routes";
 
@@ -19,10 +21,9 @@ const links = [
 
 <div class="mt-5 flex flex-col gap-6 rounded-lg bg-background p-5 shadow-lg sm:mt-6 sm:flex-row sm:items-center sm:gap-8 sm:p-8">
     <Image
-        src={`/certificates/previews/hidrotan-isms-mark-${locale}.webp`}
+        src={locale === "sr" ? markSr : markEn}
         alt={content.markAlt}
-        width={886}
-        height={760}
+        width={400}
         class="aspect-886/760 w-40 shrink-0 object-cover object-top sm:w-48"
     />
     <div>
