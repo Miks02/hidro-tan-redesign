@@ -4,7 +4,7 @@ export const aboutVision = {
     statement: "Da svet postane i ostane bolje mesto za sve.",
     paragraphs: [
       "Želimo da budemo sinonim za kompaniju koja postavlja više standarde u poslovanju i zaštiti životne sredine.",
-      "Sa strateškim partnerima uvodimo nove tehnologije i navike u projekte zasnovane na obnovljivim izvorima energije.",
+      "Sa strateškim partnerima uvodimo nove tehnologije i navike u energetske i infrastrukturne projekte.",
     ],
     imageAlt: "Turbina i generator u hidroelektrani Donje Gare",
   },
@@ -13,7 +13,7 @@ export const aboutVision = {
     statement: "To make the world a better place for everyone.",
     paragraphs: [
       "We want our name to stand for higher standards in both business and environmental protection.",
-      "With our strategic partners, we introduce new technologies and practices in renewable energy projects.",
+      "With our strategic partners, we introduce new technologies and practices in energy and infrastructure projects.",
     ],
     imageAlt: "Turbine and generator at the Donje Gare hydropower plant",
   },

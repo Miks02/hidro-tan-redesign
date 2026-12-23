@@ -2,10 +2,10 @@ export const about = {
   sr: {
     heading: "O HIDRO-TANU",
     title: "Jedan tim za ceo projekat",
-    lead: "Hidro-Tan je među prvim preduzećima u Srbiji koja su se specijalizovala za izgradnju mini hidroelektrana. Investitorima u zemlji i regionu nudimo kompletnu realizaciju projekata.",
+    lead: "Hidro-Tan gradi energetske i infrastrukturne objekte u Srbiji i regionu. Investitorima nudimo kompletnu realizaciju projekata, od pripreme do primopredaje.",
     paragraphs: [
-      "Gradimo hidroelektrane i trafostanice. Radimo na mrežama za prenos i distribuciju električne energije, uključujući zaštitnu užad sa optičkim vlaknima (OPGW). Upravljamo i projektima izgradnje svih vrsta objekata.",
-      "Naš cilj je da investicije u obnovljive izvore energije realizujemo kvalitetno, pouzdano i efikasno. U tome se oslanjamo na savremenu mehanizaciju i visokoobrazovane stručnjake sa dugogodišnjim međunarodnim iskustvom u energetici.",
+      "Gradimo trafostanice i dalekovode. Radimo na mrežama za prenos i distribuciju električne energije, uključujući zaštitnu užad sa optičkim vlaknima (OPGW). Upravljamo i projektima izgradnje svih vrsta objekata.",
+      "Naš cilj je da svaki projekat realizujemo kvalitetno, pouzdano i efikasno. U tome se oslanjamo na savremenu mehanizaciju i visokoobrazovane stručnjake sa dugogodišnjim međunarodnim iskustvom u energetici.",
     ],
     button: "Više o nama",
     imageAlt: "Zgrada sedišta Hidro-Tana na Novom Beogradu",
@@ -20,10 +20,10 @@ export const about = {
   en: {
     heading: "ABOUT HIDRO-TAN",
     title: "One team for the entire project",
-    lead: "Hidro-Tan was one of the first companies in Serbia to specialise in building small hydropower plants. We manage projects from start to finish for investors in Serbia and the surrounding region.",
+    lead: "Hidro-Tan builds energy and infrastructure facilities in Serbia and the surrounding region. We manage projects for investors from preparation to handover.",
     paragraphs: [
-      "We build hydropower plants and substations. We also work on power transmission and distribution networks, including optical ground wires (OPGW). We manage construction projects for all types of facilities.",
-      "Our goal is to deliver high-quality renewable energy projects efficiently and cost-effectively. We rely on modern equipment and highly qualified specialists with extensive international experience in the energy sector.",
+      "We build substations and transmission lines. We also work on power transmission and distribution networks, including optical ground wires (OPGW). We manage construction projects for all types of facilities.",
+      "Our goal is to deliver every project to a high standard, reliably and efficiently. We rely on modern equipment and highly qualified specialists with extensive international experience in the energy sector.",
     ],
     button: "More about us",
     imageAlt: "Hidro-Tan headquarters in New Belgrade",

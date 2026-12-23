@@ -1,9 +1,9 @@
 ---
 import { icons } from "@iconify-json/lucide";
-import donjeGare from "../../assets/about-us/hero/donje-gare.webp";
 import lot5 from "../../assets/about-us/hero/lot-5.webp";
-import rekovici from "../../assets/about-us/hero/mhe-rekovici.webp";
 import rudnik from "../../assets/about-us/hero/ts-rudnik-5.webp";
+import bistrica from "../../content/projects/ts-bistrica/01.webp";
+import alibunar from "../../content/references/dalekovod-alibunar/01.webp";
 import HeroImage from "../shared/hero-image.astro";
 import { aboutHero } from "../../i18n/about/hero";
 import { navigation } from "../../i18n/navigation";
@@ -17,9 +17,9 @@ const { locale } = Astro.props;
 const content = aboutHero[locale];
 
 const slides = [
-    { image: donjeGare, ...content.slides.donjeGare },
-    { image: rekovici, ...content.slides.rekovici },
+    { image: bistrica, ...content.slides.bistrica },
     { image: rudnik, ...content.slides.rudnik },
+    { image: alibunar, ...content.slides.alibunar },
     { image: lot5, ...content.slides.lot5 },
 ];
 

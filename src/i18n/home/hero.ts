@@ -1,6 +1,6 @@
 export const hero = {
   sr: {
-    pageTitle: "Izgradnja malih hidroelektrana i trafostanica",
+    pageTitle: "Izgradnja trafostanica i dalekovoda",
     title: "Energija koja povezuje",
     subtitle: "Izgradnja trafostanica, dalekovoda i energetske infrastrukture u Srbiji i regionu.",
     imageAlt: "Trafostanica Rudnik 5 pod oblačnim nebom.",
@@ -20,7 +20,7 @@ export const hero = {
     },
   },
   en: {
-    pageTitle: "Small hydropower plant and substation construction",
+    pageTitle: "Substation and transmission line construction",
     title: "Energy that connects",
     subtitle: "We build substations, transmission lines and energy infrastructure in Serbia and the surrounding region.",
     imageAlt: "Rudnik 5 substation under a cloudy sky.",
