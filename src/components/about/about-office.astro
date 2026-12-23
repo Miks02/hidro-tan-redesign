@@ -1,0 +1,33 @@
+---
+import { Image } from "astro:assets";
+import Button from "../shared/button.astro";
+import { aboutOffice } from "../../i18n/about/office";
+import { about } from "../../i18n/home/about";
+import { navigation } from "../../i18n/navigation";
+import { routes, type Locale } from "../../i18n/routes";
+
+interface Props {
+    locale: Locale;
+}
+
+const { locale } = Astro.props;
+const content = aboutOffice[locale];
+---
+
+<section aria-labelledby="office-title" class="grid items-center bg-sky-75 lg:grid-cols-2">
+    <div class="px-5 pt-12 pb-8 sm:px-12 lg:py-16 xl:px-18">
+        <h2 id="office-title" class="text-4xl font-bold tracking-tight after:mt-4 after:block after:h-0.75 after:w-14 after:bg-secondary sm:text-5xl">
+            {content.title}
+        </h2>
+        <p class="mt-5 max-w-xl text-lead text-pretty">{content.lead}</p>
+        <p class="mt-4 mb-6 max-w-xl text-body text-pretty text-muted">{content.description}</p>
+        <Button type="anchor" href={routes[locale].contact} variant="secondary" label={navigation[locale].contact} icon="phone" />
+    </div>
+    <Image
+        src="/about-us/about-us-cropped-upscaled.webp"
+        alt={about[locale].imageAlt}
+        width={1760}
+        height={1228}
+        class="size-full max-h-160 object-cover object-[88%_0%] max-lg:mask-t-from-75% lg:mask-l-from-65%"
+    />
+</section>

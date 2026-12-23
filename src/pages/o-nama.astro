@@ -4,6 +4,7 @@ import AboutHero from "../components/about/about-hero.astro";
 import AboutMission from "../components/about/about-mission.astro";
 import AboutVision from "../components/about/about-vision.astro";
 import AboutGoal from "../components/about/about-goal.astro";
+import AboutOffice from "../components/about/about-office.astro";
 import type { Locale } from "../i18n/routes";
 
 const locale: Locale = Astro.currentLocale === "en" ? "en" : "sr";
@@ -14,4 +15,5 @@ const locale: Locale = Astro.currentLocale === "en" ? "en" : "sr";
     <AboutMission locale={locale} />
     <AboutVision locale={locale} />
     <AboutGoal locale={locale} />
+    <AboutOffice locale={locale} />
 </Layout>
