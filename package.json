@@ -17,6 +17,11 @@
     "@iconify-json/simple-icons": "^1.2.107",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.5.2",
+    "leaflet": "^1.9.4",
+    "leaflet.markercluster": "^2.0.0",
     "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.23"
   }
 }
