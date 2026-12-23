@@ -1,0 +1,48 @@
+export const aboutCertificates = {
+  sr: {
+    title: "Sertifikati",
+    lead: "Naše sisteme menadžmenta sertifikovao je StandCert. Obuhvat sertifikacije naveden je u svakom dokumentu.",
+    certificate: "Sertifikat",
+    edition: "izdanje",
+    period: "Period važenja",
+    view: "Pogledaj PDF",
+    otherLanguage: "English",
+    note: "Sertifikati važe uz godišnje nadzorne provere sa pozitivnim ishodom.",
+    items: {
+      quality: { area: "Kvalitet", dates: "27.03.2024. – 26.03.2027." },
+      environment: { area: "Zaštita životne sredine", dates: "27.03.2024. – 26.03.2027." },
+      safety: { area: "Bezbednost i zdravlje na radu", dates: "27.03.2024. – 26.03.2027." },
+      information: { area: "Bezbednost informacija", dates: "27.03.2025. – 26.03.2028." },
+    },
+    informationSecurity: {
+      title: "Bezbednost informacija, ISO/IEC 27001",
+      description: "Naš sistem menadžmenta bezbednošću informacija sertifikovan je prema standardu SRPS ISO/IEC 27001:2022. Sertifikat IS-0101, izdanje 02, izdat je za period od 27.03.2025. do 26.03.2028, uz uslove nadzora navedene u sertifikatu.",
+      markAlt: "StandCert znak sertifikacije, IS-0101, ISO 27001",
+      mark: "Znak sertifikacije (PDF)",
+      rules: "Pravila korišćenja znaka StandCert (PDF)",
+    },
+  },
+  en: {
+    title: "Certificates",
+    lead: "Our management systems are certified by StandCert. Each document states the scope of certification.",
+    certificate: "Certificate",
+    edition: "edition",
+    period: "Validity period",
+    view: "View PDF",
+    otherLanguage: "Srpski",
+    note: "The certificates remain valid subject to satisfactory annual surveillance audits.",
+    items: {
+      quality: { area: "Quality", dates: "27 Mar 2024 – 26 Mar 2027" },
+      environment: { area: "Environmental protection", dates: "27 Mar 2024 – 26 Mar 2027" },
+      safety: { area: "Occupational health and safety", dates: "27 Mar 2024 – 26 Mar 2027" },
+      information: { area: "Information security", dates: "27 Mar 2025 – 26 Mar 2028" },
+    },
+    informationSecurity: {
+      title: "Information security, ISO/IEC 27001",
+      description: "Our information security management system is certified to SRPS ISO/IEC 27001:2022. Certificate IS-0101, edition 02, was issued for the period from 27 March 2025 to 26 March 2028, subject to the surveillance conditions stated in the certificate.",
+      markAlt: "StandCert certification mark, IS-0101, ISO 27001",
+      mark: "Certification mark (PDF)",
+      rules: "StandCert mark usage rules (PDF, in Serbian)",
+    },
+  },
+};

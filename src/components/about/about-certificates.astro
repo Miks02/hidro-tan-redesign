@@ -1,0 +1,54 @@
+---
+import AboutInformationSecurity from "./about-information-security.astro";
+import CertificateCard from "./certificate-card.astro";
+import { aboutCertificates } from "../../i18n/about/certificates";
+import type { Locale } from "../../i18n/routes";
+
+interface Props {
+    locale: Locale;
+}
+
+const { locale } = Astro.props;
+const content = aboutCertificates[locale];
+const otherLocale = locale === "sr" ? "en" : "sr";
+const previewSuffix = locale === "en" ? "-en" : "";
+
+const certificates = [
+    { standard: "ISO 9001:2015", number: "QS-0214", edition: "05", file: "hidrotan-iso-9001", ...content.items.quality },
+    { standard: "ISO 14001:2015", number: "ES-0194", edition: "04", file: "hidrotan-iso-14001", ...content.items.environment },
+    { standard: "ISO 45001:2018", number: "OH-0139", edition: "04", file: "hidrotan-iso-45001", ...content.items.safety },
+    { standard: "ISO/IEC 27001:2022", number: "IS-0101", edition: "02", file: "hidrotan-iso-iec-27001", ...content.items.information },
+];
+---
+
+<section aria-labelledby="certificates-title" class="px-5 py-12 sm:px-12 lg:py-16">
+    <div class="mx-auto max-w-7xl">
+        <h2 id="certificates-title" class="text-4xl font-bold tracking-tight after:mt-4 after:block after:h-0.75 after:w-14 after:bg-secondary sm:text-5xl">
+            {content.title}
+        </h2>
+        <p class="mt-5 max-w-175 text-lead text-pretty">{content.lead}</p>
+
+        <ul class="mt-10 grid gap-5 sm:grid-cols-2 sm:gap-6 xl:grid-cols-4">
+            {certificates.map(({ standard, number, edition, file, area, dates }) => (
+                <CertificateCard
+                    standard={standard}
+                    area={area}
+                    certificateLabel={content.certificate}
+                    certificate={`${number}, ${content.edition} ${edition}`}
+                    periodLabel={content.period}
+                    period={dates}
+                    imagePath={`/certificates/previews/${file}-preview${previewSuffix}.webp`}
+                    href={`/certificates/pdf/${file}-${locale}.pdf`}
+                    label={content.view}
+                    otherHref={`/certificates/pdf/${file}-${otherLocale}.pdf`}
+                    otherLabel={content.otherLanguage}
+                    otherLang={otherLocale}
+                />
+            ))}
+        </ul>
+
+        <AboutInformationSecurity locale={locale} />
+
+        <p class="mt-8 text-caption text-muted">{content.note}</p>
+    </div>
+</section>
