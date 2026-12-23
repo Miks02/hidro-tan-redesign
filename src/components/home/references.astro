@@ -1,4 +1,5 @@
 ---
+import cover from "../../assets/references/rudarski-bazen-kolubara/cover.webp";
 import { references } from "../../i18n/home/references";
 import { navigation } from "../../i18n/navigation";
 import { featuredLinks, routes, type Locale } from "../../i18n/routes";
@@ -26,9 +27,7 @@ const links = featuredLinks[locale];
 
     <FeaturedCard
         href={links.kolubara}
-        imagePath="/references/rudarski-bazen-kolubara/cover.webp"
-        imageWidth={1600}
-        imageHeight={960}
+        image={cover}
         {...content.card}
     />
 </FeaturedSection>

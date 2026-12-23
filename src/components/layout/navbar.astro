@@ -2,7 +2,7 @@
 import { icons } from "@iconify-json/lucide";
 import { Image } from "astro:assets";
 import { navigation } from "../../i18n/navigation";
-import { routes, type Locale, type RouteKey } from "../../i18n/routes";
+import { getTranslatedPath, routes, type Locale, type RouteKey } from "../../i18n/routes";
 import Button from "../shared/button.astro";
 
 const lang: Locale = Astro.currentLocale === "en" ? "en" : "sr";
@@ -10,6 +10,9 @@ const lang: Locale = Astro.currentLocale === "en" ? "en" : "sr";
 const links = navigation[lang];
 const paths = routes[lang];
 const currentPath = Astro.url.pathname.replace(/\/?$/, "/");
+
+const otherLang: Locale = lang === "sr" ? "en" : "sr";
+const language = lang === "sr" ? { code: "EN", label: "English" } : { code: "SR", label: "Srpski" };
 
 const isActive = (key: RouteKey) => (key === "home" ? currentPath === paths.home : currentPath.startsWith(paths[key]));
 
@@ -49,34 +52,47 @@ const labels = lang === "sr" ? { menu: "Meni", close: "Zatvori meni" } : { menu:
             />
         </a>
 
-        <button
-            id="menu-toggle"
-            type="button"
-            aria-label={labels.menu}
-            aria-haspopup="dialog"
-            aria-controls="sidebar"
-            aria-expanded="false"
-            class="grid size-11 cursor-pointer place-items-center lg:hidden"
-        >
-            <svg aria-hidden="true" viewBox="0 0 24 24" class="size-7" set:html={icons.icons.menu.body} />
-        </button>
+        <ul class="hidden gap-8 text-lg font-semibold lg:flex">
+            {keys.map((key) => (
+                <li>
+                    <a
+                        class="relative inline-block p-2 hover:opacity-80 transition after:absolute after:inset-x-0 after:bottom-0 after:h-0.75 after:origin-center after:scale-x-0 after:bg-primary-hover after:transition-transform after:ease-out aria-[current=page]:after:scale-x-100 hover:after:scale-x-100 focus-visible:after:scale-x-100 motion-reduce:after:transition-none"
+                        href={paths[key]}
+                        aria-current={isActive(key) ? "page" : undefined}
+                    >
+                        {links[key]}
+                    </a>
+                </li>
+            ))}
+        </ul>
 
-        <div class="hidden lg:contents">
-            <ul class="flex gap-8 text-lg font-semibold">
-                {keys.map((key) => (
-                    <li>
-                        <a
-                            class="relative inline-block p-2 hover:opacity-80 transition after:absolute after:inset-x-0 after:bottom-0 after:h-0.75 after:origin-center after:scale-x-0 after:bg-primary-hover after:transition-transform after:ease-out aria-[current=page]:after:scale-x-100 hover:after:scale-x-100 focus-visible:after:scale-x-100 motion-reduce:after:transition-none"
-                            href={paths[key]}
-                            aria-current={isActive(key) ? "page" : undefined}
-                        >
-                            {links[key]}
-                        </a>
-                    </li>
-                ))}
-            </ul>
+        <div class="flex items-center gap-1 lg:gap-4">
+            <a
+                href={getTranslatedPath(currentPath, lang, otherLang)}
+                hreflang={otherLang}
+                lang={otherLang}
+                aria-label={`${language.code}, ${language.label}`}
+                class="flex h-11 items-center gap-1.5 rounded-md px-2 text-lg font-semibold transition hover:opacity-80 focus-visible:outline-2 active:scale-95"
+            >
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5 shrink-0" set:html={icons.icons.globe.body} />
+                {language.code}
+            </a>
 
-            <Button label={links.contact} icon="phone" variant="ghost" scrolledVariant="ghostDark" type="anchor" href={paths.contact} />
+            <div class="hidden lg:block">
+                <Button label={links.contact} icon="phone" variant="ghost" scrolledVariant="ghostDark" type="anchor" href={paths.contact} />
+            </div>
+
+            <button
+                id="menu-toggle"
+                type="button"
+                aria-label={labels.menu}
+                aria-haspopup="dialog"
+                aria-controls="sidebar"
+                aria-expanded="false"
+                class="grid size-11 cursor-pointer place-items-center lg:hidden"
+            >
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="size-7" set:html={icons.icons.menu.body} />
+            </button>
         </div>
     </nav>
 </header>

@@ -8,7 +8,7 @@ type Props = {
     icon?: keyof typeof icons.icons;
     variant?: ButtonVariant;
     scrolledVariant?: ButtonVariant;
-} & ({ type: "anchor"; href: string } | { type?: "button"; href?: never });
+} & ({ type: "anchor"; href: string } | { type?: "button" | "submit"; href?: never });
 
 const { label, icon, variant = "primary", scrolledVariant, type = "button", href } = Astro.props;
 
@@ -28,7 +28,7 @@ const classes = {
 const Tag = type === "anchor" ? "a" : "button";
 ---
 
-<Tag {...classes} {...(type === "anchor" ? { href } : { type: "button" as const })}>
+<Tag {...classes} {...(type === "anchor" ? { href } : { type })}>
     {icon && <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5 shrink-0" set:html={icons.icons[icon].body} />}
     {label}
 </Tag>

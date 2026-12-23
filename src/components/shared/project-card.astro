@@ -2,6 +2,7 @@
 import { icons } from "@iconify-json/lucide";
 import { Image } from "astro:assets";
 import type { Locale } from "../../i18n/routes";
+import { getPlaceholder } from "../../utils/placeholder";
 import { getProjectUrl, getSpec, getYears, type Project } from "../../utils/projects";
 
 interface Props {
@@ -11,6 +12,7 @@ interface Props {
 
 const { locale, project } = Astro.props;
 const { title, images, specs } = project.data;
+const placeholder = await getPlaceholder(images[0]);
 
 const details = [
     { icon: icons.icons["map-pin"].body, value: getSpec(specs.municipality, locale) },
@@ -29,6 +31,8 @@ const details = [
         alt=""
         widths={[480, 800, 1280]}
         sizes="(min-width: 80rem) 628px, (min-width: 48rem) 50vw, 100vw"
+        quality={70}
+        style={`background: url(${placeholder}) center / cover`}
         class="absolute inset-0 -z-20 size-full object-cover motion-safe:transition-transform motion-safe:group-hover:scale-105"
     />
     <span class="absolute inset-x-0 bottom-0 -z-10 h-full bg-linear-to-t from-foreground/95 via-foreground/55 to-transparent lg:h-2/3"></span>

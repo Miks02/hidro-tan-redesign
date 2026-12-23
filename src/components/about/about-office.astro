@@ -1,5 +1,6 @@
 ---
 import { Image } from "astro:assets";
+import officeImage from "../../assets/about-us/about-us-cropped-upscaled.webp";
 import Button from "../shared/button.astro";
 import { aboutOffice } from "../../i18n/about/office";
 import { about } from "../../i18n/home/about";
@@ -24,10 +25,10 @@ const content = aboutOffice[locale];
         <Button type="anchor" href={routes[locale].contact} variant="secondary" label={navigation[locale].contact} icon="phone" />
     </div>
     <Image
-        src="/about-us/about-us-cropped-upscaled.webp"
+        src={officeImage}
         alt={about[locale].imageAlt}
-        width={1760}
-        height={1228}
+        widths={[640, 960, 1320, 1760]}
+        sizes="(min-width: 64rem) 85vw, 130vw"
         class="size-full max-h-160 object-cover object-[88%_0%] max-lg:mask-t-from-75% lg:mask-l-from-65%"
     />
 </section>

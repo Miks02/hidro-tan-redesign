@@ -1,4 +1,5 @@
 ---
+import heroImage from "../../assets/references/hero.webp";
 import PageHero from "../shared/page-hero.astro";
 import { navigation } from "../../i18n/navigation";
 import { referencesHero } from "../../i18n/references/hero";
@@ -11,4 +12,4 @@ interface Props {
 const { locale } = Astro.props;
 ---
 
-<PageHero title={navigation[locale].references} imagePath="/references/hero.webp" imageWidth={2560} imageHeight={1732} {...referencesHero[locale]} />
+<PageHero title={navigation[locale].references} image={heroImage} {...referencesHero[locale]} />

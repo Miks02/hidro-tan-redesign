@@ -28,3 +28,9 @@ export const featuredLinks = {
     kostolac: `${routes.en.projects}kostolac-b-otpadne-vode/`,
   },
 } as const;
+
+export function getTranslatedPath(path: string, from: Locale, to: Locale) {
+  const keys = Object.keys(routes[from]) as RouteKey[];
+  const key = keys.find((key) => key !== "home" && path.startsWith(routes[from][key]));
+  return key ? path.replace(routes[from][key], routes[to][key]) : routes[to].home;
+}

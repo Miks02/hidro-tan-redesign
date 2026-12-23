@@ -1,5 +1,6 @@
 ---
-import { Image } from "astro:assets";
+import rudnik from "../../assets/about-us/hero/ts-rudnik-5.webp";
+import HeroImage from "../shared/hero-image.astro";
 import Button from "../shared/button.astro";
 import HeroCard from "./hero-card.astro";
 import { routes, type Locale } from "../../i18n/routes";
@@ -17,11 +18,10 @@ const heroProps = hero[locale];
 ---
 
 <section id="hero" class="relative isolate flex min-h-[calc(100svh-var(--spacing-navbar))] flex-col gap-8 px-5 pt-4 pb-[5svh] text-surface lg:px-18">
-    <Image
-        src="/home/zupanj.webp"
+    <HeroImage
+        src={rudnik}
         alt={heroProps.imageAlt}
-        width={2048}
-        height={1080}
+        sizes="max(100vw, 150vh)"
         loading="eager"
         fetchpriority="high"
         class="absolute inset-x-0 -top-navbar -z-10 h-[calc(100%+var(--spacing-navbar))] w-full object-cover"

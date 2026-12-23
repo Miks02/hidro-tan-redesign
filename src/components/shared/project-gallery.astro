@@ -4,6 +4,7 @@ import type { ImageMetadata } from "astro";
 import { Image } from "astro:assets";
 import { projectDetails } from "../../i18n/project-details";
 import type { Locale } from "../../i18n/routes";
+import { getPlaceholder } from "../../utils/placeholder";
 
 interface Props {
     locale: Locale;
@@ -13,6 +14,7 @@ interface Props {
 
 const { locale, title, images } = Astro.props;
 const content = projectDetails[locale];
+const placeholders = await Promise.all(images.map(getPlaceholder));
 
 const arrowClass =
     "absolute top-1/2 grid size-11 -translate-y-1/2 cursor-pointer place-items-center rounded-md bg-background/90 text-foreground shadow-md transition hover:bg-background focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary active:scale-95";
@@ -26,6 +28,8 @@ const arrowClass =
                 alt={index === 0 ? title : `${title}, ${content.photo} ${index + 1}`}
                 widths={[480, 800, 1280, 1920]}
                 sizes="(min-width: 80rem) 780px, (min-width: 64rem) 60vw, 100vw"
+                quality={75}
+                style={`background: url(${placeholders[index]}) center / ${image.height > image.width ? "contain" : "cover"} no-repeat`}
                 loading={index === 0 ? "eager" : "lazy"}
                 fetchpriority={index === 0 ? "high" : "low"}
                 data-photo

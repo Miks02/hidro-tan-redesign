@@ -1,5 +1,6 @@
 ---
 import { Image } from "astro:assets";
+import officeImage from "../../assets/about-us/about-us-cropped-upscaled.webp";
 import ContactDetail from "./contact-detail.astro";
 import ContactForm from "./contact-form.astro";
 import ContactMap from "./contact-map.astro";
@@ -22,10 +23,10 @@ const linkClass = "transition-colors hover:text-link";
 <section class="grid grow lg:min-h-[calc(100svh-var(--spacing-navbar))] lg:grid-cols-2">
     <div class="relative isolate flex flex-col justify-end bg-secondary px-5 pt-64 pb-5 sm:px-12 sm:pt-80 sm:pb-12 lg:px-10 lg:pb-10 xl:pl-18">
         <Image
-            src="/about-us/about-us-cropped-upscaled.webp"
+            src={officeImage}
             alt={about[locale].imageAlt}
-            width={1760}
-            height={1228}
+            widths={[640, 960, 1320, 1760]}
+            sizes="(min-width: 64rem) 85vw, 130vw"
             loading="eager"
             fetchpriority="high"
             class="absolute inset-x-0 top-0 -z-10 h-3/4 w-full object-cover object-[88%_0%] max-sm:mask-b-from-60% sm:h-full"

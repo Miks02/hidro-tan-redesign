@@ -1,4 +1,6 @@
 import { getCollection, type CollectionEntry } from "astro:content";
+import { meta } from "../i18n/meta";
+import { projectDetails } from "../i18n/project-details";
 import { routes, type Locale } from "../i18n/routes";
 
 export type ProjectCollection = "projects" | "references";
@@ -33,4 +35,22 @@ export function getYears({ construction }: Project["data"]) {
     if (!construction) return undefined;
     const { start, end } = construction;
     return end && end !== start ? `${start}–${end}` : String(start);
+}
+
+export function getMetaDescription({ data }: Project, locale: Locale) {
+    const content = projectDetails[locale];
+    const { river, municipality, power } = data.specs;
+    const years = getYears(data);
+
+    const facts = [
+        river && `${content.specs.river}: ${getSpec(river, locale)}`,
+        municipality && `${content.specs.municipality}: ${getSpec(municipality, locale)}`,
+        power && `${content.specs.power}: ${getSpec(power, locale)}`,
+        years && `${data.construction?.end ? content.construction : content.constructionStart}: ${years}`,
+    ].filter(Boolean);
+
+    const facilities = data.facilities && `${content.plant}: ${data.facilities.map(({ name }) => name).join(", ")}.`;
+    const intro = facilities ?? data.description?.[locale] ?? `${data.title[locale]}.`;
+
+    return [intro, facts.length > 0 && `${facts.join(" · ")}.`, meta[locale].company].filter(Boolean).join(" ");
 }

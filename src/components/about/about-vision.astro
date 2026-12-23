@@ -1,5 +1,6 @@
 ---
 import { Image } from "astro:assets";
+import substation from "../../content/references/ts-kovacica/01.webp";
 import { aboutVision } from "../../i18n/about/vision";
 import type { Locale } from "../../i18n/routes";
 
@@ -19,5 +20,8 @@ const content = aboutVision[locale];
             {content.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
         </div>
     </div>
-    <Image src="/about-us/turbine.webp" alt={content.imageAlt} width={1920} height={1281} class="size-full object-cover max-lg:order-first max-lg:aspect-3/2" />
+    <div class="relative max-lg:order-first max-lg:aspect-3/2">
+        <Image src={substation} alt={content.imageAlt} widths={[640, 960, 1280]} sizes="(min-width: 64rem) 60vw, 100vw" class="size-full object-cover" />
+        <div class="pointer-events-none absolute inset-0 bg-linear-to-t from-secondary/40 via-secondary/10 to-transparent lg:bg-linear-to-r"></div>
+    </div>
 </section>

@@ -1,6 +1,8 @@
 ---
 import { icons } from "@iconify-json/lucide";
 import { Image } from "astro:assets";
+import office from "../../assets/about-us/about-us-cropped.webp";
+import pic21 from "../../assets/about-us/pic-21.webp";
 import Button from "../shared/button.astro";
 import AboutCard from "./about-card.astro";
 import { routes, type Locale } from "../../i18n/routes";
@@ -20,15 +22,12 @@ const aboutProps = about[locale];
     <div class="flex flex-wrap items-center justify-evenly gap-10">
         <figure class="order-last xl:order-0 w-full max-w-175">
             <div class="relative">
-                <Image src="/about-us/pic-21.webp" alt="" width={700} height={349} loading="eager" fetchpriority="high" class="rounded-md shadow-2xl" />
+                <Image src={pic21} alt="" widths={[480, 800, 1400]} sizes="(min-width: 48rem) 700px, 100vw" class="rounded-md shadow-2xl" />
                 <div class="absolute -bottom-3 -right-2 sm:-right-7 w-[40%] max-w-79 pt-1 px-1 sm:pt-2 sm:px-2">
                     <Image
-                        src="/about-us/about-us-cropped.webp"
+                        src={office}
                         alt={aboutProps.imageAlt}
-                        width={300}
-                        height={209}
-                        loading="eager"
-                        fetchpriority="high"
+                        width={440}
                         class="rounded-md shadow-md"
                     />
                 </div>
@@ -62,9 +61,9 @@ const aboutProps = about[locale];
     </div>
 
     <div class="mx-auto grid w-full max-w-7xl grid-cols-2 gap-x-4 gap-y-9 text-center sm:gap-x-8 lg:grid-cols-4">
-        <AboutCard imagePath="/icons/home/mini-hydro.webp" {...aboutProps.highlights.smallHydro} />
+        <AboutCard imagePath="/icons/home/power-grid.svg" {...aboutProps.highlights.powerGrid} />
         <AboutCard imagePath="/icons/home/investment.webp" {...aboutProps.highlights.investment} />
         <AboutCard imagePath="/icons/home/facilities.webp" {...aboutProps.highlights.facilities} />
-        <AboutCard imagePath="/icons/home/renewable-energy.webp" {...aboutProps.highlights.renewableEnergy} />
+        <AboutCard imagePath="/icons/home/renewable-energy.webp" {...aboutProps.highlights.environment} />
     </div>
 </section>

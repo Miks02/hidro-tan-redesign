@@ -1,5 +1,7 @@
 ---
 import { Image } from "astro:assets";
+import worker from "../../assets/references/mhe-donje-gare/galerija-02.webp";
+import turbine from "../../assets/about-us/turbine.webp";
 import FeaturedSection from "../shared/featured-section.astro";
 import { aboutGoal } from "../../i18n/about/goal";
 import type { Locale } from "../../i18n/routes";
@@ -15,12 +17,12 @@ const content = aboutGoal[locale];
 <div class="bg-surface px-5 sm:px-12">
     <FeaturedSection titleId="goal-title" title={content.title} lead={content.lead} paragraphs={content.paragraphs} imagePosition="left">
         <div class="relative w-full max-w-175 pb-10 sm:pb-14">
-            <Image src="/about-us/sastav-reka.webp" alt={content.riverAlt} width={1600} height={1088} class="aspect-3/2 w-[88%] rounded-md object-cover shadow-2xl" />
+            <Image src={turbine} alt={content.turbineAlt} widths={[480, 800, 1240]} sizes="(min-width: 48rem) 616px, 88vw" class="aspect-3/2 w-[88%] rounded-md object-cover shadow-2xl" />
             <Image
-                src="/references/mhe-donje-gare/galerija-02.webp"
+                src={worker}
                 alt={content.workerAlt}
-                width={1000}
-                height={667}
+                widths={[320, 640]}
+                sizes="(min-width: 48rem) 330px, 48vw"
                 class="absolute right-0 bottom-0 aspect-4/3 w-[42%] rounded-md object-cover shadow-md"
             />
         </div>
