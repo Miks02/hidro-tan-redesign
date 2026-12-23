@@ -12,7 +12,7 @@ export const about = {
     imageCaption: "Iz sedišta na Novom Beogradu koordiniramo rad ekipa na terenu.",
     highlights: {
       powerGrid: { title: "TRAFOSTANICE I DALEKOVODI", label: "Izgradnja i rekonstrukcija elektroenergetske mreže" },
-      investment: { title: "INVESTIRANJE", label: "Brz i siguran povraćaj uloženih sredstava" },
+      projectManagement: { title: "UPRAVLJANJE PROJEKTIMA", label: "Kompletna realizacija, od pripreme do primopredaje" },
       facilities: { title: "OBJEKTI I TEHNOLOGIJA", label: "Visokogradnja, niskogradnja i industrijska postrojenja" },
       environment: { title: "ZAŠTITA ŽIVOTNE SREDINE", label: "Sertifikovan sistem ISO\u00a014001, uz poštovanje prirode" },
     },
@@ -30,7 +30,7 @@ export const about = {
     imageCaption: "We coordinate our field teams from our headquarters in New Belgrade.",
     highlights: {
       powerGrid: { title: "SUBSTATIONS AND POWER LINES", label: "Construction and renovation of the power grid" },
-      investment: { title: "INVESTMENT", label: "A quick and secure return on investment" },
+      projectManagement: { title: "PROJECT MANAGEMENT", label: "Complete delivery, from preparation to handover" },
       facilities: { title: "FACILITIES AND TECHNOLOGY", label: "Buildings, infrastructure and industrial plants" },
       environment: { title: "ENVIRONMENTAL PROTECTION", label: "ISO\u00a014001 certified system, with respect for nature" },
     },
