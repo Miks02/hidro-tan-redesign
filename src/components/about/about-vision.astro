@@ -1,0 +1,23 @@
+---
+import { Image } from "astro:assets";
+import { aboutVision } from "../../i18n/about/vision";
+import type { Locale } from "../../i18n/routes";
+
+interface Props {
+    locale: Locale;
+}
+
+const { locale } = Astro.props;
+const content = aboutVision[locale];
+---
+
+<section aria-labelledby="vision-title" class="grid bg-secondary text-white lg:min-h-160 lg:grid-cols-2">
+    <div class="flex flex-col justify-center px-5 py-12 sm:px-12 lg:py-16 xl:px-18">
+        <h2 id="vision-title" class="text-lead">{content.title}</h2>
+        <p class="mt-4 max-w-2xl text-4xl leading-[1.1] font-bold tracking-tight text-balance sm:text-6xl">{content.statement}</p>
+        <div class="mt-8 grid max-w-2xl gap-4 text-body text-pretty text-white/85 sm:grid-cols-2 sm:gap-8">
+            {content.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+        </div>
+    </div>
+    <Image src="/about-us/turbine.webp" alt={content.imageAlt} width={1920} height={1281} class="size-full object-cover max-lg:order-first max-lg:aspect-3/2" />
+</section>
