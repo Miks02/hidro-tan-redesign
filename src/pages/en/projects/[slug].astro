@@ -1,0 +1,8 @@
+---
+import Project from "../../projekti/[slug].astro";
+import { getProjectPaths } from "../../../utils/projects";
+
+export const getStaticPaths = () => getProjectPaths("projects");
+---
+
+<Project {...Astro.props} />

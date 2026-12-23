@@ -24,7 +24,7 @@ const rows = [
         value: power ? `${municipality}, ${power}` : municipality,
     })),
     ...specKeys.map((key) => ({ label: content.specs[key], value: getSpec(data.specs[key], locale) })),
-    { label: content.construction, value: getYears(data) },
+    { label: data.construction?.end ? content.construction : content.constructionStart, value: getYears(data) },
 ].filter(({ value }) => value);
 ---
 
@@ -39,7 +39,7 @@ const rows = [
             />
             {content[collection].all}
         </a>
-        <h1 class="mt-3 max-w-4xl text-4xl leading-[1.1] font-bold tracking-tight text-balance after:mt-4 after:block after:h-0.75 after:w-14 after:bg-secondary sm:text-5xl lg:text-6xl">
+        <h1 class="mt-3 max-w-4xl text-3xl leading-[1.1] font-bold tracking-tight text-balance after:mt-4 after:block after:h-0.75 after:w-14 after:bg-secondary min-[24rem]:text-4xl sm:text-5xl lg:text-6xl">
             {title}
         </h1>
         {data.description && <p class="mt-5 max-w-3xl text-lead text-pretty">{data.description[locale]}</p>}
