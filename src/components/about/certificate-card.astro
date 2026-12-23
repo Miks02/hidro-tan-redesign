@@ -21,16 +21,14 @@ interface Props {
 const { standard, area, certificateLabel, certificate, periodLabel, period, image, href, label, otherHref, otherLabel, otherLang } = Astro.props;
 ---
 
-<li
-    class="group relative grid grid-cols-[7.5rem_1fr] overflow-hidden rounded-lg bg-background shadow-lg transition-shadow hover:shadow-2xl has-[[data-main]:focus-visible]:outline-2 has-[[data-main]:focus-visible]:outline-offset-4 has-[[data-main]:focus-visible]:outline-secondary sm:grid-cols-1 sm:grid-rows-[auto_1fr]"
->
+<li class="group relative grid grid-cols-[7.5rem_1fr] overflow-hidden rounded-lg bg-background shadow-lg transition-shadow hover:shadow-2xl has-[[data-main]:focus-visible]:outline-2 has-[[data-main]:focus-visible]:outline-offset-4 has-[[data-main]:focus-visible]:outline-secondary sm:grid-cols-1 sm:grid-rows-[auto_1fr]">
     <div class="relative overflow-hidden bg-sky-75 sm:h-60">
         <Image
             src={image}
             alt=""
             widths={[200, 400]}
             sizes="(min-width: 40rem) 192px, 88px"
-            class="absolute inset-x-0 top-5 mx-auto w-22 rounded-xs shadow-lg motion-safe:transition-transform motion-safe:group-hover:-translate-y-2 sm:top-7 sm:w-3/5 sm:max-w-48"
+            class="absolute inset-0 m-auto w-26 rounded-xs shadow-lg motion-safe:transition-transform motion-safe:group-hover:-translate-y-2 sm:top-7 sm:bottom-auto sm:w-3/5 sm:max-w-48"
         />
     </div>
     <div class="flex flex-col p-4 sm:p-5">
@@ -43,11 +41,22 @@ const { standard, area, certificateLabel, certificate, periodLabel, period, imag
             <dd>{period}</dd>
         </dl>
         <div class="mt-auto flex flex-wrap items-center justify-between gap-x-4 gap-y-2 text-caption font-semibold">
-            <a href={href} data-main aria-label={`${label}: ${standard}`} class="flex items-center gap-2 text-secondary outline-hidden after:absolute after:inset-0">
+            <a
+                href={href}
+                data-main
+                aria-label={`${label}: ${standard}`}
+                class="flex items-center gap-2 text-secondary outline-hidden after:absolute after:inset-0"
+            >
                 <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5 shrink-0" set:html={icons.icons["file-text"].body} />
                 {label}
             </a>
-            <a href={otherHref} hreflang={otherLang} lang={otherLang} aria-label={`${standard}, PDF, ${otherLabel}`} class="relative z-10 text-muted underline underline-offset-4 transition-colors hover:text-secondary">
+            <a
+                href={otherHref}
+                hreflang={otherLang}
+                lang={otherLang}
+                aria-label={`${standard}, PDF, ${otherLabel}`}
+                class="relative z-10 text-muted underline underline-offset-4 transition-colors hover:text-secondary"
+            >
                 {otherLabel}
             </a>
         </div>
