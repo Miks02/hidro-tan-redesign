@@ -11,10 +11,10 @@ export const about = {
     imageAlt: "Zgrada sedišta Hidro-Tana na Novom Beogradu",
     imageCaption: "Iz sedišta na Novom Beogradu koordiniramo rad ekipa na terenu.",
     highlights: {
-      smallHydro: { title: "MINI HIDROELEKTRANE", label: "Sigurno snabdevanje električnom energijom" },
+      powerGrid: { title: "TRAFOSTANICE I DALEKOVODI", label: "Izgradnja i rekonstrukcija elektroenergetske mreže" },
       investment: { title: "INVESTIRANJE", label: "Brz i siguran povraćaj uloženih sredstava" },
-      facilities: { title: "OBJEKTI I TEHNOLOGIJA", label: "Hidroenergetska tehnologija je najrazvijenija na svetu" },
-      renewableEnergy: { title: "OBNOVLJIV IZVOR ENERGIJE", label: "Bez negativnog uticaja na ekosistem" },
+      facilities: { title: "OBJEKTI I TEHNOLOGIJA", label: "Visokogradnja, niskogradnja i industrijska postrojenja" },
+      environment: { title: "ZAŠTITA ŽIVOTNE SREDINE", label: "Sertifikovan sistem ISO\u00a014001, uz poštovanje prirode" },
     },
   },
   en: {
@@ -29,10 +29,10 @@ export const about = {
     imageAlt: "Hidro-Tan headquarters in New Belgrade",
     imageCaption: "We coordinate our field teams from our headquarters in New Belgrade.",
     highlights: {
-      smallHydro: { title: "SMALL HYDROPOWER PLANTS", label: "A reliable electricity supply" },
+      powerGrid: { title: "SUBSTATIONS AND POWER LINES", label: "Construction and renovation of the power grid" },
       investment: { title: "INVESTMENT", label: "A quick and secure return on investment" },
-      facilities: { title: "FACILITIES AND TECHNOLOGY", label: "Hydropower technology is the most advanced in the world" },
-      renewableEnergy: { title: "RENEWABLE ENERGY", label: "No adverse impact on the ecosystem" },
+      facilities: { title: "FACILITIES AND TECHNOLOGY", label: "Buildings, infrastructure and industrial plants" },
+      environment: { title: "ENVIRONMENTAL PROTECTION", label: "ISO\u00a014001 certified system, with respect for nature" },
     },
   },
 };
