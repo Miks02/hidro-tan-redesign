@@ -2,6 +2,7 @@
 import { Image } from "astro:assets";
 import ContactDetail from "./contact-detail.astro";
 import ContactForm from "./contact-form.astro";
+import ContactMap from "./contact-map.astro";
 import { contact } from "../../i18n/contact";
 import { footer } from "../../i18n/footer";
 import { about } from "../../i18n/home/about";
@@ -55,3 +56,5 @@ const linkClass = "transition-colors hover:text-link";
         <ContactForm locale={locale} />
     </div>
 </section>
+
+<ContactMap locale={locale} />

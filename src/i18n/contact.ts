@@ -9,6 +9,9 @@ export const contact = {
     message: "Poruka",
     messagePlaceholder: "Unesite tekst upita",
     submit: "Pošalji upit",
+    mapTitle: "Lokacija Hidro-Tana na mapi",
+    mapHeading: "Gde se nalazimo",
+    directions: "Prikaži putanju",
   },
   en: {
     lead: "For enquiries about projects, quotations and business cooperation, please contact us by phone, email or using the contact form.",
@@ -20,5 +23,8 @@ export const contact = {
     message: "Message",
     messagePlaceholder: "Enter your enquiry",
     submit: "Send enquiry",
+    mapTitle: "Hidro-Tan location on the map",
+    mapHeading: "Our location",
+    directions: "Get directions",
   },
 };
