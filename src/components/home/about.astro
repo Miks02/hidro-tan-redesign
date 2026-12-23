@@ -1,0 +1,58 @@
+---
+import { icons } from "@iconify-json/lucide";
+import { Image } from "astro:assets";
+import Button from "../shared/button.astro";
+---
+
+<section class="px-5 sm:px-12 py-12 flex gap-10 justify-evenly items-center flex-wrap">
+    <figure class="order-last xl:order-0 w-full max-w-175">
+        <div class="relative">
+            <Image src="/about-us/pic-21.webp" alt="" width={700} height={349} loading="eager" fetchpriority="high" class="rounded-md shadow-2xl" />
+            <div class="absolute -bottom-3 -right-2 sm:-right-7 w-[40%] max-w-79 pt-1 px-1 sm:pt-2 sm:px-2 rounded-t-lg shadow-lg">
+                <Image
+                    src="/about-us/about-us-cropped.webp"
+                    alt="Zgrada sedišta Hidro-Tana na Novom Beogradu"
+                    width={300}
+                    height={209}
+                    loading="eager"
+                    fetchpriority="high"
+                    class="rounded-t-md"
+                />
+            </div>
+        </div>
+        <figcaption class="mt-5 flex items-start gap-2 text-caption text-muted">
+            <svg class="size-5 shrink-0 text-secondary" viewBox="0 0 24 24" aria-hidden="true" set:html={icons.icons["map-pin"].body} />
+            Iz sedišta na Novom Beogradu koordiniramo rad ekipa na terenu.
+        </figcaption>
+    </figure>
+
+    <article class="flex flex-col w-full max-w-175 xl:w-[40%] gap-4 self-end">
+        <div class="flex gap-4 items-center">
+            <div class="h-1 bg-secondary w-12"></div>
+            <h4 class="text-secondary text-xl font-bold">O HIDRO-TANU</h4>
+        </div>
+
+        <h2 class="text-foreground text-4xl sm:text-5xl font-bold max-w-100">Jedan tim za ceo projekat</h2>
+
+        <div class="flex flex-col gap-4 text-foreground">
+            <p class="text-lead text-pretty">
+                Hidro-Tan je među prvim preduzećima u Srbiji koja su se specijalizovala za izgradnju mini hidroelektrana. Investitorima u zemlji i regionu
+                nudimo kompletnu realizaciju projekata.
+            </p>
+
+            <p class="text-body text-muted text-pretty">
+                Gradimo hidroelektrane i trafostanice. Radimo na mrežama za prenos i distribuciju električne energije, uključujući zaštitnu užad sa optičkim
+                vlaknima (OPGW). Upravljamo i projektima izgradnje svih vrsta objekata.
+            </p>
+
+            <p class="text-body text-muted text-pretty">
+                Naš cilj je da investicije u obnovljive izvore energije realizujemo kvalitetno, pouzdano i efikasno. U tome se oslanjamo na savremenu
+                mehanizaciju i visokoobrazovane stručnjake sa dugogodišnjim međunarodnim iskustvom u energetici.
+            </p>
+
+            <div>
+                <Button type="anchor" variant="primary" label="Više o nama" href="" icon="chevron-right" />
+            </div>
+        </div>
+    </article>
+</section>

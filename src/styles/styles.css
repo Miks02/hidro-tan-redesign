@@ -31,6 +31,8 @@
     --color-primary-hover: #009ad4;
     --color-secondary: #2e3192;
 
+    --shadow-all: 0 0 5px #333;
+
     /* Backgrounds */
     --color-background: #ffffff;
     --color-surface: #f5f8fa;
