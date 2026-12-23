@@ -1,3 +1,5 @@
+export const originalSite = "https://www.hidrotan.rs";
+
 export const routes = {
   sr: {
     home: "/",

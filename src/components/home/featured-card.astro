@@ -5,12 +5,14 @@ import { Image } from "astro:assets";
 interface Props {
     href: string;
     imagePath: string;
+    imageWidth: number;
+    imageHeight: number;
     imageAlt: string;
     title: string;
     label: string;
 }
 
-const { href, imagePath, imageAlt, title, label } = Astro.props;
+const { href, imagePath, imageWidth, imageHeight, imageAlt, title, label } = Astro.props;
 ---
 
 <a
@@ -20,8 +22,8 @@ const { href, imagePath, imageAlt, title, label } = Astro.props;
     <Image
         src={imagePath}
         alt={imageAlt}
-        width={1600}
-        height={960}
+        width={imageWidth}
+        height={imageHeight}
         class="absolute inset-0 -z-20 size-full object-cover motion-safe:transition-transform motion-safe:group-hover:scale-105"
     />
     <span class="absolute inset-x-0 bottom-0 -z-10 h-3/5 bg-linear-to-t from-foreground/95 to-transparent max-sm:via-foreground/65 sm:h-1/2"></span>
