@@ -1,0 +1,25 @@
+---
+import Button from "../shared/button.astro";
+import Input from "../shared/input.astro";
+import { contact } from "../../i18n/contact";
+import type { Locale } from "../../i18n/routes";
+
+interface Props {
+    locale: Locale;
+}
+
+const { locale } = Astro.props;
+const content = contact[locale];
+---
+
+<!-- Prototype: the button does not submit until a form backend is chosen -->
+<form aria-label={content.formTitle} class="flex flex-col gap-6">
+    <div class="grid gap-6 sm:grid-cols-2">
+        <Input label={content.name} name="name" icon="user" placeholder={content.namePlaceholder} autocomplete="name" required />
+        <Input label={content.email} name="email" type="email" icon="mail" placeholder={content.emailPlaceholder} autocomplete="email" required />
+    </div>
+    <Input label={content.message} name="message" type="textarea" icon="message-square" placeholder={content.messagePlaceholder} rows={7} required />
+    <div class="grid sm:justify-start">
+        <Button label={content.submit} icon="send" variant="secondary" />
+    </div>
+</form>
