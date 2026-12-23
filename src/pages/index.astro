@@ -4,12 +4,13 @@ import Hero from "../components/home/hero.astro";
 import About from "../components/home/about.astro";
 import References from "../components/home/references.astro";
 import Projects from "../components/home/projects.astro";
+import { hero } from "../i18n/home/hero";
 import type { Locale } from "../i18n/routes";
 
 const locale: Locale = Astro.currentLocale === "en" ? "en" : "sr";
 ---
 
-<Layout>
+<Layout title={hero[locale].pageTitle} description={hero[locale].subtitle}>
     <Hero locale={locale} />
     <About locale={locale} />
     <div class="divide-y divide-border bg-surface px-5 sm:px-12">

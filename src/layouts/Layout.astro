@@ -6,7 +6,7 @@ import { siteConfig } from "../site-config";
 import "../styles/styles.css";
 
 interface Props {
-    title?: string;
+    title: string;
     description?: string;
 }
 
@@ -23,7 +23,7 @@ const locale: Locale = Astro.currentLocale === "en" ? "en" : "sr";
         <meta name="viewport" content="width=device-width" />
         {!siteConfig.allowIndexing && <meta name="robots" content="noindex, nofollow" />}
         <meta name="generator" content={Astro.generator} />
-        <title>{title ? `${title} | HIDRO-TAN` : "HIDRO-TAN"}</title>
+        <title>{`${title} · HIDRO-TAN`}</title>
         {description && <meta name="description" content={description} />}
     </head>
     <body class="min-h-screen flex flex-col">

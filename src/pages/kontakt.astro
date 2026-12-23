@@ -1,11 +1,13 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import Contact from "../components/contact/contact.astro";
+import { contact } from "../i18n/contact";
+import { navigation } from "../i18n/navigation";
 import type { Locale } from "../i18n/routes";
 
 const locale: Locale = Astro.currentLocale === "en" ? "en" : "sr";
 ---
 
-<Layout>
+<Layout title={navigation[locale].contact} description={contact[locale].lead}>
     <Contact locale={locale} />
 </Layout>

@@ -1,5 +1,6 @@
 export const hero = {
   sr: {
+    pageTitle: "Izgradnja malih hidroelektrana i trafostanica",
     title: "Od reke do mreže",
     subtitle: "Izgradnja malih hidroelektrana, trafostanica i dalekovoda u Srbiji i regionu.",
     imageAlt: "Pogled iz vazduha na branu i rečni kanal.",
@@ -19,6 +20,7 @@ export const hero = {
     },
   },
   en: {
+    pageTitle: "Small hydropower plant and substation construction",
     title: "From river to grid",
     subtitle: "We build small hydropower plants, substations and transmission lines in Serbia and the surrounding region.",
     imageAlt: "Aerial view of a dam and river channel.",
