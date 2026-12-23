@@ -1,0 +1,52 @@
+---
+import { icons } from "@iconify-json/lucide";
+import { Image } from "astro:assets";
+import FeaturedSection from "../shared/featured-section.astro";
+import { aboutMission } from "../../i18n/about/mission";
+import type { Locale } from "../../i18n/routes";
+
+interface Props {
+    locale: Locale;
+}
+
+const { locale } = Astro.props;
+const content = aboutMission[locale];
+---
+
+<div class="px-5 sm:px-12">
+    <FeaturedSection titleId="mission-title" title={content.title} lead={content.lead} paragraphs={content.paragraphs} imagePosition="left">
+        <div class="aspect-video w-full max-w-175 overflow-hidden rounded-md bg-foreground shadow-2xl has-focus-visible:outline-2 has-focus-visible:outline-offset-4 has-focus-visible:outline-secondary">
+            <button id="video-play" type="button" class="group relative isolate block size-full cursor-pointer text-left text-white outline-hidden">
+                <Image
+                    src="/projects/mhe-pavlica/galerija-02.webp"
+                    alt=""
+                    width={1280}
+                    height={960}
+                    class="absolute inset-0 -z-20 size-full object-cover motion-safe:transition-transform motion-safe:group-hover:scale-105"
+                />
+                <span class="absolute inset-0 -z-10 bg-linear-to-t from-foreground/90 via-foreground/20 to-transparent"></span>
+                <span class="absolute inset-0 m-auto grid size-16 place-items-center rounded-full bg-primary text-foreground shadow-lg transition-colors group-hover:bg-primary-hover sm:size-22">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" class="ml-1 size-7 *:fill-current sm:size-10" set:html={icons.icons.play.body} />
+                </span>
+                <span class="absolute inset-x-0 bottom-0 p-4 font-semibold sm:p-5">{content.video}</span>
+            </button>
+
+            <!-- YouTube loads only after the click -->
+            <template id="video-player">
+                <iframe
+                    src="https://www.youtube-nocookie.com/embed/cZc8fOKF90M?autoplay=1"
+                    title="HIDRO-TAN DOO BEOGRAD"
+                    allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    class="size-full"></iframe>
+            </template>
+        </div>
+    </FeaturedSection>
+</div>
+
+<script>
+    const play = document.getElementById("video-play")!;
+    const player = document.getElementById("video-player") as HTMLTemplateElement;
+
+    play.addEventListener("click", () => play.replaceWith(player.content));
+</script>
