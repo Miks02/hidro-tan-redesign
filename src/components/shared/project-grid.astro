@@ -18,7 +18,13 @@ const pageSize = 8;
 <div data-project-grid data-page-size={pageSize}>
     <ul class="mt-10 grid gap-5 sm:gap-6 md:grid-cols-2">
         {projects.map((project, index) => (
-            <li class:list={index >= pageSize && "hidden noscript:block"}>
+            <li
+                class:list={
+                    index >= pageSize &&
+                    "hidden motion-safe:transition-[opacity,translate] motion-safe:ease-out motion-safe:starting:translate-y-6 motion-safe:starting:opacity-0 noscript:block"
+                }
+                style={index >= pageSize && `transition-delay: ${(index % pageSize) * 40}ms`}
+            >
                 <ProjectCard locale={locale} project={project} />
             </li>
         ))}
@@ -35,12 +41,24 @@ const pageSize = 8;
 </div>
 
 <script>
-    document.querySelector("[data-project-grid]")?.addEventListener("click", ({ currentTarget, target }) => {
+    const grid = document.querySelector<HTMLElement>("[data-project-grid]");
+
+    function getHidden() {
+        return [...grid!.querySelectorAll("li.hidden")];
+    }
+
+    grid?.addEventListener("pointerover", ({ target }) => {
+        if (!(target as Element).closest("button")) return;
+
+        const next = getHidden().slice(0, Number(grid.dataset.pageSize));
+        next.forEach((item) => (item.querySelector("img")!.loading = "eager"));
+    });
+
+    grid?.addEventListener("click", ({ target }) => {
         const button = (target as Element).closest("button");
         if (!button) return;
 
-        const grid = currentTarget as HTMLElement;
-        const hidden = [...grid.querySelectorAll("li.hidden")];
+        const hidden = getHidden();
         const next = hidden.slice(0, Number(grid.dataset.pageSize));
 
         next.forEach((item) => item.classList.remove("hidden"));
