@@ -2,6 +2,7 @@
 import Layout from "../layouts/Layout.astro";
 import Hero from "../components/home/hero.astro";
 import About from "../components/home/about.astro";
+import OrganizationData from "../components/home/organization-data.astro";
 import References from "../components/home/references.astro";
 import Projects from "../components/home/projects.astro";
 import { hero } from "../i18n/home/hero";
@@ -12,6 +13,7 @@ const locale: Locale = Astro.currentLocale === "en" ? "en" : "sr";
 ---
 
 <Layout title={hero[locale].pageTitle} description={meta[locale].home}>
+    <OrganizationData locale={locale} />
     <Hero locale={locale} />
     <About locale={locale} />
     <div class="divide-y divide-border bg-surface px-5 sm:px-12">

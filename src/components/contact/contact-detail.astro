@@ -9,12 +9,12 @@ interface Props {
 const { icon, label } = Astro.props;
 ---
 
-<div class="flex items-start gap-4 rounded-md bg-background/95 p-4 shadow-lg xl:p-5">
-    <svg aria-hidden="true" viewBox="0 0 24 24" class="mt-0.5 size-6 shrink-0 text-secondary" set:html={icons.icons[icon].body} />
-    <div>
-        <dt class="text-caption text-secondary font-semibold">{label}</dt>
-        <dd class="mt-0.5 font-semibold xl:text-lg">
-            <slot />
-        </dd>
-    </div>
+<div class="relative rounded-md bg-background/95 p-4 pl-14 shadow-lg xl:p-5 xl:pl-15">
+    <dt class="text-caption text-secondary font-semibold">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="absolute top-4.5 left-4 size-6 xl:top-5.5 xl:left-5" set:html={icons.icons[icon].body} />
+        {label}
+    </dt>
+    <dd class="mt-0.5 font-semibold xl:text-lg">
+        <slot />
+    </dd>
 </div>

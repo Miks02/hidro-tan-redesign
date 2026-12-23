@@ -5,7 +5,7 @@ import latinExtFont from "@fontsource-variable/montserrat/files/montserrat-latin
 import Navbar from "../components/layout/navbar.astro";
 import Footer from "../components/layout/footer.astro";
 import { meta } from "../i18n/meta";
-import type { Locale } from "../i18n/routes";
+import { getTranslatedPath, type Locale } from "../i18n/routes";
 import { siteConfig } from "../site-config";
 import { getShareImage } from "../utils/share-image";
 import "../styles/styles.css";
@@ -23,6 +23,12 @@ const speculationRules = {
 };
 
 const locale: Locale = Astro.currentLocale === "en" ? "en" : "sr";
+const path = Astro.url.pathname;
+const isNotFound = path.includes("/404");
+const alternates = {
+    sr: new URL(locale === "sr" ? path : getTranslatedPath(path, "en", "sr"), Astro.site),
+    en: new URL(locale === "en" ? path : getTranslatedPath(path, "sr", "en"), Astro.site),
+};
 const pageTitle = `${title} · HIDRO-TAN`;
 const shareImage = image ? await getShareImage(image) : { src: "/og/hidro-tan.jpg", width: 1200, height: 630 };
 ---
@@ -39,16 +45,25 @@ const shareImage = image ? await getShareImage(image) : { src: "/og/hidro-tan.jp
         <meta name="generator" content={Astro.generator} />
         <title>{pageTitle}</title>
         <meta name="description" content={description} />
+        {!isNotFound && (
+            <>
+                <link rel="canonical" href={alternates[locale]} />
+                <link rel="alternate" hreflang="sr" href={alternates.sr} />
+                <link rel="alternate" hreflang="en" href={alternates.en} />
+                <link rel="alternate" hreflang="x-default" href={alternates.sr} />
+            </>
+        )}
+        <link rel="sitemap" href="/sitemap-index.xml" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="HIDRO-TAN" />
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={description} />
-        <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
+        <meta property="og:url" content={new URL(path, Astro.site)} />
         <meta property="og:locale" content={locale === "en" ? "en_US" : "sr_RS"} />
         <meta property="og:image" content={new URL(shareImage.src, Astro.site)} />
         <meta property="og:image:type" content="image/jpeg" />
-        <meta property="og:image:width" content={shareImage.width} />
-        <meta property="og:image:height" content={shareImage.height} />
+        <meta property="og:image:width" content={String(shareImage.width)} />
+        <meta property="og:image:height" content={String(shareImage.height)} />
         <meta property="og:image:alt" content={image ? title : meta[locale].imageAlt} />
         <meta name="twitter:card" content="summary_large_image" />
         <script is:inline type="speculationrules" set:html={JSON.stringify(speculationRules)} />

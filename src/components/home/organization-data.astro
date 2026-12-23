@@ -1,0 +1,33 @@
+---
+import { meta } from "../../i18n/meta";
+import type { Locale } from "../../i18n/routes";
+
+interface Props {
+    locale: Locale;
+}
+
+const { locale } = Astro.props;
+
+const organization = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "Hidro-Tan",
+    legalName: "HIDRO-TAN DOO BEOGRAD",
+    url: new URL("/", Astro.site),
+    logo: new URL("/logos/header-color.webp", Astro.site),
+    image: new URL("/og/hidro-tan.jpg", Astro.site),
+    description: meta[locale].home,
+    telephone: "+381113110233",
+    faxNumber: "+381113111282",
+    email: "office@hidrotan.rs",
+    address: {
+        "@type": "PostalAddress",
+        streetAddress: "Jurija Gagarina 13",
+        postalCode: "11070",
+        addressLocality: "Novi Beograd",
+        addressCountry: "RS",
+    },
+};
+---
+
+<script is:inline type="application/ld+json" set:html={JSON.stringify(organization)} />
